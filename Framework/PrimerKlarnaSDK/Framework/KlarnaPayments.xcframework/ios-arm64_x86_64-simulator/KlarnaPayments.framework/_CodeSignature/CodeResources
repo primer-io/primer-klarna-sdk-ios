@@ -6,51 +6,51 @@
 	<dict>
 		<key>Headers/KlarnaPayments-Swift.h</key>
 		<data>
-		OGyLZRXVw62/uYxTV9oocd5E3D8=
+		a7N46ZVe73JotwTmcExxMdTVsbI=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		XNRs+eaiLrKikfhgu4AIZ9t4VD4=
+		73wG4hVKL7ul/LBgeW16J3LnKHs=
 		</data>
 		<key>Modules/KlarnaPayments.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		B0fcsIeYfxd52z8bLwtrwrpndq4=
+		0iLA/on7eF2oj3+4B5w3bXZlUnk=
 		</data>
 		<key>Modules/KlarnaPayments.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		XKxvaHu+T7+U/6MNqBMwXhxKZC0=
+		k9Y3j6Pez165yEcfYcIoS7Lpu0Y=
 		</data>
 		<key>Modules/KlarnaPayments.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		yWlyCdJhFnQfO7IozeJIRfKR3M8=
+		BJ75TiTKxaAlIQpTgC5OFpRrfHY=
 		</data>
 		<key>Modules/KlarnaPayments.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		6EuQbSzV6S6Alnxkk1Qsq+UY6no=
+		PG+4QZqlFkNZ84fgWSQo64zjs8o=
 		</data>
 		<key>Modules/KlarnaPayments.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		vKWgleke5OMmrtX8M6dVMVrfCsI=
+		qX2AeYARRlo4H11WfRMQDghWp6s=
 		</data>
 		<key>Modules/KlarnaPayments.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		B0fcsIeYfxd52z8bLwtrwrpndq4=
+		0iLA/on7eF2oj3+4B5w3bXZlUnk=
 		</data>
 		<key>Modules/KlarnaPayments.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		vDRk6dBTCQdYUT4F64J+hhOqHfw=
+		PxkTR6SEh4VmzT5gyRNtKa9Hfns=
 		</data>
 		<key>Modules/KlarnaPayments.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		XD6FYmAnrqGqMm4fVs8Z8TpsPJk=
+		6NDagtMtQYpnanmVUGZBXzl23qE=
 		</data>
 		<key>Modules/KlarnaPayments.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		R2thNG6rhdj47ilwjXGukLNZ34Y=
+		ISWDnVvPwb61f2PwzArMm8/7kkc=
 		</data>
 		<key>Modules/KlarnaPayments.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		WmHAvVbd4GZpGNOt4KW/rg7UIu8=
+		wL/+CwQOfGvy04dJ7643HSxLTb8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>PaymentsWrapper.html</key>
 		<data>
-		QfVSLUn9PbU+Cn8LTC/+5OdX5Tk=
+		iXqFbV3oe4xqfF92EiTxFag/x0M=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -67,121 +67,121 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			OGyLZRXVw62/uYxTV9oocd5E3D8=
+			a7N46ZVe73JotwTmcExxMdTVsbI=
 			</data>
 			<key>hash2</key>
 			<data>
-			wyhavA9Mb1X8T8L3kMA48sW3dUuQjQLX8Ab15YIcjjo=
+			x1dcvZzTIiXDAC1fe4xmiWGuBe81fPARg6sEbh1QsTs=
 			</data>
 		</dict>
 		<key>Modules/KlarnaPayments.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			B0fcsIeYfxd52z8bLwtrwrpndq4=
+			0iLA/on7eF2oj3+4B5w3bXZlUnk=
 			</data>
 			<key>hash2</key>
 			<data>
-			SI8YIdNfjwP6vMDfbZnWjZfhg9dVcmm/6gi73dRn4So=
+			fEJo/OA+X4J+ISU+Eju/weYhEy2VqnZuuiiZKiRwMwM=
 			</data>
 		</dict>
 		<key>Modules/KlarnaPayments.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			XKxvaHu+T7+U/6MNqBMwXhxKZC0=
+			k9Y3j6Pez165yEcfYcIoS7Lpu0Y=
 			</data>
 			<key>hash2</key>
 			<data>
-			QhBDKGhahxHBFbPAygxUsG+oq2vVue4qlx2sHyHWuE4=
+			OCP9SZJ4WfYRV9wT91LlS+hoicGK+DZsHBg+qQ3A/oY=
 			</data>
 		</dict>
 		<key>Modules/KlarnaPayments.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			yWlyCdJhFnQfO7IozeJIRfKR3M8=
+			BJ75TiTKxaAlIQpTgC5OFpRrfHY=
 			</data>
 			<key>hash2</key>
 			<data>
-			BqkF5jb+5iC8FEKgQWUxLmr9EeXWMAXG3QQKzY726Xw=
+			hSvdWdA/HIqcQNbI/XUSCdF4L4PGvFjYDoE0wrbf3LI=
 			</data>
 		</dict>
 		<key>Modules/KlarnaPayments.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			6EuQbSzV6S6Alnxkk1Qsq+UY6no=
+			PG+4QZqlFkNZ84fgWSQo64zjs8o=
 			</data>
 			<key>hash2</key>
 			<data>
-			JEuLyGMOc9CaUGdkZH4Y3Ch8uqzNBhdwoHxSqvg9y8Q=
+			aitcBG+NX0ZH3LnFieyjbcc/mw6mqtK/Rba3fq9W3wk=
 			</data>
 		</dict>
 		<key>Modules/KlarnaPayments.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			vKWgleke5OMmrtX8M6dVMVrfCsI=
+			qX2AeYARRlo4H11WfRMQDghWp6s=
 			</data>
 			<key>hash2</key>
 			<data>
-			ysX+RKnG/dgg2Wfg+Emj3nP8Z4WDCXHkfZ8zEe9v1zI=
+			EcwGdfclTdTL9d5zv1yyzVzHp5SpSTMtMRcsVBRFkAA=
 			</data>
 		</dict>
 		<key>Modules/KlarnaPayments.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			B0fcsIeYfxd52z8bLwtrwrpndq4=
+			0iLA/on7eF2oj3+4B5w3bXZlUnk=
 			</data>
 			<key>hash2</key>
 			<data>
-			SI8YIdNfjwP6vMDfbZnWjZfhg9dVcmm/6gi73dRn4So=
+			fEJo/OA+X4J+ISU+Eju/weYhEy2VqnZuuiiZKiRwMwM=
 			</data>
 		</dict>
 		<key>Modules/KlarnaPayments.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			vDRk6dBTCQdYUT4F64J+hhOqHfw=
+			PxkTR6SEh4VmzT5gyRNtKa9Hfns=
 			</data>
 			<key>hash2</key>
 			<data>
-			xfor79dW6wj8hQtrlYQx+3yM3oCuG967OiQVJ7L29VU=
+			Ya0MaPGoIG6Kay1CnT0zrDERx/QAnxMSxJHBbWOumHg=
 			</data>
 		</dict>
 		<key>Modules/KlarnaPayments.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			XD6FYmAnrqGqMm4fVs8Z8TpsPJk=
+			6NDagtMtQYpnanmVUGZBXzl23qE=
 			</data>
 			<key>hash2</key>
 			<data>
-			79kNBvobYH0bn9/0MP5VonHGtHDFxbjJNyNMmYR2/7U=
+			gYg5GKsxyh+5iIh4vnDY+NN+Kt8D8W+L1zesOfaMy5w=
 			</data>
 		</dict>
 		<key>Modules/KlarnaPayments.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			R2thNG6rhdj47ilwjXGukLNZ34Y=
+			ISWDnVvPwb61f2PwzArMm8/7kkc=
 			</data>
 			<key>hash2</key>
 			<data>
-			fl5YwJZtyCCE+wzFh8jFdJOjuYxnYxqTqDw1GAbYOFc=
+			5wlsQs7xnXPNkBcqr3dJ34PbqfUDCMLJZBJ1JksGai0=
 			</data>
 		</dict>
 		<key>Modules/KlarnaPayments.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			WmHAvVbd4GZpGNOt4KW/rg7UIu8=
+			wL/+CwQOfGvy04dJ7643HSxLTb8=
 			</data>
 			<key>hash2</key>
 			<data>
-			kQEVuoWfWdDS3ovPtpIc1jarUPCtPz12Mrl7ZZS3GvA=
+			Wvyu1NMSvjVhMDw6KHl4jlVNIeMCufcShjGy7LqFgaU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -199,11 +199,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			QfVSLUn9PbU+Cn8LTC/+5OdX5Tk=
+			iXqFbV3oe4xqfF92EiTxFag/x0M=
 			</data>
 			<key>hash2</key>
 			<data>
-			u/NytO1CULgQf1GNT8rk9UBxS4nSJXIVypDARZm+edQ=
+			D7apXGP0IDHzc8N6Jx3Sbz2nqfODnajvVTky6KDMDcE=
 			</data>
 		</dict>
 	</dict>

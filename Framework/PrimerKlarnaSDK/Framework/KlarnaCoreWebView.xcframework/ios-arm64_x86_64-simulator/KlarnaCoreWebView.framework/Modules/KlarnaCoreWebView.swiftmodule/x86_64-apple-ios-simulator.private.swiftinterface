@@ -353,7 +353,6 @@ public enum AuthenticationBrowserActionMessengerFactory {
   @_spi(KLARNA) public func updateTheme(in webView: WebKit.WKWebView)
   @_spi(KLARNA) public func changeEnabledProducts(_ products: KlarnaCore.KlarnaProducts)
   @_spi(KLARNA) public func registerAction(messenger: any KlarnaCoreWebView.ActionMessenger)
-  @_spi(KLARNA) public func setKlarnaAppAvailability()
   @_spi(KLARNA) public func sendMessage(_ message: KlarnaCoreWebView.WebViewMessage)
   @_spi(KLARNA) public func sendMessage(_ message: any KlarnaCoreWebView.ActionMessage)
   @_spi(KLARNA) public func shouldFollowNavigation(withRequest request: Foundation.URLRequest) -> Swift.Bool
@@ -443,6 +442,7 @@ extension WebKit.WKWebView {
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) @_Concurrency.MainActor @preconcurrency @objc dynamic public func webView(_ webView: WebKit.WKWebView, didFailProvisionalNavigation navigation: WebKit.WKNavigation!, withError error: any Swift.Error)
   #endif
+  @_spi(KLARNA) @_Concurrency.MainActor @preconcurrency @objc dynamic public func webViewWebContentProcessDidTerminate(_ webView: WebKit.WKWebView)
 }
 @_spi(KLARNA) extension KlarnaCoreWebView.InternalWebView : WebKit.WKUIDelegate {
   #if compiler(>=5.3) && $NonescapableTypes
@@ -462,6 +462,7 @@ extension WebKit.WKWebView {
   @_spi(KLARNA) func internalWebView(_ webView: KlarnaCoreWebView.InternalWebView, didReceiveRedirectForProvisionalNavigation navigation: WebKit.WKNavigation)
   @_spi(KLARNA) func internalWebView(_ webView: KlarnaCoreWebView.InternalWebView, didCommit navigation: WebKit.WKNavigation)
   @_spi(KLARNA) func internalWebView(_ webView: KlarnaCoreWebView.InternalWebView, didFinish navigation: WebKit.WKNavigation)
+  @_spi(KLARNA) func internalWebViewWebContentProcessDidTerminate(_ webView: KlarnaCoreWebView.InternalWebView)
   @_spi(KLARNA) func internalWebView(_ webView: KlarnaCoreWebView.InternalWebView, didFailProvisionalNavigation navigation: WebKit.WKNavigation, withError error: any Swift.Error)
   @_spi(KLARNA) func internalWebView(_ webView: KlarnaCoreWebView.InternalWebView, didFail navigation: WebKit.WKNavigation, withError error: any Swift.Error)
   @_spi(KLARNA) func webViewDidClose(_ webView: KlarnaCoreWebView.InternalWebView)
@@ -482,6 +483,7 @@ extension WebKit.WKWebView {
   @_spi(KLARNA) public func internalWebView(_ webView: KlarnaCoreWebView.InternalWebView, didCommit navigation: WebKit.WKNavigation)
   @_spi(KLARNA) public func internalWebView(_ webView: KlarnaCoreWebView.InternalWebView, didFinish navigation: WebKit.WKNavigation)
   @_spi(KLARNA) public func internalWebView(_ webView: KlarnaCoreWebView.InternalWebView, didFailProvisionalNavigation navigation: WebKit.WKNavigation, withError error: any Swift.Error)
+  @_spi(KLARNA) public func internalWebViewWebContentProcessDidTerminate(_ webView: KlarnaCoreWebView.InternalWebView)
   @_spi(KLARNA) public func internalWebView(_ webView: KlarnaCoreWebView.InternalWebView, didFail navigation: WebKit.WKNavigation, withError error: any Swift.Error)
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public func internalWebView(_ webView: KlarnaCoreWebView.InternalWebView, createWebViewWith configuration: WebKit.WKWebViewConfiguration, forNavigation navigationAction: WebKit.WKNavigationAction, withFeatures windowFeatures: WebKit.WKWindowFeatures) -> WebKit.WKWebView?

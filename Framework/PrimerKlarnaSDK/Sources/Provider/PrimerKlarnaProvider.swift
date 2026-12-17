@@ -62,7 +62,7 @@ public typealias PrimerKlarnaProviderDelegate = PrimerKlarnaProviderPaymentViewD
 public class PrimerKlarnaProvider: PrimerKlarnaProviding {
     // MARK: - Properties
     private let clientToken: String
-    private let paymentCategory: String
+    private let paymentCategory: String?
     private let urlScheme: String?
     
     // MARK: - Delegate
@@ -77,7 +77,7 @@ public class PrimerKlarnaProvider: PrimerKlarnaProviding {
     // MARK: - Init
     public init(
         clientToken: String,
-        paymentCategory: String,
+        paymentCategory: String?,
         urlScheme: String? = nil
     ) {
         self.clientToken = clientToken

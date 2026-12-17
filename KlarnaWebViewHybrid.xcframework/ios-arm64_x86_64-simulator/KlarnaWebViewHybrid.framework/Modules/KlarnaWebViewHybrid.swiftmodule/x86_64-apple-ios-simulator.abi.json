@@ -1,0 +1,2588 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "KlarnaWebViewHybrid",
+    "printedName": "KlarnaWebViewHybrid",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "KlarnaHybridSDK",
+        "printedName": "KlarnaHybridSDK",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaHybridSDK",
+                "printedName": "KlarnaWebViewHybrid.KlarnaHybridSDK",
+                "usr": "c:@M@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)init",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKCACycfc",
+            "moduleName": "KlarnaWebViewHybrid",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "klarnaInitData",
+            "printedName": "klarnaInitData",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(py)klarnaInitData",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC14klarnaInitDataSSSgvp",
+            "moduleName": "KlarnaWebViewHybrid",
+            "deprecated": true,
+            "declAttributes": [
+              "Dynamic",
+              "Available",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)klarnaInitData",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC14klarnaInitDataSSSgvg",
+                "moduleName": "KlarnaWebViewHybrid",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)setKlarnaInitData:",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC14klarnaInitDataSSSgvs",
+                "moduleName": "KlarnaWebViewHybrid",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "productOptions",
+            "printedName": "productOptions",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaProductOptions",
+                "printedName": "KlarnaCore.KlarnaProductOptions",
+                "usr": "c:@M@KlarnaCore@objc(cs)KlarnaProductOptions"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(py)productOptions",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC14productOptions0A4Core0a7ProductG0Cvp",
+            "moduleName": "KlarnaWebViewHybrid",
+            "objc_name": "productOptions",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaProductOptions",
+                    "printedName": "KlarnaCore.KlarnaProductOptions",
+                    "usr": "c:@M@KlarnaCore@objc(cs)KlarnaProductOptions"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)productOptions",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC14productOptions0A4Core0a7ProductG0Cvg",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "productOptions",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "fullscreenEventListener",
+            "printedName": "fullscreenEventListener",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any KlarnaWebViewHybrid.KlarnaFullscreenEventListener)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaFullscreenEventListener",
+                    "printedName": "any KlarnaWebViewHybrid.KlarnaFullscreenEventListener",
+                    "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaFullscreenEventListener"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(py)fullscreenEventListener",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC23fullscreenEventListenerAA0a10FullscreengH0_pSgvp",
+            "moduleName": "KlarnaWebViewHybrid",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any KlarnaWebViewHybrid.KlarnaFullscreenEventListener)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaFullscreenEventListener",
+                        "printedName": "any KlarnaWebViewHybrid.KlarnaFullscreenEventListener",
+                        "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaFullscreenEventListener"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)fullscreenEventListener",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC23fullscreenEventListenerAA0a10FullscreengH0_pSgvg",
+                "moduleName": "KlarnaWebViewHybrid",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any KlarnaWebViewHybrid.KlarnaFullscreenEventListener)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaFullscreenEventListener",
+                        "printedName": "any KlarnaWebViewHybrid.KlarnaFullscreenEventListener",
+                        "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaFullscreenEventListener"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)setFullscreenEventListener:",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC23fullscreenEventListenerAA0a10FullscreengH0_pSgvs",
+                "moduleName": "KlarnaWebViewHybrid",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(returnUrl:eventListener:resourceEndpoint:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaHybridSDK",
+                "printedName": "KlarnaWebViewHybrid.KlarnaHybridSDK",
+                "usr": "c:@M@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaHybridEventListener",
+                "printedName": "any KlarnaWebViewHybrid.KlarnaHybridEventListener",
+                "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaHybridEventListener"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaResourceEndpoint",
+                "printedName": "KlarnaCore.KlarnaResourceEndpoint",
+                "hasDefaultArg": true,
+                "usr": "c:@M@KlarnaCore@objc(cs)KlarnaResourceEndpoint"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)initWithReturnUrl:eventListener:resourceEndpoint:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC9returnUrl13eventListener16resourceEndpointAC10Foundation3URLV_AA0ad5EventI0_p0A4Core0a8ResourceK0Ctcfc",
+            "moduleName": "KlarnaWebViewHybrid",
+            "deprecated": true,
+            "declAttributes": [
+              "Dynamic",
+              "Convenience",
+              "Available",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(returnUrl:eventListener:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaHybridSDK",
+                "printedName": "KlarnaWebViewHybrid.KlarnaHybridSDK",
+                "usr": "c:@M@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaHybridEventListener",
+                "printedName": "any KlarnaWebViewHybrid.KlarnaHybridEventListener",
+                "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaHybridEventListener"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)initWithReturnUrl:eventListener:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC9returnUrl13eventListenerAC10Foundation3URLV_AA0ad5EventI0_ptcfc",
+            "moduleName": "KlarnaWebViewHybrid",
+            "deprecated": true,
+            "declAttributes": [
+              "Dynamic",
+              "Convenience",
+              "Available",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(returnUrl:klarnaEventListener:resourceEndpoint:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaHybridSDK",
+                "printedName": "KlarnaWebViewHybrid.KlarnaHybridSDK",
+                "usr": "c:@M@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaEventListener",
+                "printedName": "any KlarnaCore.KlarnaEventListener",
+                "usr": "c:@M@KlarnaCore@objc(pl)KlarnaEventListener"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaResourceEndpoint",
+                "printedName": "KlarnaCore.KlarnaResourceEndpoint",
+                "hasDefaultArg": true,
+                "usr": "c:@M@KlarnaCore@objc(cs)KlarnaResourceEndpoint"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)initWithReturnUrl:klarnaEventListener:resourceEndpoint:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC9returnUrl19klarnaEventListener16resourceEndpointAC10Foundation3URLV_0A4Core0aiJ0_pAJ0a8ResourceL0Ctcfc",
+            "moduleName": "KlarnaWebViewHybrid",
+            "deprecated": true,
+            "declAttributes": [
+              "Dynamic",
+              "Convenience",
+              "Available",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(returnUrl:klarnaEventListener:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaHybridSDK",
+                "printedName": "KlarnaWebViewHybrid.KlarnaHybridSDK",
+                "usr": "c:@M@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaEventListener",
+                "printedName": "any KlarnaCore.KlarnaEventListener",
+                "usr": "c:@M@KlarnaCore@objc(pl)KlarnaEventListener"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)initWithReturnUrl:klarnaEventListener:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC9returnUrl19klarnaEventListenerAC10Foundation3URLV_0A4Core0aiJ0_ptcfc",
+            "moduleName": "KlarnaWebViewHybrid",
+            "deprecated": true,
+            "declAttributes": [
+              "Dynamic",
+              "Convenience",
+              "Available",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(returnUrl:klarnaEventHandler:resourceEndpoint:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaHybridSDK",
+                "printedName": "KlarnaWebViewHybrid.KlarnaHybridSDK",
+                "usr": "c:@M@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaEventHandler",
+                "printedName": "any KlarnaCore.KlarnaEventHandler",
+                "usr": "c:@M@KlarnaCore@objc(pl)KlarnaEventHandler"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaResourceEndpoint",
+                "printedName": "KlarnaCore.KlarnaResourceEndpoint",
+                "hasDefaultArg": true,
+                "usr": "c:@M@KlarnaCore@objc(cs)KlarnaResourceEndpoint"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)initWithReturnUrl:klarnaEventHandler:resourceEndpoint:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC9returnUrl18klarnaEventHandler16resourceEndpointAC10Foundation3URLV_0A4Core0aiJ0_pAJ0a8ResourceL0Ctcfc",
+            "moduleName": "KlarnaWebViewHybrid",
+            "declAttributes": [
+              "Dynamic",
+              "Convenience",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(returnUrl:klarnaEventHandler:environment:region:resourceEndpoint:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaHybridSDK",
+                "printedName": "KlarnaWebViewHybrid.KlarnaHybridSDK",
+                "usr": "c:@M@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaEventHandler",
+                "printedName": "any KlarnaCore.KlarnaEventHandler",
+                "usr": "c:@M@KlarnaCore@objc(pl)KlarnaEventHandler"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaEnvironment",
+                "printedName": "KlarnaCore.KlarnaEnvironment",
+                "usr": "c:@M@KlarnaCore@objc(cs)KlarnaEnvironment"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaRegion",
+                "printedName": "KlarnaCore.KlarnaRegion",
+                "usr": "c:@M@KlarnaCore@objc(cs)KlarnaRegion"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaResourceEndpoint",
+                "printedName": "KlarnaCore.KlarnaResourceEndpoint",
+                "hasDefaultArg": true,
+                "usr": "c:@M@KlarnaCore@objc(cs)KlarnaResourceEndpoint"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)initWithReturnUrl:klarnaEventHandler:environment:region:resourceEndpoint:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC9returnUrl18klarnaEventHandler11environment6region16resourceEndpointAC10Foundation3URLV_0A4Core0aiJ0_pAL0A11EnvironmentCAL0A6RegionCAL0a8ResourceN0Ctcfc",
+            "moduleName": "KlarnaWebViewHybrid",
+            "declAttributes": [
+              "Dynamic",
+              "Convenience",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Function",
+            "name": "addWebView",
+            "printedName": "addWebView(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)addWebView:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC03addbC0yySo05WKWebC0CF",
+            "moduleName": "KlarnaWebViewHybrid",
+            "declAttributes": [
+              "Dynamic",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "newPageLoad",
+            "printedName": "newPageLoad(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)newPageLoadIn:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC11newPageLoad2inySo05WKWebC0C_tF",
+            "moduleName": "KlarnaWebViewHybrid",
+            "declAttributes": [
+              "Dynamic",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "newPageWillLoad",
+            "printedName": "newPageWillLoad(in:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)newPageWillLoadIn:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC15newPageWillLoad2inySo05WKWebC0C_tF",
+            "moduleName": "KlarnaWebViewHybrid",
+            "deprecated": true,
+            "declAttributes": [
+              "Dynamic",
+              "Available",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "shouldFollowNavigation",
+            "printedName": "shouldFollowNavigation(withRequest:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URLRequest",
+                "printedName": "Foundation.URLRequest",
+                "usr": "s:10Foundation10URLRequestV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)shouldFollowNavigationWithRequest:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC22shouldFollowNavigation11withRequestSb10Foundation10URLRequestV_tF",
+            "moduleName": "KlarnaWebViewHybrid",
+            "declAttributes": [
+              "Dynamic",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "deviceIdentifier",
+            "printedName": "deviceIdentifier()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(cm)deviceIdentifier",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC16deviceIdentifierSSyFZ",
+            "moduleName": "KlarnaWebViewHybrid",
+            "static": true,
+            "deprecated": true,
+            "declAttributes": [
+              "Final",
+              "Available",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "handleDeeplink",
+            "printedName": "handleDeeplink(withUrl:options:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[UIKit.UIApplication.OpenURLOptionsKey : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpenURLOptionsKey",
+                    "printedName": "UIKit.UIApplication.OpenURLOptionsKey",
+                    "usr": "c:@T@UIApplicationOpenURLOptionsKey"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(cm)handleDeeplinkWithUrl:options:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC14handleDeeplink7withUrl7optionsy10Foundation3URLV_SDySo30UIApplicationOpenURLOptionsKeyaypGtFZ",
+            "moduleName": "KlarnaWebViewHybrid",
+            "static": true,
+            "deprecated": true,
+            "declAttributes": [
+              "Final",
+              "Available",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "registerEventListener",
+            "printedName": "registerEventListener(withCallback:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(KlarnaCore.KlarnaEvent) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaEvent",
+                    "printedName": "KlarnaCore.KlarnaEvent",
+                    "usr": "c:@M@KlarnaCore@objc(cs)KlarnaEvent"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)registerEventListenerWithCallback:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC21registerEventListener12withCallbackyy0A4Core0aG0Cc_tF",
+            "moduleName": "KlarnaWebViewHybrid",
+            "deprecated": true,
+            "declAttributes": [
+              "Dynamic",
+              "Available",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "region",
+            "printedName": "region",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KlarnaCore.KlarnaRegion?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaRegion",
+                    "printedName": "KlarnaCore.KlarnaRegion",
+                    "usr": "c:@M@KlarnaCore@objc(cs)KlarnaRegion"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(py)region",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC6region0A4Core0A6RegionCSgvp",
+            "moduleName": "KlarnaWebViewHybrid",
+            "objc_name": "region",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KlarnaCore.KlarnaRegion?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaRegion",
+                        "printedName": "KlarnaCore.KlarnaRegion",
+                        "usr": "c:@M@KlarnaCore@objc(cs)KlarnaRegion"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)region",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC6region0A4Core0A6RegionCSgvg",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "region",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KlarnaCore.KlarnaRegion?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaRegion",
+                        "printedName": "KlarnaCore.KlarnaRegion",
+                        "usr": "c:@M@KlarnaCore@objc(cs)KlarnaRegion"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)setRegion:",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC6region0A4Core0A6RegionCSgvs",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "setRegion:",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "environment",
+            "printedName": "environment",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KlarnaCore.KlarnaEnvironment?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaEnvironment",
+                    "printedName": "KlarnaCore.KlarnaEnvironment",
+                    "usr": "c:@M@KlarnaCore@objc(cs)KlarnaEnvironment"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(py)environment",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC11environment0A4Core0A11EnvironmentCSgvp",
+            "moduleName": "KlarnaWebViewHybrid",
+            "objc_name": "environment",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KlarnaCore.KlarnaEnvironment?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaEnvironment",
+                        "printedName": "KlarnaCore.KlarnaEnvironment",
+                        "usr": "c:@M@KlarnaCore@objc(cs)KlarnaEnvironment"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)environment",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC11environment0A4Core0A11EnvironmentCSgvg",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "environment",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KlarnaCore.KlarnaEnvironment?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaEnvironment",
+                        "printedName": "KlarnaCore.KlarnaEnvironment",
+                        "usr": "c:@M@KlarnaCore@objc(cs)KlarnaEnvironment"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)setEnvironment:",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC11environment0A4Core0A11EnvironmentCSgvs",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "setEnvironment:",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "resourceEndpoint",
+            "printedName": "resourceEndpoint",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaResourceEndpoint",
+                "printedName": "KlarnaCore.KlarnaResourceEndpoint",
+                "usr": "c:@M@KlarnaCore@objc(cs)KlarnaResourceEndpoint"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(py)resourceEndpoint",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC16resourceEndpoint0A4Core0a8ResourceG0Cvp",
+            "moduleName": "KlarnaWebViewHybrid",
+            "objc_name": "resourceEndpoint",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaResourceEndpoint",
+                    "printedName": "KlarnaCore.KlarnaResourceEndpoint",
+                    "usr": "c:@M@KlarnaCore@objc(cs)KlarnaResourceEndpoint"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)resourceEndpoint",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC16resourceEndpoint0A4Core0a8ResourceG0Cvg",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "resourceEndpoint",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaResourceEndpoint",
+                    "printedName": "KlarnaCore.KlarnaResourceEndpoint",
+                    "usr": "c:@M@KlarnaCore@objc(cs)KlarnaResourceEndpoint"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)setResourceEndpoint:",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC16resourceEndpoint0A4Core0a8ResourceG0Cvs",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "setResourceEndpoint:",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "returnURL",
+            "printedName": "returnURL",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(py)returnURL",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC9returnURL10Foundation0G0VSgvp",
+            "moduleName": "KlarnaWebViewHybrid",
+            "objc_name": "returnURL",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URL?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)returnURL",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC9returnURL10Foundation0G0VSgvg",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "returnURL",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URL?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)setReturnURL:",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC9returnURL10Foundation0G0VSgvs",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "setReturnURL:",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "theme",
+            "printedName": "theme",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaTheme",
+                "printedName": "KlarnaCore.KlarnaTheme",
+                "usr": "c:@M@KlarnaCore@E@KlarnaTheme"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(py)theme",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC5theme0A4Core0A5ThemeOvp",
+            "moduleName": "KlarnaWebViewHybrid",
+            "objc_name": "theme",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaTheme",
+                    "printedName": "KlarnaCore.KlarnaTheme",
+                    "usr": "c:@M@KlarnaCore@E@KlarnaTheme"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)theme",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC5theme0A4Core0A5ThemeOvg",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "theme",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaTheme",
+                    "printedName": "KlarnaCore.KlarnaTheme",
+                    "usr": "c:@M@KlarnaCore@E@KlarnaTheme"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)setTheme:",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC5theme0A4Core0A5ThemeOvs",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "setTheme:",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "eventHandler",
+            "printedName": "eventHandler",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(any KlarnaCore.KlarnaEventHandler)?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaEventHandler",
+                    "printedName": "any KlarnaCore.KlarnaEventHandler",
+                    "usr": "c:@M@KlarnaCore@objc(pl)KlarnaEventHandler"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(py)eventHandler",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC12eventHandler0A4Core0a5EventG0_pSgvp",
+            "moduleName": "KlarnaWebViewHybrid",
+            "objc_name": "eventHandler",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any KlarnaCore.KlarnaEventHandler)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaEventHandler",
+                        "printedName": "any KlarnaCore.KlarnaEventHandler",
+                        "usr": "c:@M@KlarnaCore@objc(pl)KlarnaEventHandler"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)eventHandler",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC12eventHandler0A4Core0a5EventG0_pSgvg",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "eventHandler",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "(any KlarnaCore.KlarnaEventHandler)?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaEventHandler",
+                        "printedName": "any KlarnaCore.KlarnaEventHandler",
+                        "usr": "c:@M@KlarnaCore@objc(pl)KlarnaEventHandler"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)setEventHandler:",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC12eventHandler0A4Core0a5EventG0_pSgvs",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "setEventHandler:",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "loggingLevel",
+            "printedName": "loggingLevel",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaLoggingLevel",
+                "printedName": "KlarnaCore.KlarnaLoggingLevel",
+                "usr": "c:@M@KlarnaCore@E@KlarnaLoggingLevel"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(py)loggingLevel",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC12loggingLevel0A4Core0a7LoggingG0Ovp",
+            "moduleName": "KlarnaWebViewHybrid",
+            "objc_name": "loggingLevel",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaLoggingLevel",
+                    "printedName": "KlarnaCore.KlarnaLoggingLevel",
+                    "usr": "c:@M@KlarnaCore@E@KlarnaLoggingLevel"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)loggingLevel",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC12loggingLevel0A4Core0a7LoggingG0Ovg",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "loggingLevel",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaLoggingLevel",
+                    "printedName": "KlarnaCore.KlarnaLoggingLevel",
+                    "usr": "c:@M@KlarnaCore@E@KlarnaLoggingLevel"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)setLoggingLevel:",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC12loggingLevel0A4Core0a7LoggingG0Ovs",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "setLoggingLevel:",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "products",
+            "printedName": "products",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sh"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(py)products",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC8productsShySSGvp",
+            "moduleName": "KlarnaWebViewHybrid",
+            "objc_name": "products",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)products",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC8productsShySSGvg",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "products",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "enabledProducts",
+            "printedName": "enabledProducts",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<Swift.String>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sh"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(py)enabledProducts",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC15enabledProductsShySSGvp",
+            "moduleName": "KlarnaWebViewHybrid",
+            "objc_name": "enabledProducts",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)enabledProducts",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC15enabledProductsShySSGvg",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "enabledProducts",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Set",
+                    "printedName": "Swift.Set<Swift.String>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sh"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)setEnabledProducts:",
+                "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC15enabledProductsShySSGvs",
+                "moduleName": "KlarnaWebViewHybrid",
+                "objc_name": "setEnabledProducts:",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "sendEvent",
+            "printedName": "sendEvent(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaProductEvent",
+                "printedName": "KlarnaCore.KlarnaProductEvent",
+                "usr": "c:@M@KlarnaCore@objc(cs)KlarnaProductEvent"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK(im)sendEvent:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC9sendEventyy0A4Core0a7ProductG0CF",
+            "moduleName": "KlarnaWebViewHybrid",
+            "objc_name": "sendEvent:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@KlarnaWebViewHybrid@objc(cs)KlarnaHybridSDK",
+        "mangledName": "$s19KlarnaWebViewHybrid0aD3SDKC",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "RawDocComment"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "KlarnaMultiComponent",
+            "printedName": "KlarnaMultiComponent",
+            "usr": "c:@M@KlarnaCore@objc(pl)KlarnaMultiComponent",
+            "mangledName": "$s10KlarnaCore0A14MultiComponentP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "KlarnaComponent",
+            "printedName": "KlarnaComponent",
+            "usr": "c:@M@KlarnaCore@objc(pl)KlarnaComponent",
+            "mangledName": "$s10KlarnaCore0A9ComponentP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCoreWebView",
+        "printedName": "KlarnaCoreWebView",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCoreWebView",
+        "printedName": "KlarnaCoreWebView",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCoreWebView",
+        "printedName": "KlarnaCoreWebView",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCoreWebView",
+        "printedName": "KlarnaCoreWebView",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "JavaScriptCore",
+        "printedName": "JavaScriptCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid"
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid"
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCoreWebView",
+        "printedName": "KlarnaCoreWebView",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid"
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "KlarnaHybridEventListener",
+        "printedName": "KlarnaHybridEventListener",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "klarnaFailed",
+            "printedName": "klarnaFailed(inWebView:withError:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaWebView",
+                "printedName": "any KlarnaCore.KlarnaWebView",
+                "usr": "c:@M@KlarnaCore@objc(pl)KlarnaWebView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaError",
+                "printedName": "KlarnaCore.KlarnaError",
+                "usr": "c:@M@KlarnaCore@objc(cs)KlarnaError"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaHybridEventListener(im)klarnaFailedInWebView:withError:",
+            "mangledName": "$s19KlarnaWebViewHybrid0aD13EventListenerP12klarnaFailed02inbC09withErrory0A4Core0abC0_p_AG0aK0CtF",
+            "moduleName": "KlarnaWebViewHybrid",
+            "genericSig": "<τ_0_0 where τ_0_0 : KlarnaWebViewHybrid.KlarnaHybridEventListener>",
+            "sugared_genericSig": "<Self where Self : KlarnaWebViewHybrid.KlarnaHybridEventListener>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaHybridEventListener",
+        "mangledName": "$s19KlarnaWebViewHybrid0aD13EventListenerP",
+        "moduleName": "KlarnaWebViewHybrid",
+        "genericSig": "<τ_0_0 : KlarnaWebViewHybrid.KlarnaFullscreenEventListener>",
+        "sugared_genericSig": "<Self : KlarnaWebViewHybrid.KlarnaFullscreenEventListener>",
+        "deprecated": true,
+        "declAttributes": [
+          "AccessControl",
+          "ObjC",
+          "Available",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "KlarnaFullscreenEventListener",
+            "printedName": "KlarnaFullscreenEventListener",
+            "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaFullscreenEventListener",
+            "mangledName": "$s19KlarnaWebViewHybrid0A23FullscreenEventListenerP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "KlarnaFullscreenEventListener",
+        "printedName": "KlarnaFullscreenEventListener",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "klarnaWillShowFullscreen",
+            "printedName": "klarnaWillShowFullscreen(inWebView:completionHandler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaWebView",
+                "printedName": "any KlarnaCore.KlarnaWebView",
+                "usr": "c:@M@KlarnaCore@objc(pl)KlarnaWebView"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaFullscreenEventListener(im)klarnaWillShowFullscreenInWebView:completionHandler:",
+            "mangledName": "$s19KlarnaWebViewHybrid0A23FullscreenEventListenerP014klarnaWillShowE002inbC017completionHandlery0A4Core0abC0_p_yyctF",
+            "moduleName": "KlarnaWebViewHybrid",
+            "genericSig": "<τ_0_0 where τ_0_0 : KlarnaWebViewHybrid.KlarnaFullscreenEventListener>",
+            "sugared_genericSig": "<Self where Self : KlarnaWebViewHybrid.KlarnaFullscreenEventListener>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "klarnaDidShowFullscreen",
+            "printedName": "klarnaDidShowFullscreen(inWebView:completionHandler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaWebView",
+                "printedName": "any KlarnaCore.KlarnaWebView",
+                "usr": "c:@M@KlarnaCore@objc(pl)KlarnaWebView"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaFullscreenEventListener(im)klarnaDidShowFullscreenInWebView:completionHandler:",
+            "mangledName": "$s19KlarnaWebViewHybrid0A23FullscreenEventListenerP013klarnaDidShowE002inbC017completionHandlery0A4Core0abC0_p_yyctF",
+            "moduleName": "KlarnaWebViewHybrid",
+            "genericSig": "<τ_0_0 where τ_0_0 : KlarnaWebViewHybrid.KlarnaFullscreenEventListener>",
+            "sugared_genericSig": "<Self where Self : KlarnaWebViewHybrid.KlarnaFullscreenEventListener>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "klarnaWillHideFullscreen",
+            "printedName": "klarnaWillHideFullscreen(inWebView:completionHandler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaWebView",
+                "printedName": "any KlarnaCore.KlarnaWebView",
+                "usr": "c:@M@KlarnaCore@objc(pl)KlarnaWebView"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaFullscreenEventListener(im)klarnaWillHideFullscreenInWebView:completionHandler:",
+            "mangledName": "$s19KlarnaWebViewHybrid0A23FullscreenEventListenerP014klarnaWillHideE002inbC017completionHandlery0A4Core0abC0_p_yyctF",
+            "moduleName": "KlarnaWebViewHybrid",
+            "genericSig": "<τ_0_0 where τ_0_0 : KlarnaWebViewHybrid.KlarnaFullscreenEventListener>",
+            "sugared_genericSig": "<Self where Self : KlarnaWebViewHybrid.KlarnaFullscreenEventListener>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "klarnaDidHideFullscreen",
+            "printedName": "klarnaDidHideFullscreen(inWebView:completionHandler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaWebView",
+                "printedName": "any KlarnaCore.KlarnaWebView",
+                "usr": "c:@M@KlarnaCore@objc(pl)KlarnaWebView"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaFullscreenEventListener(im)klarnaDidHideFullscreenInWebView:completionHandler:",
+            "mangledName": "$s19KlarnaWebViewHybrid0A23FullscreenEventListenerP013klarnaDidHideE002inbC017completionHandlery0A4Core0abC0_p_yyctF",
+            "moduleName": "KlarnaWebViewHybrid",
+            "genericSig": "<τ_0_0 where τ_0_0 : KlarnaWebViewHybrid.KlarnaFullscreenEventListener>",
+            "sugared_genericSig": "<Self where Self : KlarnaWebViewHybrid.KlarnaFullscreenEventListener>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment",
+              "ObjC"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "c:@M@KlarnaWebViewHybrid@objc(pl)KlarnaFullscreenEventListener",
+        "mangledName": "$s19KlarnaWebViewHybrid0A23FullscreenEventListenerP",
+        "moduleName": "KlarnaWebViewHybrid",
+        "genericSig": "<τ_0_0 : AnyObject>",
+        "sugared_genericSig": "<Self : AnyObject>",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCoreWebView",
+        "printedName": "KlarnaCoreWebView",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaWebViewHybrid",
+        "declAttributes": [
+          "Exported",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "WebViewAssetsControllerImpl",
+        "printedName": "WebViewAssetsControllerImpl",
+        "declKind": "Class",
+        "usr": "s:17KlarnaCoreWebView0cD20AssetsControllerImplC",
+        "mangledName": "$s17KlarnaCoreWebView0cD20AssetsControllerImplC",
+        "moduleName": "KlarnaCoreWebView",
+        "declAttributes": [
+          "SPIAccessControl"
+        ],
+        "spi_group_names": [
+          "KLARNA"
+        ],
+        "superclassUsr": "s:10KlarnaCore0B20AssetsControllerImplC",
+        "isExternal": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "KlarnaCore.CoreAssetsControllerImpl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "WebViewAssetsController",
+            "printedName": "WebViewAssetsController",
+            "usr": "s:17KlarnaCoreWebView0cD16AssetsControllerP",
+            "mangledName": "$s17KlarnaCoreWebView0cD16AssetsControllerP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CoreAssetsController",
+            "printedName": "CoreAssetsController",
+            "usr": "s:10KlarnaCore0B16AssetsControllerP",
+            "mangledName": "$s10KlarnaCore0B16AssetsControllerP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/HybridSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 259,
+      "length": 29,
+      "value": "\"hybridControllerInitialized\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/HybridSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 374,
+      "length": 37,
+      "value": "\"hybridShouldFollowNavigationStarted\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/HybridSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 500,
+      "length": 39,
+      "value": "\"hybridShouldFollowNavigationSucceeded\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/HybridSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 625,
+      "length": 36,
+      "value": "\"hybridShouldFollowNavigationFailed\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/HybridSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 742,
+      "length": 31,
+      "value": "\"hybridSendProductEventStarted\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/HybridSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 855,
+      "length": 33,
+      "value": "\"hybridSendProductEventSucceeded\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/HybridSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 967,
+      "length": 30,
+      "value": "\"hybridSendProductEventFailed\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/HybridSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1063,
+      "length": 16,
+      "value": "\"debugModeInUse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/HybridSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1187,
+      "length": 16,
+      "value": "\"UrlBlacklisted\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/HybridSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1297,
+      "length": 44,
+      "value": "\"The URL matches a blacklisted URL pattern.\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/HybridSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1393,
+      "length": 26,
+      "value": "\"SdkIntegrationNotEnabled\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/HybridSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1461,
+      "length": 22,
+      "value": "\"The SDK is disabled.\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Analytics\/Payload\/HybridSendComponentEventPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 336,
+      "length": 26,
+      "value": "\"hybridSendComponentEvent\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/Debug\/HybridSDKController+Debug.swift",
+      "kind": "BooleanLiteral",
+      "offset": 388,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaWebViewHybrid\/Sources\/Internal\/Hybrid\/HybridSDKController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1651,
+      "length": 5,
+      "value": "false"
+    }
+  ]
+}

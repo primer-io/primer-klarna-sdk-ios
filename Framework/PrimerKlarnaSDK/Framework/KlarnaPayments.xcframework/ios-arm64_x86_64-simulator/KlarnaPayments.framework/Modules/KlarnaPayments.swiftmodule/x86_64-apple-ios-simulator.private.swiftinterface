@@ -40,6 +40,7 @@ import _SwiftConcurrencyShims
   final public let collectedShippingAddress: Swift.String?
   final public let merchantReference1: Swift.String?
   final public let merchantReference2: Swift.String?
+  final public let paymentMethodCategories: [Swift.String]?
   @objc deinit
 }
 @objc final public class KlarnaExpressCheckoutButtonOptions : ObjectiveC.NSObject {
@@ -111,9 +112,12 @@ public protocol KlarnaPaymentViewDelegate : KlarnaCore.KlarnaEventHandler {
 @available(*, deprecated, message: "Deprecated for the same class without an 's'.")
 public typealias KlarnaPaymentsError = KlarnaCore.KlarnaPaymentError
 @objc extension KlarnaPayments.KlarnaPaymentView {
-  @objc @_Concurrency.MainActor @preconcurrency dynamic public var category: Swift.String {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @_Concurrency.MainActor @preconcurrency dynamic public var category: Swift.String? {
     @objc get
+    @objc set
   }
+  #endif
   @objc @_Concurrency.MainActor @preconcurrency dynamic public var isLoaded: Swift.Bool {
     @objc get
   }
@@ -123,13 +127,25 @@ public typealias KlarnaPaymentsError = KlarnaCore.KlarnaPaymentError
   @objc @_Concurrency.MainActor @preconcurrency dynamic public var paymentOptions: KlarnaCore.KlarnaPaymentOptions {
     @objc get
   }
-  @objc @_Concurrency.MainActor @preconcurrency convenience dynamic public init(category: Swift.String, eventListener: any KlarnaPayments.KlarnaPaymentEventListener)
-  @objc @_Concurrency.MainActor @preconcurrency convenience dynamic public init(category: Swift.String, returnUrl: Foundation.URL, eventListener: any KlarnaPayments.KlarnaPaymentEventListener)
-  @objc @_Concurrency.MainActor @preconcurrency convenience dynamic public init(category: Swift.String, returnUrl: Foundation.URL, eventListener: any KlarnaPayments.KlarnaPaymentEventListener, environment: KlarnaCore.KlarnaEnvironment, region: KlarnaCore.KlarnaRegion)
-  @objc @_Concurrency.MainActor @preconcurrency convenience dynamic public init(category: Swift.String, eventListener: any KlarnaPayments.KlarnaPaymentEventListener, resourceEndpoint: KlarnaCore.KlarnaResourceEndpoint)
-  @objc @_Concurrency.MainActor @preconcurrency convenience dynamic public init(category: Swift.String, returnUrl: Foundation.URL, eventListener: any KlarnaPayments.KlarnaPaymentEventListener, resourceEndpoint: KlarnaCore.KlarnaResourceEndpoint)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @_Concurrency.MainActor @preconcurrency convenience dynamic public init(category: Swift.String?, eventListener: any KlarnaPayments.KlarnaPaymentEventListener)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @_Concurrency.MainActor @preconcurrency convenience dynamic public init(category: Swift.String?, returnUrl: Foundation.URL, eventListener: any KlarnaPayments.KlarnaPaymentEventListener)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @_Concurrency.MainActor @preconcurrency convenience dynamic public init(category: Swift.String?, returnUrl: Foundation.URL, eventListener: any KlarnaPayments.KlarnaPaymentEventListener, environment: KlarnaCore.KlarnaEnvironment, region: KlarnaCore.KlarnaRegion)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @_Concurrency.MainActor @preconcurrency convenience dynamic public init(category: Swift.String?, eventListener: any KlarnaPayments.KlarnaPaymentEventListener, resourceEndpoint: KlarnaCore.KlarnaResourceEndpoint)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @_Concurrency.MainActor @preconcurrency convenience dynamic public init(category: Swift.String?, returnUrl: Foundation.URL, eventListener: any KlarnaPayments.KlarnaPaymentEventListener, resourceEndpoint: KlarnaCore.KlarnaResourceEndpoint)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @available(*, deprecated, message: "Use the new initializer instead.")
-  @nonobjc @_Concurrency.MainActor @preconcurrency convenience public init(clientToken: Swift.String, category: Swift.String, returnUrl: Foundation.URL, delegate: any KlarnaPayments.KlarnaPaymentViewDelegate, resourceEndpoint: KlarnaCore.KlarnaResourceEndpoint = .alternative1)
+  @nonobjc @_Concurrency.MainActor @preconcurrency convenience public init(clientToken: Swift.String, category: Swift.String?, returnUrl: Foundation.URL, delegate: any KlarnaPayments.KlarnaPaymentViewDelegate, resourceEndpoint: KlarnaCore.KlarnaResourceEndpoint = .alternative1)
+  #endif
 }
 @objc extension KlarnaPayments.KlarnaPaymentView {
   @objc @_Concurrency.MainActor @preconcurrency dynamic public func initialize(clientToken: Swift.String, returnUrl: Foundation.URL)
@@ -234,7 +250,6 @@ public typealias KlarnaPaymentsError = KlarnaCore.KlarnaPaymentError
   }
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc @_Concurrency.MainActor @preconcurrency public class KlarnaPaymentViewDebug : KlarnaPayments.KlarnaPaymentView {
-  @_Concurrency.MainActor @preconcurrency public func registerTestAppDelegate(_ delegate: @escaping (KlarnaCore.KlarnaDebugEvent) -> Swift.Void)
   @_Concurrency.MainActor @preconcurrency public func loadUrl(_ url: Foundation.URL)
   @_Concurrency.MainActor @preconcurrency public func evaluateJS(_ script: Swift.String)
   @_Concurrency.MainActor @preconcurrency public func clearWebViewCookies()

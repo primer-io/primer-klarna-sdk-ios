@@ -105,14 +105,15 @@ import os
     @_spi(KLARNA) get
   }
 }
-@_spi(KLARNA) public struct AuthenticationBrowserPayload : KlarnaCore.AnalyticsPayload {
+@_spi(KLARNA) public struct AuthenticationBrowserPayload : KlarnaCore.AnalyticsPayload, Swift.Codable {
   @_spi(KLARNA) public var identifier: Swift.String
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public init(url: Swift.String?, redirectUri: Swift.String?, isAuthenticationBrowserSupported: Swift.Bool?)
   #endif
-  @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
+  @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
+  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
-@_spi(KLARNA) @_hasMissingDesignatedInitializers public class AuthenticationBrowser {
+@_spi(KLARNA) @_hasMissingDesignatedInitializers final public class AuthenticationBrowser {
   @_spi(KLARNA) public static let redirectUriScheme: Swift.String
   @_spi(KLARNA) public static func redirectUri() -> Swift.String
   #if compiler(>=5.3) && $NonescapableTypes
@@ -127,16 +128,7 @@ public enum AuthenticationBrowserControllerFactory {
   #endif
 }
 @_spi(KLARNA) public protocol AuthenticationBrowserProtocol : AnyObject {
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) func authSession(with url: Foundation.URL, redirect: KlarnaCore.AuthenticationBrowserRedirect, isEphemeralSession: Swift.Bool, completion: @escaping (KlarnaCore.AuthenticationBrowserSessionResult) -> Swift.Void)
-  #endif
-  @_spi(KLARNA) func canStartSession() -> Swift.Bool
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) @available(iOS 13.0, *)
-  var contextProvider: (any AuthenticationServices.ASWebAuthenticationPresentationContextProviding)? { get set }
-  #endif
   @_spi(KLARNA) func isAllowlisted(url: Foundation.URL) -> Swift.Bool
-  @_spi(KLARNA) func start() -> Swift.Bool
   @_spi(KLARNA) func showAuthenticationBrowser(with request: KlarnaCore.ShowAuthenticationBrowserRequest, completion: @escaping (KlarnaCore.ShowAuthenticationBrowserResponse) -> Swift.Void)
 }
 @_spi(KLARNA) public enum AuthenticationBrowserRedirect : Swift.Equatable {
@@ -180,10 +172,7 @@ public enum AuthenticationBrowserControllerFactory {
 }
 @_spi(KLARNA) public protocol ExternalAppControllerProtocol : AnyObject {
   @_spi(KLARNA) func canOpen(_ appScheme: Foundation.URL) -> KlarnaCore.ExternalAppAvailability
-  @_spi(KLARNA) func open(_ appSchema: Foundation.URL, result: @escaping (Swift.Bool) -> Swift.Void)
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) func open(_ appSchema: Foundation.URL, options: [UIKit.UIApplication.OpenExternalURLOptionsKey : Any]?, result: @escaping (Swift.Bool) -> Swift.Void)
-  #endif
+  @_spi(KLARNA) func open(_ appSchema: Foundation.URL, universalLinksOnly: Swift.Bool, result: @escaping (Swift.Bool) -> Swift.Void)
 }
 @_spi(KLARNA) public protocol PersistenceStorageControllerProtocol : AnyObject {
   #if compiler(>=5.3) && $NonescapableTypes
@@ -201,6 +190,22 @@ public enum AuthenticationBrowserControllerFactory {
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public static func create(dependencyContainer: (any KlarnaCore.DependencyContainer)?, secure: Swift.Bool = false) -> any KlarnaCore.PersistenceStorageControllerProtocol
   #endif
+}
+@_spi(KLARNA) public enum SandboxBrowserControllerError : Foundation.LocalizedError {
+  @_spi(KLARNA) case unsafeUrl
+  @_spi(KLARNA) case urlNotAllowlisted
+  @_spi(KLARNA) case alreadyShowing
+  @_spi(KLARNA) case failedToShow
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public var errorDescription: Swift.String? {
+    @_spi(KLARNA) get
+  }
+  #endif
+  @_spi(KLARNA) public static func == (a: KlarnaCore.SandboxBrowserControllerError, b: KlarnaCore.SandboxBrowserControllerError) -> Swift.Bool
+  @_spi(KLARNA) public func hash(into hasher: inout Swift.Hasher)
+  @_spi(KLARNA) public var hashValue: Swift.Int {
+    @_spi(KLARNA) get
+  }
 }
 @_spi(KLARNA) public enum SandboxBrowserControllerFactory {
   #if compiler(>=5.3) && $NonescapableTypes
@@ -226,9 +231,6 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) var paymentsLibraryLibVersion: Swift.String? { get set }
   #endif
   @_spi(KLARNA) var stagingEnabled: Swift.Bool { get set }
-  @_spi(KLARNA) var isListeningCallbacks: Swift.Bool { get }
-  @_spi(KLARNA) func registerCallbacks(_ callback: @escaping (KlarnaCore.KlarnaDebugEvent) -> Swift.Void)
-  @_spi(KLARNA) func registerCallbackEvent(_ event: KlarnaCore.KlarnaDebugEvent)
   @_spi(KLARNA) func debugEnabledByHostApp() -> Swift.Bool
   @_spi(KLARNA) func isRunningInTestApp() -> Swift.Bool
   #if compiler(>=5.3) && $NonescapableTypes
@@ -238,75 +240,13 @@ public enum AuthenticationBrowserControllerFactory {
 }
 @_spi(KLARNA) @_hasMissingDesignatedInitializers final public class DebugManagerFactory {
   #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public static func createDebugManager(paymentsLibraryLibUrl: Swift.String? = nil, paymentsLibraryAppVersion: Swift.String? = nil, paymentsLibraryLibVersion: Swift.String? = nil, isListeningCallbacksValue: Swift.Bool = false, callback: ((KlarnaCore.KlarnaDebugEvent) -> Swift.Void)? = nil) -> any KlarnaCore.DebugManager
+  @_spi(KLARNA) public static func createDebugManager(paymentsLibraryLibUrl: Swift.String? = nil, paymentsLibraryAppVersion: Swift.String? = nil, paymentsLibraryLibVersion: Swift.String? = nil) -> any KlarnaCore.DebugManager
   #endif
   @_spi(KLARNA) public static var stagingEnabled: Swift.Bool {
     @_spi(KLARNA) get
     @_spi(KLARNA) set
   }
   @_spi(KLARNA) @objc deinit
-}
-@_spi(KLARNA) public class AnalyticsData : Swift.Codable {
-  @_spi(KLARNA) public var meta: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var device: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var merchant: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var sdk: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var sdkConfig: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var messageBridge: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var component: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var messageQueueController: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var webViewMessage: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var webViewWrapper: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var internalBrowser: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var webViewCommunicationManager: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var payments: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var paymentViewCallback: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var riskData: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var webView: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var error: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var paymentsError: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var paymentView: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var osm: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var postPurchase: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var checkout: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var evalError: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var balcklisted: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var movingFullscreen: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var externalApp: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var returnUrl: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var debugClass: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var componentStatus: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var sandboxedInternalBrowser: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var standaloneWebView: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var eventListener: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var expressButton: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var merchantEvent: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var signIn: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var signInButton: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var signInSdk: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var signInIdpConfiguration: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var signInAuth: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var signInRedirect: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var signInTokenExchangeRequest: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var signInTokenExchangeResponse: [Swift.String : Swift.String]?
-  @_spi(KLARNA) public var signInIdToken: [Swift.String : Swift.String]?
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public init(sessionId: Swift.String, componentId: Swift.String? = nil, integrationName: Swift.String)
-  #endif
-  @_spi(KLARNA) public func updateWithEvent(event: KlarnaCore.AnalyticsEvent)
-  @_spi(KLARNA) public func clearEphemeralData()
-  @_spi(KLARNA) public func loadDeviceData()
-  @_spi(KLARNA) public func loadMerchantData()
-  @_spi(KLARNA) public func loadSdkData()
-  @_spi(KLARNA) public func loadSdkConfigData(version: Swift.String)
-  @_spi(KLARNA) public func setHandshakeFeatures(_ features: Swift.String)
-  @_spi(KLARNA) public func setJsBridgeVersion(_ version: Swift.String)
-  @_spi(KLARNA) public func setUsingDeprecatedApi(_ usingDeprecated: Swift.Bool)
-  @_spi(KLARNA) public func setKlarnaAppAvailability(klarnaAvailable: Swift.Bool, klarnaConsentAvailable: Swift.Bool)
-  @_spi(KLARNA) public func setCrossPlatform(_ platform: Swift.String)
-  @_spi(KLARNA) @objc deinit
-  @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
-  @_spi(KLARNA) required public init(from decoder: any Swift.Decoder) throws
 }
 @_spi(KLARNA) public typealias AnalyticsEventLevel = KlarnaCore.AnalyticsEvent.EventLevel
 @_spi(KLARNA) public protocol AnalyticsPayload {
@@ -330,7 +270,6 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) final public let level: KlarnaCore.AnalyticsEvent.EventLevel
   @_spi(KLARNA) public var payload: [Swift.String : KlarnaCore.AnyEncodable]
   @_spi(KLARNA) public init(name: Swift.String, level: KlarnaCore.AnalyticsEvent.EventLevel = .debug)
-  @_spi(KLARNA) open func setEphemeralEventData(into analyticsData: KlarnaCore.AnalyticsData)
   @_spi(KLARNA) public class Builder {
     @_spi(KLARNA) public init(event: KlarnaCore.AnalyticsEvent)
     @_spi(KLARNA) @discardableResult
@@ -350,13 +289,8 @@ public enum AuthenticationBrowserControllerFactory {
 }
 @_spi(KLARNA) public protocol AnalyticsManager : AnyObject {
   @_spi(KLARNA) var sessionId: Swift.String { get }
-  @_spi(KLARNA) var data: KlarnaCore.AnalyticsData { get }
-  @_spi(KLARNA) func intitializeManager()
   @_spi(KLARNA) func track(_ event: KlarnaCore.AnalyticsEvent)
-  @_spi(KLARNA) func loadHandshakeFeatures(_ features: Swift.String)
   @_spi(KLARNA) func updateCrossplatform()
-  @_spi(KLARNA) func setKlarnaAppAvailability(klarnaAvailable: Swift.Bool, klarnaConsentAvailable: Swift.Bool)
-  @_spi(KLARNA) func setJsBridgeVersion(_ version: Swift.String)
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) func logEvent(_ event: KlarnaCore.AnalyticsEvent.Builder?)
   #endif
@@ -364,23 +298,13 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) func logEvent(_ event: KlarnaCore.Event)
   @_spi(KLARNA) func logEvent(_ event: KlarnaCore.Event, payloads: [any KlarnaCore.AnalyticsPayload])
 }
-@_spi(KLARNA) extension KlarnaCore.AnalyticsManager {
-  @_spi(KLARNA) public func setJsBridgeVersion(_ version: Swift.String)
-}
 @_spi(KLARNA) open class AnalyticsManagerImpl : KlarnaCore.AnalyticsManager {
   @_spi(KLARNA) final public let sessionId: Swift.String
-  @_spi(KLARNA) public var data: KlarnaCore.AnalyticsData {
-    @_spi(KLARNA) get
-  }
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public init(integrationController: KlarnaCore.IntegrationController?, networkClient: (any KlarnaCore.NetworkClient)?, debugManager: (any KlarnaCore.DebugManager)?, configManager: KlarnaCore.AssetManager<KlarnaCore.SDKConfiguration>?)
   #endif
   @_spi(KLARNA) open func track(_ event: KlarnaCore.AnalyticsEvent)
-  @_spi(KLARNA) public func intitializeManager()
-  @_spi(KLARNA) public func loadHandshakeFeatures(_ features: Swift.String)
-  @_spi(KLARNA) open func setJsBridgeVersion(_ version: Swift.String)
   @_spi(KLARNA) public func updateCrossplatform()
-  @_spi(KLARNA) public func setKlarnaAppAvailability(klarnaAvailable: Swift.Bool, klarnaConsentAvailable: Swift.Bool)
   @_spi(KLARNA) open func logEvent(_ event: KlarnaCore.Event, payloads: [any KlarnaCore.AnalyticsPayload])
   @_spi(KLARNA) @objc deinit
 }
@@ -409,9 +333,44 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) public static let componentResourceEndpointSet: KlarnaCore.Event
   @_spi(KLARNA) public static let componentThemeSet: KlarnaCore.Event
   @_spi(KLARNA) public static let eventListenerSet: KlarnaCore.Event
+  @_spi(KLARNA) public static let eventHandlerSet: KlarnaCore.Event
+  @_spi(KLARNA) public static let sdkIntegrationNotEnabled: KlarnaCore.Event
 }
 @_spi(KLARNA) extension KlarnaCore.Event {
   @_spi(KLARNA) public static let internalError: KlarnaCore.Event
+}
+@_spi(KLARNA) extension KlarnaCore.AnalyticsPayload where Self : Swift.Encodable {
+  @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
+}
+@_spi(KLARNA) public struct ApiResponsePayload : KlarnaCore.AnalyticsPayload {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public init(code: Swift.String?, correlationId: Swift.String?)
+  #endif
+  @_spi(KLARNA) public let identifier: Swift.String
+  @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public static func create(networkResponse: KlarnaCore.NetworkResponse?) -> KlarnaCore.ApiResponsePayload
+  #endif
+}
+@_spi(KLARNA) public struct CallbackErrorPayload : KlarnaCore.AnalyticsPayload {
+  @_spi(KLARNA) public let identifier: Swift.String
+  @_spi(KLARNA) public let name: Swift.String
+  @_spi(KLARNA) public let message: Swift.String
+  @_spi(KLARNA) public let isFatal: Swift.Bool
+  @_spi(KLARNA) public init(name: Swift.String, message: Swift.String, isFatal: Swift.Bool)
+  @_spi(KLARNA) public init(error: KlarnaCore.KlarnaError)
+  @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
+}
+@_spi(KLARNA) public struct CallbackPayload : KlarnaCore.AnalyticsPayload {
+  @_spi(KLARNA) public let identifier: Swift.String
+  @_spi(KLARNA) public let className: Swift.String
+  @_spi(KLARNA) public let instanceId: Swift.String?
+  @_spi(KLARNA) public let method: Swift.String
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public init(className: Swift.String, instanceId: Swift.String?, method: Swift.String)
+  #endif
+  @_spi(KLARNA) public init(callback: Swift.AnyObject, method: Swift.String)
+  @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
 }
 @_spi(KLARNA) public struct DebugClassPayload : KlarnaCore.AnalyticsPayload {
   @_spi(KLARNA) public var identifier: Swift.String
@@ -419,7 +378,7 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) public init(className: Swift.String)
   @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
 }
-@_spi(KLARNA) public struct ErrorPayload : KlarnaCore.AnalyticsPayload {
+@_spi(KLARNA) public struct ErrorPayload : KlarnaCore.AnalyticsPayload, Swift.Codable {
   @_spi(KLARNA) public var identifier: Swift.String
   @_spi(KLARNA) public var name: Swift.String?
   @_spi(KLARNA) public var message: Swift.String?
@@ -427,7 +386,8 @@ public enum AuthenticationBrowserControllerFactory {
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public init(name: Swift.String?, message: Swift.String?)
   #endif
-  @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
+  @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
+  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
 @_spi(KLARNA) public struct EvaluationErrorPayload : KlarnaCore.AnalyticsPayload {
   @_spi(KLARNA) public var identifier: Swift.String
@@ -439,14 +399,15 @@ public enum AuthenticationBrowserControllerFactory {
   #endif
   @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
 }
-@_spi(KLARNA) public struct EventListenerPayload : KlarnaCore.AnalyticsPayload {
+@_spi(KLARNA) public struct EventListenerPayload : KlarnaCore.AnalyticsPayload, Swift.Codable {
   @_spi(KLARNA) public var identifier: Swift.String
   @_spi(KLARNA) public var eventListener: Swift.String?
   @_spi(KLARNA) public var className: Swift.String?
   @_spi(KLARNA) public init(eventListener: Swift.String, className: Swift.String)
-  @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
+  @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
+  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
-@_spi(KLARNA) public struct KlarnaComponentPayload : KlarnaCore.AnalyticsPayload {
+@_spi(KLARNA) public struct KlarnaComponentPayload : KlarnaCore.AnalyticsPayload, Swift.Codable {
   @_spi(KLARNA) public var identifier: Swift.String
   @_spi(KLARNA) public var products: Swift.String?
   @_spi(KLARNA) public var region: Swift.String?
@@ -455,47 +416,46 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) public var loggingLevel: Swift.String?
   @_spi(KLARNA) public var resourceEndpoint: Swift.String?
   @_spi(KLARNA) public var returnUrl: Swift.String?
-  @_spi(KLARNA) public var params: [KlarnaCore.KlarnaEventParamKey : Any]?
+  @_spi(KLARNA) public var params: Swift.String?
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public init(products: Swift.String? = nil, region: Swift.String? = nil, environment: Swift.String? = nil, theme: Swift.String? = nil, loggingLevel: Swift.String? = nil, resourceEndpoint: Swift.String? = nil, returnUrl: Foundation.URL? = nil, params: [KlarnaCore.KlarnaEventParamKey : Any]? = nil)
   #endif
-  @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
+  @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
+  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
-@_spi(KLARNA) public struct ResultPayload : KlarnaCore.AnalyticsPayload {
+@_spi(KLARNA) public struct ResultPayload : KlarnaCore.AnalyticsPayload, Swift.Codable {
   @_spi(KLARNA) public let identifier: Swift.String
   @_spi(KLARNA) public static func from(_ bool: Swift.Bool) -> KlarnaCore.ResultPayload
   @_spi(KLARNA) public init(result: Swift.String)
-  @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
+  @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
+  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
 @_spi(KLARNA) public class SdkPayload : KlarnaCore.AnalyticsPayload {
   @_spi(KLARNA) public var identifier: Swift.String
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public init(integration name: Swift.String?)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) @discardableResult
-  public func addFeatures(features: [Swift.String]?) -> KlarnaCore.SdkPayload
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) @discardableResult
-  public func addFeatures(features: Swift.String?) -> KlarnaCore.SdkPayload
-  #endif
+  @_spi(KLARNA) public init()
   @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
   @_spi(KLARNA) @objc deinit
 }
-@_spi(KLARNA) public struct URLPayload : KlarnaCore.AnalyticsPayload {
+@_spi(KLARNA) extension KlarnaCore.AuthorizationClientType {
+  @_spi(KLARNA) public var analyticsValue: Swift.String {
+    @_spi(KLARNA) get
+  }
+}
+@_spi(KLARNA) public struct URLPayload : KlarnaCore.AnalyticsPayload, Swift.Codable {
   @_spi(KLARNA) public let identifier: Swift.String
   @_spi(KLARNA) public let url: Swift.String
   @_spi(KLARNA) public init(url: Swift.String)
-  @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
+  @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
+  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
 @_spi(KLARNA) public struct ViewPayload : KlarnaCore.AnalyticsPayload {
+  @_spi(KLARNA) public let windowClassName: Swift.String?
   @_spi(KLARNA) public let identifier: Swift.String
   @_spi(KLARNA) public init(from view: UIKit.UIView)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public init(from view: UIKit.UIView, movingTo newSuperview: UIKit.UIView?)
+  #endif
   @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
-}
-@_spi(KLARNA) extension KlarnaCore.Event {
-  @_spi(KLARNA) public static let klarnaInitialized: KlarnaCore.Event
 }
 @_spi(KLARNA) open class AssetManager<T> {
   #if compiler(>=5.3) && $NonescapableTypes
@@ -515,6 +475,7 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) open func updateResource(completion: (() -> Swift.Void)? = nil)
   #endif
   @_spi(KLARNA) public func setupLocalStorage()
+  @_spi(KLARNA) open func setupLocalStorage(completion: @escaping () -> Swift.Void)
   @_spi(KLARNA) @objc deinit
 }
 @_spi(KLARNA) public protocol AssetParser<AssetType> {
@@ -560,7 +521,9 @@ public enum AuthenticationBrowserControllerFactory {
   #endif
 }
 @_spi(KLARNA) public struct AssetManagerEvents {
-  @_spi(KLARNA) public init(updateSuccessEvent: KlarnaCore.Event, updateFailureErrorName: KlarnaCore.MobileSdkInternalErrorName)
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public init(updateFailureErrorName: KlarnaCore.MobileSdkInternalErrorName, parseFailureErrorName: KlarnaCore.MobileSdkInternalErrorName? = nil)
+  #endif
 }
 @_spi(KLARNA) public struct AssetResource : Swift.CustomStringConvertible {
   @_spi(KLARNA) public let fileResource: KlarnaCore.FileResource
@@ -637,6 +600,7 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) public func setAdjustsParentScrollViewInsets(_ adjusts: Swift.Bool)
   @_spi(KLARNA) public func validateConfiguration()
   @_spi(KLARNA) public func report(internalError: KlarnaCore.MobileSdkInternalError)
+  @_spi(KLARNA) public func reportSdkIntegrationNotEnabled(error: KlarnaCore.MobileSdkInternalError)
   @_spi(KLARNA) public var nativeSdkName: Swift.String {
     @_spi(KLARNA) get
   }
@@ -653,6 +617,9 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) @objc deinit
 }
 @_spi(KLARNA) extension KlarnaCore.IntegrationController : KlarnaCore.MerchantEventDispatcherAnalyticsDelegate {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public func trackEventHandler(_ eventHandler: (any KlarnaCore.KlarnaEventHandler)?)
+  #endif
   @_spi(KLARNA) public func trackEventListener(listener: Swift.String, className: Swift.String)
   @_spi(KLARNA) public func trackError(name: KlarnaCore.MobileSdkInternalErrorName, message: Swift.String)
 }
@@ -698,6 +665,7 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) public let name: Swift.String
   @_spi(KLARNA) public let urls: [KlarnaCore.ConfigUrl]
   @_spi(KLARNA) public init(name: Swift.String, urls: [KlarnaCore.ConfigUrl])
+  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public func getFallbackUrl() -> KlarnaCore.ConfigUrl?
   #endif
@@ -705,7 +673,6 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) public func getURL(alternative: KlarnaCore.ConfigAlternative, environment: KlarnaCore.ConfigEnvironment, region: KlarnaCore.ConfigRegion) -> KlarnaCore.ConfigUrl?
   #endif
   @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
-  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
 @_spi(KLARNA) extension KlarnaCore.SDKConfiguration.Configuration {
   #if compiler(>=5.3) && $NonescapableTypes
@@ -732,10 +699,10 @@ public enum AuthenticationBrowserControllerFactory {
   }
   @_spi(KLARNA) public let name: Swift.String?
   @_spi(KLARNA) public let urls: [KlarnaCore.ConfigUrl]?
-  @_spi(KLARNA) public let logLevel: KlarnaCore.ConfigAnalytics.AnalyticsLevel?
   #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public init(name: Swift.String?, urls: [KlarnaCore.ConfigUrl]?, logLevel: KlarnaCore.ConfigAnalytics.AnalyticsLevel?)
+  @_spi(KLARNA) public init(name: Swift.String? = nil, urls: [KlarnaCore.ConfigUrl]? = nil)
   #endif
+  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public func getFallbackUrl() -> KlarnaCore.ConfigUrl?
   #endif
@@ -743,7 +710,6 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) public func getURL(alternative: KlarnaCore.ConfigAlternative, environment: KlarnaCore.ConfigEnvironment, region: KlarnaCore.ConfigRegion) -> KlarnaCore.ConfigUrl?
   #endif
   @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
-  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
 @_spi(KLARNA) extension KlarnaCore.SDKConfiguration.Configuration {
   #if compiler(>=5.3) && $NonescapableTypes
@@ -754,6 +720,7 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) public let name: Swift.String
   @_spi(KLARNA) public let urls: [KlarnaCore.ConfigUrl]
   @_spi(KLARNA) public init(name: Swift.String, urls: [KlarnaCore.ConfigUrl])
+  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public func getFallbackUrl() -> KlarnaCore.ConfigUrl?
   #endif
@@ -761,7 +728,6 @@ public enum AuthenticationBrowserControllerFactory {
   @_spi(KLARNA) public func getURL(alternative: KlarnaCore.ConfigAlternative, environment: KlarnaCore.ConfigEnvironment, region: KlarnaCore.ConfigRegion) -> KlarnaCore.ConfigUrl?
   #endif
   @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
-  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
 @_spi(KLARNA) extension KlarnaCore.SDKConfiguration.Configuration {
   #if compiler(>=5.3) && $NonescapableTypes
@@ -796,7 +762,7 @@ public typealias BlacklistUrl = Swift.String
     @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
   }
   @_spi(KLARNA) public let osm: KlarnaCore.ConfigFeatureToggle.Status
-  @_spi(KLARNA) public let analytics: KlarnaCore.ConfigAnalytics
+  @_spi(KLARNA) public let analytics: KlarnaCore.ConfigFeatureAnalytics
   @_spi(KLARNA) public let blacklistUrls: [KlarnaCore.BlacklistUrl]
   @_spi(KLARNA) public let authenticationBrowser: KlarnaCore.ConfigFeatureAuthenticationBrowser?
   @_spi(KLARNA) public let canMakePayment: KlarnaCore.CanMakePaymentCombo?
@@ -807,10 +773,18 @@ public typealias BlacklistUrl = Swift.String
   @_spi(KLARNA) public let sandboxBrowser: KlarnaCore.ConfigSandboxBrowser?
   @_spi(KLARNA) public let separateFullscreen: KlarnaCore.ConfigSeparateFullscreen?
   #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public init(osm: KlarnaCore.ConfigFeatureToggle.Status, analytics: KlarnaCore.ConfigAnalytics, blacklistUrls: [KlarnaCore.BlacklistUrl], authenticationBrowser: KlarnaCore.ConfigFeatureAuthenticationBrowser?, canMakePayment: KlarnaCore.CanMakePaymentCombo?, regionMapping: KlarnaCore.RegionMapping?, network: KlarnaCore.ConfigNetwork? = nil, appToAppHandover: KlarnaCore.AppToAppHandover? = nil, webViewMessaging: KlarnaCore.ConfigWebViewMessaging? = nil, sandboxBrowser: KlarnaCore.ConfigSandboxBrowser? = nil, separateFullscreen: KlarnaCore.ConfigSeparateFullscreen? = nil)
+  @_spi(KLARNA) public init(osm: KlarnaCore.ConfigFeatureToggle.Status, analytics: KlarnaCore.ConfigFeatureAnalytics, blacklistUrls: [KlarnaCore.BlacklistUrl], authenticationBrowser: KlarnaCore.ConfigFeatureAuthenticationBrowser?, canMakePayment: KlarnaCore.CanMakePaymentCombo?, regionMapping: KlarnaCore.RegionMapping?, network: KlarnaCore.ConfigNetwork? = nil, appToAppHandover: KlarnaCore.AppToAppHandover? = nil, webViewMessaging: KlarnaCore.ConfigWebViewMessaging? = nil, sandboxBrowser: KlarnaCore.ConfigSandboxBrowser? = nil, separateFullscreen: KlarnaCore.ConfigSeparateFullscreen? = nil)
   #endif
   @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
   @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
+}
+@_spi(KLARNA) public struct ConfigFeatureAnalytics : Swift.Codable {
+  @_spi(KLARNA) public let logLevel: KlarnaCore.ConfigAnalyticsLevel?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public init(logLevel: KlarnaCore.ConfigAnalyticsLevel? = nil)
+  #endif
+  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
+  @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
 }
 @_spi(KLARNA) public struct ConfigFeatureAuthenticationBrowser : Swift.Codable {
   @_spi(KLARNA) public let allowlistedUrls: [Swift.String]
@@ -825,9 +799,11 @@ public typealias BlacklistUrl = Swift.String
   @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
 @_spi(KLARNA) public struct CurrencyCountryCombo : Swift.Codable {
-  @_spi(KLARNA) public let countries: [Swift.String]
-  @_spi(KLARNA) public let currency: Swift.String
-  @_spi(KLARNA) public init(countries: [Swift.String], currency: Swift.String)
+  @_spi(KLARNA) public let countries: [Swift.String]?
+  @_spi(KLARNA) public let currency: Swift.String?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public init(countries: [Swift.String]? = nil, currency: Swift.String? = nil)
+  #endif
   @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
   @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
@@ -929,8 +905,9 @@ public typealias BlacklistUrl = Swift.String
   }
   @_spi(KLARNA) public struct ConfigOverrideSdk : Swift.Codable {
     @_spi(KLARNA) public let version: KlarnaCore.ConfigOverrideCondition.VersionRange?
+    @_spi(KLARNA) public let os: Swift.String?
     #if compiler(>=5.3) && $NonescapableTypes
-    @_spi(KLARNA) public init(version: KlarnaCore.ConfigOverrideCondition.VersionRange? = nil)
+    @_spi(KLARNA) public init(version: KlarnaCore.ConfigOverrideCondition.VersionRange? = nil, os: Swift.String? = nil)
     #endif
     @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
     @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
@@ -985,6 +962,7 @@ public typealias BlacklistUrl = Swift.String
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public init(level: KlarnaCore.ConfigAnalyticsLevel?, forceLogEvents: [Swift.String]?, blockEvents: [Swift.String]?)
   #endif
+  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
   @_spi(KLARNA) public enum CodingKeys : Swift.String, Swift.CodingKey {
     @_spi(KLARNA) case level
     @_spi(KLARNA) case forceLogEvents
@@ -1012,7 +990,6 @@ public typealias BlacklistUrl = Swift.String
     }
   }
   @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
-  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
 @_spi(KLARNA) public struct ConfigSandboxBrowser : Swift.Codable {
   @_spi(KLARNA) public let allowList: [Swift.String]?
@@ -1043,7 +1020,7 @@ public typealias BlacklistUrl = Swift.String
 @_spi(KLARNA) public struct ConfigStringLocalization : Swift.Codable {
   @_spi(KLARNA) public let name: Swift.String
   @_spi(KLARNA) public let localizations: [KlarnaCore.ConfigStringLocalization.Localization]
-  @_spi(KLARNA) public let placeholders: [Swift.String]
+  @_spi(KLARNA) public let placeholders: [Swift.String?]
   @_spi(KLARNA) public struct Localization : Swift.Codable {
     @_spi(KLARNA) public let `default`: Swift.Bool?
     @_spi(KLARNA) public let locale: Swift.String
@@ -1054,9 +1031,11 @@ public typealias BlacklistUrl = Swift.String
     @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
   }
   #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public func readLocalizationValue(locale: Swift.String? = "default", placeholders: [Swift.String] = []) -> Swift.String?
+  @_spi(KLARNA) public func readLocalizationValue(locale: Swift.String? = "default", placeholderValues: [Swift.String] = []) -> Swift.String?
   #endif
   @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
+}
+@_spi(KLARNA) extension KlarnaCore.ConfigStringLocalization {
   @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
 @_spi(KLARNA) extension KlarnaCore.SDKConfiguration.Configuration {
@@ -1135,15 +1114,17 @@ public typealias BlacklistUrl = Swift.String
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public init(isFallback: Swift.Bool? = nil, alternatives: [KlarnaCore.ConfigAlternative] = [], environments: [KlarnaCore.ConfigEnvironment] = [], regions: [KlarnaCore.ConfigRegion] = [], endpoint: KlarnaCore.ConfigEndpoint)
   #endif
-  @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
   @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
+  @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
 }
 @_spi(KLARNA) public struct SDKConfiguration : Swift.Codable {
   @_spi(KLARNA) public struct Meta : Swift.Codable {
     @_spi(KLARNA) public let version: Swift.String
-    @_spi(KLARNA) public let updated: Swift.String
+    @_spi(KLARNA) public let updated: Swift.String?
     @_spi(KLARNA) public let schema: Swift.String
-    @_spi(KLARNA) public init(version: Swift.String, updated: Swift.String, schema: Swift.String)
+    #if compiler(>=5.3) && $NonescapableTypes
+    @_spi(KLARNA) public init(version: Swift.String, updated: Swift.String? = nil, schema: Swift.String)
+    #endif
     @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
     @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
   }
@@ -1193,7 +1174,6 @@ public typealias BlacklistUrl = Swift.String
     @_spi(KLARNA) public init(sdkVersions: KlarnaCore.ConfigSdkVersions?, assets: [KlarnaCore.ConfigAsset]?, analytics: [KlarnaCore.ConfigAnalytics]?, apis: [KlarnaCore.ConfigAPI]?, featureToggles: KlarnaCore.ConfigFeatureToggle?, debugToggles: KlarnaCore.ConfigDebugToggle?, overrides: [KlarnaCore.ConfigOverride]?, stringLocalizations: [KlarnaCore.ConfigStringLocalization]?, klarnaApps: KlarnaCore.ConfigKlarnaApps?)
     #endif
     @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
-    @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
   }
   @_spi(KLARNA) public let meta: KlarnaCore.SDKConfiguration.Meta?
   @_spi(KLARNA) public let config: KlarnaCore.SDKConfiguration.Configuration
@@ -1201,6 +1181,9 @@ public typealias BlacklistUrl = Swift.String
   @_spi(KLARNA) public init(meta: KlarnaCore.SDKConfiguration.Meta?, config: KlarnaCore.SDKConfiguration.Configuration)
   #endif
   @_spi(KLARNA) public func encode(to encoder: any Swift.Encoder) throws
+  @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
+}
+@_spi(KLARNA) extension KlarnaCore.SDKConfiguration.Configuration {
   @_spi(KLARNA) public init(from decoder: any Swift.Decoder) throws
 }
 @_spi(KLARNA) public enum Constants {
@@ -1219,7 +1202,6 @@ public typealias BlacklistUrl = Swift.String
   }
   @_spi(KLARNA) public enum WKWebView {
     @_spi(KLARNA) public static let handlerName: Swift.String
-    @_spi(KLARNA) public static let cardHandlerName: Swift.String
   }
   @_spi(KLARNA) public enum UserAgent {
     @_spi(KLARNA) public static let appleManufacturer: Swift.String
@@ -1249,11 +1231,6 @@ public typealias BlacklistUrl = Swift.String
   }
   @_spi(KLARNA) public enum ObserverKeys {
     @_spi(KLARNA) public static let estimatedProgress: Swift.String
-  }
-  @_spi(KLARNA) public enum DebugCallbackEvents {
-    @_spi(KLARNA) public static let jsEvent: Swift.String
-    @_spi(KLARNA) public static let messageEvent: Swift.String
-    @_spi(KLARNA) public static let networkEvent: Swift.String
   }
   @_spi(KLARNA) public enum Configuration {
     @_spi(KLARNA) public static let osmPlacement: Swift.String
@@ -1429,6 +1406,10 @@ public typealias BlacklistUrl = Swift.String
   #endif
   @_spi(KLARNA) @objc deinit
 }
+@_spi(KLARNA) @available(iOS 13.0, *)
+public protocol AsyncNetworkClientInterceptor : KlarnaCore.NetworkClientInterceptor {
+  @_spi(KLARNA) func interceptRequestAsync(_ request: inout Foundation.URLRequest) async throws
+}
 @_spi(KLARNA) public class AuthorizationInterceptor : KlarnaCore.HeaderInterceptor {
   @_spi(KLARNA) public enum AuthorizationScheme : Swift.String {
     @_spi(KLARNA) case bearer
@@ -1486,11 +1467,22 @@ public typealias BlacklistUrl = Swift.String
   @_spi(KLARNA) @objc deinit
 }
 @_spi(KLARNA) extension KlarnaCore.NetworkClient {
+  @_spi(KLARNA) @available(iOS 13.0, *)
+  public func execute(_ request: KlarnaCore.NetworkRequest) async throws -> KlarnaCore.NetworkResponse
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public func executeWithResponseType<R>(_ request: KlarnaCore.NetworkRequest, serializer: any KlarnaCore.Serializer = JSONSerializer.shared, completion: @escaping (Swift.Result<R, KlarnaCore.NetworkError>, KlarnaCore.NetworkResponse?) -> Swift.Void) where R : Swift.Decodable
   #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) @available(iOS 13.0, *)
+  public func executeWithResponseType<R>(_ request: KlarnaCore.NetworkRequest, serializer: any KlarnaCore.Serializer = JSONSerializer.shared) async -> (result: Swift.Result<R, KlarnaCore.NetworkError>, response: KlarnaCore.NetworkResponse?) where R : Swift.Decodable
+  #endif
+}
+@_spi(KLARNA) extension KlarnaCore.NetworkClient {
+  @_spi(KLARNA) public func refusingRedirects() -> any KlarnaCore.NetworkClient
 }
 @_spi(KLARNA) public protocol NetworkClient {
+  @_spi(KLARNA) @available(iOS 13.0, *)
+  func execute(_ request: KlarnaCore.NetworkRequest) async throws -> KlarnaCore.NetworkResponse
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) func execute(_ request: KlarnaCore.NetworkRequest, completion: @escaping (Swift.Result<KlarnaCore.NetworkResponse, KlarnaCore.NetworkError>) -> Swift.Void)
   #endif
@@ -1649,11 +1641,9 @@ public typealias BlacklistUrl = Swift.String
   @_spi(KLARNA) final public let name: KlarnaCore.MobileSdkInternalErrorName
   @_spi(KLARNA) final public let message: Swift.String
   @_spi(KLARNA) public var networkErrorCode: Swift.Int?
-  @_spi(KLARNA) public var sourceError: KlarnaCore.KlarnaError?
   @_spi(KLARNA) public var responseData: Foundation.Data?
   @_spi(KLARNA) public init(name: KlarnaCore.MobileSdkInternalErrorName, message: Swift.String)
   @_spi(KLARNA) public init(name: KlarnaCore.MobileSdkInternalErrorName, message: Swift.String, networkError: any Swift.Error)
-  @_spi(KLARNA) public init(name: KlarnaCore.MobileSdkInternalErrorName, message: Swift.String, sourcePaymentsError: KlarnaCore.KlarnaError)
   @_spi(KLARNA) @objc deinit
 }
 @_spi(KLARNA) public enum MobileSdkInternalErrorName : Swift.String, Swift.Codable {
@@ -1691,6 +1681,7 @@ public typealias BlacklistUrl = Swift.String
   @_spi(KLARNA) case messageInQueueNotSent
   @_spi(KLARNA) case failedToFetchConfig
   @_spi(KLARNA) case failedToUpdateConfig
+  @_spi(KLARNA) case failedToParseConfig
   @_spi(KLARNA) case failedToFetchInitScript
   @_spi(KLARNA) case failedToUpdateInitScript
   @_spi(KLARNA) case failedToApplyConfigOverrides
@@ -1703,12 +1694,8 @@ public typealias BlacklistUrl = Swift.String
   @_spi(KLARNA) case missingURLInExternalApp
   @_spi(KLARNA) case invalidURLInExternalBrowser
   @_spi(KLARNA) case missingParamsMerchantEvent
-  @_spi(KLARNA) case failedToLoadPaymentsWrapper
   @_spi(KLARNA) case failedToUpdatePaymentsWrapper
-  @_spi(KLARNA) case paymentsWrapperError
-  @_spi(KLARNA) case failedToLoadPostPurchaseWrapper
   @_spi(KLARNA) case failedToUpdatePostPurchaseWrapper
-  @_spi(KLARNA) case postPurchaseWrapperError
   @_spi(KLARNA) case failedHybridFullscreen
   @_spi(KLARNA) case failedToReplaceOverlay
   @_spi(KLARNA) case failedToScreenshotView
@@ -1720,14 +1707,8 @@ public typealias BlacklistUrl = Swift.String
   @_spi(KLARNA) case tryingToShowSeparateFullscreenTwice
   @_spi(KLARNA) case invalidReturnUrl
   @_spi(KLARNA) case failedToUpdateMessageBridgeScript
-  @_spi(KLARNA) case osmInvalidClientParams
-  @_spi(KLARNA) case osmFailedToFetchEndpointConfig
-  @_spi(KLARNA) case osmFetchedInvalidPlacement
-  @_spi(KLARNA) case osmFailedToSendImpression
-  @_spi(KLARNA) case osmFailedToOpenUrl
   @_spi(KLARNA) case checkoutWrapperError
   @_spi(KLARNA) case checkoutEmptySnippet
-  @_spi(KLARNA) case paymentsError
   @_spi(KLARNA) case webViewNotAvailable
   @_spi(KLARNA) case webViewDuplicated
   @_spi(KLARNA) case scriptMessageBlocked
@@ -1735,7 +1716,6 @@ public typealias BlacklistUrl = Swift.String
   @_spi(KLARNA) case urlSchemeNotAvailable
   @_spi(KLARNA) case missingSender
   @_spi(KLARNA) case productOptionsEncodingError
-  @_spi(KLARNA) case missingParametersPayments
   @_spi(KLARNA) case kebErrorInvalidParams
   @_spi(KLARNA) case kebErrorRender
   @_spi(KLARNA) case kebErrorURL
@@ -1744,42 +1724,30 @@ public typealias BlacklistUrl = Swift.String
   @_spi(KLARNA) case signInError
   @_spi(KLARNA) case signInAuthOctetGenerationError
   @_spi(KLARNA) case signInAuthChallengeGenerationError
-  @_spi(KLARNA) case signInInvalidClientIDError
-  @_spi(KLARNA) case signInInvalidScopeError
-  @_spi(KLARNA) case signInInvalidMarketError
-  @_spi(KLARNA) case signInInvalidPresentationContextError
-  @_spi(KLARNA) case signInCompletedWithoutTokenError
-  @_spi(KLARNA) case signInMissingURLParamsError
   @_spi(KLARNA) case signInIncorrectURL
   @_spi(KLARNA) case signInInvalidBaseExchangeURL
   @_spi(KLARNA) case signInInvalidConfiguredExchangeURL
-  @_spi(KLARNA) case signInErrorResponse
   @_spi(KLARNA) case signInMissingUrlComponents
   @_spi(KLARNA) case signInErrorInResponse
   @_spi(KLARNA) case signInMissingCodeUrlComponents
   @_spi(KLARNA) case signInIncorrectState
   @_spi(KLARNA) case signInIncorrectQueryOnResponse
   @_spi(KLARNA) case signInAuthorizationCancelled
-  @_spi(KLARNA) case signInUnknownErrorAuthSession
   @_spi(KLARNA) case signInIncorrectNonce
   @_spi(KLARNA) case signInIncorrectAudience
   @_spi(KLARNA) case signInIncorrectIssuer
   @_spi(KLARNA) case signInTokenDecode
   @_spi(KLARNA) case signInTokenErrorURLSession
-  @_spi(KLARNA) case signInConfigMissingSiwkConfigUrl
   @_spi(KLARNA) case signInOpenIDConfigUrlError
   @_spi(KLARNA) case signInOpenIDConfigDecodeError
   @_spi(KLARNA) case signInConfigurationRequestError
   @_spi(KLARNA) case signInAuthorizationUrlError
-  @_spi(KLARNA) case signInInvalidParams
   @_spi(KLARNA) case signInInvalidSession
   @_spi(KLARNA) case signInCanNotStartSession
   @_spi(KLARNA) case signInStartSessionFailed
-  @_spi(KLARNA) case signInInvalidSessionCompletionParameters
   @_spi(KLARNA) case signInInvalidIdToken
   @_spi(KLARNA) case signInTokenFailedError
   @_spi(KLARNA) case signInInvalidToken
-  @_spi(KLARNA) case signInTokenExchangeExpiryDateValidationError
   @_spi(KLARNA) case signInInvalidReturnURL
   @_spi(KLARNA) case signInFetchIDPIssuerMismatchError
   @_spi(KLARNA) case viewControllerAlreadyPresented
@@ -1922,7 +1890,6 @@ extension Foundation.URLSessionConfiguration {
   @_spi(KLARNA) public static var buildNumber: Swift.String {
     @_spi(KLARNA) get
   }
-  @_spi(KLARNA) public static func initialize()
   @_spi(KLARNA) public enum Platform : Swift.String, Swift.Codable {
     @_spi(KLARNA) case reactNative
     @_spi(KLARNA) case flutter
@@ -2071,10 +2038,8 @@ extension Foundation.URLSessionConfiguration {
   }
   @_spi(KLARNA) public static func setLoggingLevel(_ loggingLevel: KlarnaCore.KlarnaLoggingLevel, setBy modifier: KlarnaCore.LogModifier = .sdk)
   @_spi(KLARNA) public static func getLogLevel() -> KlarnaCore.KlarnaLoggingLevel
-  @_spi(KLARNA) @discardableResult
-  public static func debug<T>(from source: T, message: Swift.String, access: KlarnaCore.LogAccess = .private) -> Swift.String
-  @_spi(KLARNA) @discardableResult
-  public static func error<T>(from source: T, message: Swift.String, access: KlarnaCore.LogAccess = .private) -> Swift.String
+  @_spi(KLARNA) public static func debug<T>(from source: T, message: Swift.String, access: KlarnaCore.LogAccess = .private)
+  @_spi(KLARNA) public static func error<T>(from source: T, message: Swift.String, access: KlarnaCore.LogAccess = .private)
   @_spi(KLARNA) @objc deinit
 }
 @_spi(KLARNA) extension KlarnaCore.KlarnaProductEvent {
@@ -2111,8 +2076,9 @@ extension Foundation.URLSessionConfiguration {
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) public static func paymentsFinalizedEvent(approved: Swift.Bool, finalizeToken: Swift.String?) -> KlarnaCore.KlarnaProductEvent
   #endif
-  @_spi(KLARNA) public static func merchantEvent(action: Swift.String, products: KlarnaCore.KlarnaProducts, params: [Swift.String : any Swift.Decodable & Swift.Encodable]) -> KlarnaCore.KlarnaProductEvent
-  @_spi(KLARNA) public static func merchantEventWoTitle(products: KlarnaCore.KlarnaProducts, params: [Swift.String : any Swift.Decodable & Swift.Encodable]) -> KlarnaCore.KlarnaProductEvent
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public static func merchantEvent(action: Swift.String, products: KlarnaCore.KlarnaProducts, params: [Swift.String : any Swift.Decodable & Swift.Encodable], rawEventBody: Swift.String? = nil) -> KlarnaCore.KlarnaProductEvent
+  #endif
   @_spi(KLARNA) public static func willShowFullscreen(products: KlarnaCore.KlarnaProducts) -> KlarnaCore.KlarnaProductEvent
   @_spi(KLARNA) public static func didShowFullscreen(products: KlarnaCore.KlarnaProducts) -> KlarnaCore.KlarnaProductEvent
   @_spi(KLARNA) public static func willHideFullscreen(products: KlarnaCore.KlarnaProducts) -> KlarnaCore.KlarnaProductEvent
@@ -2149,11 +2115,11 @@ extension Foundation.URLSessionConfiguration {
   #endif
 }
 @_spi(KLARNA) public protocol MerchantEventDispatcherAnalyticsDelegate : AnyObject {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) func trackEventHandler(_ eventHandler: (any KlarnaCore.KlarnaEventHandler)?)
+  #endif
   @_spi(KLARNA) func trackEventListener(listener: Swift.String, className: Swift.String)
   @_spi(KLARNA) func trackError(name: KlarnaCore.MobileSdkInternalErrorName, message: Swift.String)
-}
-@_spi(KLARNA) public protocol MerchantEventDispatcherPaymentsDelegate : AnyObject {
-  @_spi(KLARNA) func trackCallbackNotified(className: Swift.String, instanceId: Swift.String, method: Swift.String, action: KlarnaCore.KlarnaPaymentAction)
 }
 @_spi(KLARNA) public struct AuthenticationError : Swift.Equatable, Swift.Error {
   @_spi(KLARNA) public let name: KlarnaCore.MobileSdkInternalErrorName
@@ -2163,10 +2129,28 @@ extension Foundation.URLSessionConfiguration {
   @_spi(KLARNA) public let isFatal: Swift.Bool
   @_spi(KLARNA) public let merchantMessage: Swift.String?
   @_spi(KLARNA) public let params: [Swift.String : Swift.String]?
+  @_spi(KLARNA) public let reason: KlarnaCore.AuthorizationFailureReason?
+  @_spi(KLARNA) public let analyticsMessage: Swift.String?
   #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public init(name: KlarnaCore.MobileSdkInternalErrorName, message: Swift.String, error: (any Swift.Error)? = nil, notifyMerchant: Swift.Bool, isFatal: Swift.Bool, merchantMessage: Swift.String? = nil, params: [Swift.String : Swift.String]? = nil)
+  @_spi(KLARNA) public init(name: KlarnaCore.MobileSdkInternalErrorName, message: Swift.String, error: (any Swift.Error)? = nil, notifyMerchant: Swift.Bool, isFatal: Swift.Bool, merchantMessage: Swift.String? = nil, params: [Swift.String : Swift.String]? = nil, reason: KlarnaCore.AuthorizationFailureReason? = nil, analyticsMessage: Swift.String? = nil)
   #endif
   @_spi(KLARNA) public static func == (lhs: KlarnaCore.AuthenticationError, rhs: KlarnaCore.AuthenticationError) -> Swift.Bool
+}
+@_spi(KLARNA) public enum AuthorizationFailureReason : Swift.String {
+  @_spi(KLARNA) case idpConfigurationFailed
+  @_spi(KLARNA) case authorizationRequestFailed
+  @_spi(KLARNA) case redirectValidationFailed
+  @_spi(KLARNA) case tokenExchangeFailed
+  @_spi(KLARNA) case tokenValidationFailed
+  @_spi(KLARNA) case issuerValidationFailed
+  @_spi(KLARNA) case invalidRedirectUrl
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public init?(rawValue: Swift.String)
+  #endif
+  @_spi(KLARNA) public typealias RawValue = Swift.String
+  @_spi(KLARNA) public var rawValue: Swift.String {
+    @_spi(KLARNA) get
+  }
 }
 @_spi(KLARNA) public struct CacheOpenID : Swift.Equatable {
   @_spi(KLARNA) public static func == (lhs: KlarnaCore.CacheOpenID, rhs: KlarnaCore.CacheOpenID) -> Swift.Bool
@@ -2180,35 +2164,33 @@ extension Foundation.URLSessionConfiguration {
   @_spi(KLARNA) func notifyAppForegroundState()
   @_spi(KLARNA) func notifyAppBackgroundState()
 }
-@_spi(KLARNA) @available(iOS 13.0, *)
-public class AuthorizationController : KlarnaCore.AuthorizationControllerProtocol {
-  @_spi(KLARNA) weak public var delegate: (any KlarnaCore.AuthorizationControllerDelegate)?
-  @_spi(KLARNA) public var prefersEphemeralWebBrowserSession: Swift.Bool
-  @_spi(KLARNA) public var authenticationQuery: Swift.String?
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public init(dependencyContainer: (any KlarnaCore.DependencyContainer)?, authBrowserController: (any KlarnaCore.AuthenticationBrowserProtocol)?)
-  #endif
-  @_spi(KLARNA) public func cancelTasks()
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public func initialize(sessionId: Swift.String?, environment: KlarnaCore.KlarnaEnvironment = .production, region: KlarnaCore.KlarnaRegion = .eu, endpoint: KlarnaCore.KlarnaResourceEndpoint = .alternative1)
-  #endif
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public func signIn(clientId: Swift.String, scope: Swift.String, defaultScopes: [Swift.String], market: Swift.String, locale: Swift.String, funnelId: Swift.String, presentationContext: any AuthenticationServices.ASWebAuthenticationPresentationContextProviding, sessionId: Swift.String, redirectURL: Foundation.URL, environment: KlarnaCore.KlarnaEnvironment, region: KlarnaCore.KlarnaRegion, endpoint: KlarnaCore.KlarnaResourceEndpoint, clientType: KlarnaCore.AuthorizationClientType, tokenizationId: Swift.String?, loginContextId: Swift.String?) async throws -> KlarnaCore.AuthorizationControllerResult
-  #endif
-  @_spi(KLARNA) public func handleExternalReturnURL(_ url: Foundation.URL)
-  @_spi(KLARNA) public func validateAndGetCode(from callbackUrl: Foundation.URL, state: Swift.String) throws -> Swift.String
-  @_spi(KLARNA) @discardableResult
-  public func validateToken(token: KlarnaCore.KlarnaSignInToken, clientId: Swift.String, nonce: Swift.String, configuration: KlarnaCore.OpenIdConfiguration) throws -> Swift.Bool
+@_spi(KLARNA) @_hasMissingDesignatedInitializers @available(iOS 13.0, *)
+final public class AuthorizationController : KlarnaCore.AuthorizationControllerProtocol {
+  @_spi(KLARNA) final public var prefersEphemeralWebBrowserSession: Swift.Bool
+  @_spi(KLARNA) final public var authenticationQuery: Swift.String?
+  @_spi(KLARNA) convenience public init(dependencyContainer: any KlarnaCore.DependencyContainer)
   @_spi(KLARNA) @objc deinit
+  @_spi(KLARNA) final public func cancelTasks()
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) final public func initialize(sessionId: Swift.String?, environment: KlarnaCore.KlarnaEnvironment = .production, region: KlarnaCore.KlarnaRegion = .eu, endpoint: KlarnaCore.KlarnaResourceEndpoint = .alternative1)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) final public func signIn(clientId: Swift.String, scope: Swift.String, defaultScopes: [Swift.String], market: Swift.String, locale: Swift.String, funnelId: Swift.String, presentationContext: any AuthenticationServices.ASWebAuthenticationPresentationContextProviding, sessionId: Swift.String, redirectURL: Foundation.URL, environment: KlarnaCore.KlarnaEnvironment, region: KlarnaCore.KlarnaRegion, endpoint: KlarnaCore.KlarnaResourceEndpoint, clientType: KlarnaCore.AuthorizationClientType, tokenizationId: Swift.String?, loginContextId: Swift.String?) async throws -> KlarnaCore.AuthorizationControllerResult
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) final public func signIn(clientId: Swift.String, scope: Swift.String, defaultScopes: [Swift.String], market: Swift.String, locale: Swift.String, funnelId: Swift.String, presentationContext: any AuthenticationServices.ASWebAuthenticationPresentationContextProviding, sessionId: Swift.String, redirectURL: Foundation.URL, appReturnURL: Foundation.URL?, environment: KlarnaCore.KlarnaEnvironment, region: KlarnaCore.KlarnaRegion, endpoint: KlarnaCore.KlarnaResourceEndpoint, clientType: KlarnaCore.AuthorizationClientType, tokenizationId: Swift.String?, loginContextId: Swift.String?) async throws -> KlarnaCore.AuthorizationControllerResult
+  #endif
+  @_spi(KLARNA) final public func handleExternalReturnURL(_ url: Foundation.URL)
+  @_spi(KLARNA) final public func validateAndGetCode(from callbackUrl: Foundation.URL, state: Swift.String) throws -> Swift.String
+  @_spi(KLARNA) @discardableResult
+  final public func validateToken(token: KlarnaCore.KlarnaSignInToken, clientId: Swift.String, nonce: Swift.String, configuration: KlarnaCore.OpenIdConfiguration) throws -> Swift.Bool
 }
 @_spi(KLARNA) public enum AuthorizationControllerResult {
   @_spi(KLARNA) case code(Swift.String)
   @_spi(KLARNA) case token(KlarnaCore.KlarnaSignInToken)
+  @_spi(KLARNA) public static let unexpectedCodeResponseErrorName: Swift.String
 }
 @_spi(KLARNA) public protocol AuthorizationControllerProtocol : AnyObject {
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) var delegate: (any KlarnaCore.AuthorizationControllerDelegate)? { get set }
-  #endif
   @_spi(KLARNA) var prefersEphemeralWebBrowserSession: Swift.Bool { get set }
   #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) var authenticationQuery: Swift.String? { get set }
@@ -2221,11 +2203,16 @@ public class AuthorizationController : KlarnaCore.AuthorizationControllerProtoco
   @_spi(KLARNA) @available(iOS 13.0, *)
   func signIn(clientId: Swift.String, scope: Swift.String, defaultScopes: [Swift.String], market: Swift.String, locale: Swift.String, funnelId: Swift.String, presentationContext: any AuthenticationServices.ASWebAuthenticationPresentationContextProviding, sessionId: Swift.String, redirectURL: Foundation.URL, environment: KlarnaCore.KlarnaEnvironment, region: KlarnaCore.KlarnaRegion, endpoint: KlarnaCore.KlarnaResourceEndpoint, clientType: KlarnaCore.AuthorizationClientType, tokenizationId: Swift.String?, loginContextId: Swift.String?) async throws -> KlarnaCore.AuthorizationControllerResult
   #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) @available(iOS 13.0, *)
+  func signIn(clientId: Swift.String, scope: Swift.String, defaultScopes: [Swift.String], market: Swift.String, locale: Swift.String, funnelId: Swift.String, presentationContext: any AuthenticationServices.ASWebAuthenticationPresentationContextProviding, sessionId: Swift.String, redirectURL: Foundation.URL, appReturnURL: Foundation.URL?, environment: KlarnaCore.KlarnaEnvironment, region: KlarnaCore.KlarnaRegion, endpoint: KlarnaCore.KlarnaResourceEndpoint, clientType: KlarnaCore.AuthorizationClientType, tokenizationId: Swift.String?, loginContextId: Swift.String?) async throws -> KlarnaCore.AuthorizationControllerResult
+  #endif
   @_spi(KLARNA) func handleExternalReturnURL(_ url: Foundation.URL)
 }
-@_spi(KLARNA) public protocol AuthorizationControllerDelegate : AnyObject {
+@_spi(KLARNA) extension KlarnaCore.AuthorizationControllerProtocol {
   #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) func logEvent(name: Swift.String, logLevel: KlarnaCore.KlarnaLoggingLevel, message: Swift.String?, params: [Swift.String : Swift.String]?)
+  @_spi(KLARNA) @available(iOS 13.0, *)
+  public func signIn(clientId: Swift.String, scope: Swift.String, defaultScopes: [Swift.String], market: Swift.String, locale: Swift.String, funnelId: Swift.String, presentationContext: any AuthenticationServices.ASWebAuthenticationPresentationContextProviding, sessionId: Swift.String, redirectURL: Foundation.URL, appReturnURL: Foundation.URL?, environment: KlarnaCore.KlarnaEnvironment, region: KlarnaCore.KlarnaRegion, endpoint: KlarnaCore.KlarnaResourceEndpoint, clientType: KlarnaCore.AuthorizationClientType, tokenizationId: Swift.String?, loginContextId: Swift.String?) async throws -> KlarnaCore.AuthorizationControllerResult
   #endif
 }
 @_spi(KLARNA) public enum ExternalAppAvailability : Swift.String {
@@ -2239,6 +2226,21 @@ public class AuthorizationController : KlarnaCore.AuthorizationControllerProtoco
   @_spi(KLARNA) public var rawValue: Swift.String {
     @_spi(KLARNA) get
   }
+}
+@_spi(KLARNA) public enum SignInAppReturnURLValidator {
+  @_spi(KLARNA) public enum Failure : Swift.Equatable {
+    @_spi(KLARNA) case missingScheme
+    @_spi(KLARNA) case missingHost
+    @_spi(KLARNA) case insecureScheme
+    @_spi(KLARNA) case sameAsRedirectURL
+    @_spi(KLARNA) case overlapsRedirectURL
+    @_spi(KLARNA) case sharesRedirectURLScheme
+    @_spi(KLARNA) case unreachable(KlarnaCore.ReturnURLValidator.ValidationFailure)
+    @_spi(KLARNA) public static func == (a: KlarnaCore.SignInAppReturnURLValidator.Failure, b: KlarnaCore.SignInAppReturnURLValidator.Failure) -> Swift.Bool
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public static func validate(appReturnURL: Foundation.URL, redirectURL: Foundation.URL, validator: KlarnaCore.ReturnURLValidator) -> KlarnaCore.SignInAppReturnURLValidator.Failure?
+  #endif
 }
 @_spi(KLARNA) public protocol FileManagerProtocol {
   @_spi(KLARNA) func fileExistsAtPath(_ path: Swift.String) -> Swift.Bool
@@ -2383,6 +2385,7 @@ public class AuthorizationController : KlarnaCore.AuthorizationControllerProtoco
   @_spi(KLARNA) public static func decoder() -> Foundation.JSONDecoder
   @_spi(KLARNA) public static func convertArray(_ array: [Any]) throws -> [any Swift.Decodable & Swift.Encodable]
   @_spi(KLARNA) public static func convertDictionary(_ dict: [Swift.String : Any]) throws -> [Swift.String : any Swift.Decodable & Swift.Encodable]
+  @_spi(KLARNA) public static func convertEventParams(_ dict: [Swift.String : Any]) -> [Swift.String : any Swift.Decodable & Swift.Encodable]
 }
 @_spi(KLARNA) public struct JWT {
   @_spi(KLARNA) public enum DecodeErrors : Swift.Error {
@@ -2429,14 +2432,52 @@ public class AuthorizationController : KlarnaCore.AuthorizationControllerProtoco
 }
 @_spi(KLARNA) public struct SDKEnabledValidating {
   #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public static func isSDKEnabled(dependencyContainer: (any KlarnaCore.DependencyContainer)?) -> Swift.Bool
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
   @_spi(KLARNA) @discardableResult
   public static func validateSDKEnabled(for action: Swift.String, notifyMerchant: Swift.Bool = true, dependencyContainer: (any KlarnaCore.DependencyContainer)?) -> Swift.Bool
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public static func sdkNotAvailableError(dependencyContainer: (any KlarnaCore.DependencyContainer)?) -> KlarnaCore.KlarnaError
   #endif
 }
 @_spi(KLARNA) public enum SecureSignalsToggle {
   @_spi(KLARNA) public static var separateFullscreenUrlAllowlistEnabled: Swift.Bool
   @_spi(KLARNA) public static var webViewOriginValidationEnabled: Swift.Bool
   @_spi(KLARNA) public static var webViewSourceTypeRestrictionEnabled: Swift.Bool
+}
+@_spi(KLARNA) final public class SingleAttemptGate {
+  @_spi(KLARNA) public init()
+  @_spi(KLARNA) final public var isActive: Swift.Bool {
+    @_spi(KLARNA) get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) final public func begin() -> Foundation.UUID?
+  #endif
+  @_spi(KLARNA) final public func end(_ attemptId: Foundation.UUID)
+  @_spi(KLARNA) @objc deinit
+}
+@_spi(KLARNA) @available(iOS 13.0, *)
+final public class SingleResumeContinuationBox<T, Failure> where Failure : Swift.Error {
+  @_spi(KLARNA) public init()
+  @_spi(KLARNA) final public var isResolved: Swift.Bool {
+    @_spi(KLARNA) get
+  }
+  @_spi(KLARNA) @discardableResult
+  final public func register(_ continuation: _Concurrency.CheckedContinuation<T, Failure>) -> Swift.Bool
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) @discardableResult
+  final public func resume(with result: Swift.Result<T, Failure>) -> Swift.Bool
+  #endif
+  @_spi(KLARNA) @discardableResult
+  final public func resume(returning value: T) -> Swift.Bool
+  @_spi(KLARNA) @objc deinit
+}
+@_spi(KLARNA) @available(iOS 13.0, *)
+extension KlarnaCore.SingleResumeContinuationBox where Failure == any Swift.Error {
+  @_spi(KLARNA) @discardableResult
+  final public func resume(throwing error: any Swift.Error) -> Swift.Bool
 }
 @_spi(KLARNA) public func typeDescription<T>(elem: T, keyPaths: [Swift.PartialKeyPath<T>]) -> Swift.String
 @_spi(KLARNA) public protocol URLAllowlistVerifier {
@@ -2487,6 +2528,16 @@ public class AuthorizationController : KlarnaCore.AuthorizationControllerProtoco
     @_spi(KLARNA) get
   }
 }
+@_spi(KLARNA) public enum AuthorizationState : Swift.String {
+  @_spi(KLARNA) case idle, auth, tokenExchange
+  #if compiler(>=5.3) && $NonescapableTypes
+  @_spi(KLARNA) public init?(rawValue: Swift.String)
+  #endif
+  @_spi(KLARNA) public typealias RawValue = Swift.String
+  @_spi(KLARNA) public var rawValue: Swift.String {
+    @_spi(KLARNA) get
+  }
+}
 @objc @_inheritsConvenienceInitializers @available(*, deprecated, message: "KCO has been migrated to Kustom Mobile SDK and is no longer supported in the Klarna Mobile SDK.")
 public class KlarnaCheckoutOptions : ObjectiveC.NSObject {
   public var merchantHandlesEPM: Swift.Bool
@@ -2527,7 +2578,9 @@ extension Swift.String {
   public static let klarnaSignInUserTappedButton: Swift.String
   public static let klarnaSignInAuth: Swift.String
   public static let klarnaSignInUserCancelled: Swift.String
+  @available(*, deprecated, message: "No longer delivered. Use `merchantEvent`.")
   public static let klarnaMerchantEvent: Swift.String
+  public static let merchantEvent: Swift.String
 }
 public typealias KlarnaEventParamKey = Swift.String
 extension Swift.String {
@@ -2559,9 +2612,6 @@ extension Swift.String {
 @objc public protocol KlarnaEventListener {
   @objc func klarnaComponent(_ view: any KlarnaCore.KlarnaComponent, didReceiveEvent event: Swift.String, params: [Swift.String : Any])
   @objc func klarnaComponent(_ view: any KlarnaCore.KlarnaComponent, didReceiveError error: KlarnaCore.KlarnaMobileSDKError)
-}
-@objc public protocol KlarnaDebugEventDelegate {
-  @objc func klarnaComponent(_ klarnaComponent: any KlarnaCore.KlarnaComponent, relayedEvent event: KlarnaCore.KlarnaDebugEvent)
 }
 @objc public protocol KlarnaEventHandler {
   @objc func klarnaComponent(_ klarnaComponent: any KlarnaCore.KlarnaComponent, dispatchedEvent event: KlarnaCore.KlarnaProductEvent)
@@ -2637,31 +2687,6 @@ public typealias KlarnaMobileSDKError = KlarnaCore.KlarnaError
   public var rawValue: Swift.Int {
     get
   }
-}
-@objc public enum KlarnaDebugEventType : Swift.Int {
-  case log = 0
-  case network = 1
-  case message = 2
-  public var stringValue: Swift.String {
-    get
-  }
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init?(rawValue: Swift.Int)
-  #endif
-  public typealias RawValue = Swift.Int
-  public var rawValue: Swift.Int {
-    get
-  }
-}
-@objc public class KlarnaDebugEvent : ObjectiveC.NSObject {
-  final public let type: KlarnaCore.KlarnaDebugEventType
-  final public let title: Swift.String
-  final public let content: Swift.String
-  @_spi(KLARNA) public init(type: KlarnaCore.KlarnaDebugEventType, title: Swift.String, content: Swift.String)
-  @objc override dynamic public var debugDescription: Swift.String {
-    @objc get
-  }
-  @objc deinit
 }
 @objc public class KlarnaEnvironment : ObjectiveC.NSObject, Swift.RawRepresentable {
   public var rawValue: Swift.Int
@@ -2765,6 +2790,9 @@ extension Swift.Set where Element == Swift.String {
   @objc final public let products: KlarnaCore.KlarnaProducts
   final public let params: [KlarnaCore.KlarnaEventParamKey : any Swift.Decodable & Swift.Encodable]
   @_spi(KLARNA) @objc final public let isNonSpecificMerchantEvent: Swift.Bool
+  @_spi(KLARNA) public var rawEventBody: Swift.String? {
+    get
+  }
   @objc final public let sessionId: Swift.String?
   #if compiler(>=5.3) && $NonescapableTypes
   public init(action: KlarnaCore.KlarnaEventName, products: KlarnaCore.KlarnaProducts, params: [KlarnaCore.KlarnaEventParamKey : any Swift.Decodable & Swift.Encodable] = [:], sessionId: Swift.String?)
@@ -2780,7 +2808,6 @@ extension Swift.Set where Element == Swift.String {
   @objc public init?(action: KlarnaCore.KlarnaEventName, products: KlarnaCore.KlarnaProducts, params: [KlarnaCore.KlarnaEventParamKey : any Foundation.NSCoding] = [:])
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
-  @available(swift, obsoleted: 1.0)
   @objc public func getParams() -> [KlarnaCore.KlarnaEventParamKey : Any]?
   #endif
   @objc override dynamic public var debugDescription: Swift.String {
@@ -3008,9 +3035,12 @@ public struct KlarnaSignInToken : Swift.Codable {
 @_spi(KLARNA) extension KlarnaCore.AuthenticationResult : Swift.Equatable {}
 @_spi(KLARNA) extension KlarnaCore.AuthenticationResult : Swift.Hashable {}
 @_spi(KLARNA) extension KlarnaCore.AuthenticationResult : Swift.RawRepresentable {}
+@_spi(KLARNA) extension KlarnaCore.SandboxBrowserControllerError : Swift.Equatable {}
+@_spi(KLARNA) extension KlarnaCore.SandboxBrowserControllerError : Swift.Hashable {}
 @_spi(KLARNA) extension KlarnaCore.AnalyticsEvent.EventLevel : Swift.Equatable {}
 @_spi(KLARNA) extension KlarnaCore.AnalyticsEvent.EventLevel : Swift.Hashable {}
 @_spi(KLARNA) extension KlarnaCore.AnalyticsEvent.EventLevel : Swift.RawRepresentable {}
+@_spi(KLARNA) extension KlarnaCore.AuthorizationClientType : Swift.Hashable {}
 @_spi(KLARNA) extension KlarnaCore.SDKIntegration : Swift.Equatable {}
 @_spi(KLARNA) extension KlarnaCore.SDKIntegration : Swift.Hashable {}
 @_spi(KLARNA) extension KlarnaCore.SDKIntegration : Swift.RawRepresentable {}
@@ -3062,6 +3092,9 @@ public struct KlarnaSignInToken : Swift.Codable {
 @_spi(KLARNA) extension KlarnaCore.LogAccess : Swift.RawRepresentable {}
 @_spi(KLARNA) extension KlarnaCore.LogModifier : Swift.Equatable {}
 @_spi(KLARNA) extension KlarnaCore.LogModifier : Swift.Hashable {}
+@_spi(KLARNA) extension KlarnaCore.AuthorizationFailureReason : Swift.Equatable {}
+@_spi(KLARNA) extension KlarnaCore.AuthorizationFailureReason : Swift.Hashable {}
+@_spi(KLARNA) extension KlarnaCore.AuthorizationFailureReason : Swift.RawRepresentable {}
 @_spi(KLARNA) extension KlarnaCore.ExternalAppAvailability : Swift.Equatable {}
 @_spi(KLARNA) extension KlarnaCore.ExternalAppAvailability : Swift.Hashable {}
 @_spi(KLARNA) extension KlarnaCore.ExternalAppAvailability : Swift.RawRepresentable {}
@@ -3070,7 +3103,9 @@ public struct KlarnaSignInToken : Swift.Codable {
 @_spi(KLARNA) extension KlarnaCore.KlarnaAppVerificationResult.RejectionReason : Swift.Equatable {}
 @_spi(KLARNA) extension KlarnaCore.KlarnaAppVerificationResult.RejectionReason : Swift.Hashable {}
 @_spi(KLARNA) extension KlarnaCore.KlarnaAppVerificationResult.RejectionReason : Swift.RawRepresentable {}
-@_spi(KLARNA) extension KlarnaCore.AuthorizationClientType : Swift.Hashable {}
+@_spi(KLARNA) extension KlarnaCore.AuthorizationState : Swift.Equatable {}
+@_spi(KLARNA) extension KlarnaCore.AuthorizationState : Swift.Hashable {}
+@_spi(KLARNA) extension KlarnaCore.AuthorizationState : Swift.RawRepresentable {}
 extension KlarnaCore.KlarnaButtonLabel : Swift.Equatable {}
 extension KlarnaCore.KlarnaButtonLabel : Swift.Hashable {}
 extension KlarnaCore.KlarnaButtonLabel : Swift.RawRepresentable {}
@@ -3083,9 +3118,6 @@ extension KlarnaCore.KlarnaButtonStyle : Swift.RawRepresentable {}
 extension KlarnaCore.KlarnaButtonTheme : Swift.Equatable {}
 extension KlarnaCore.KlarnaButtonTheme : Swift.Hashable {}
 extension KlarnaCore.KlarnaButtonTheme : Swift.RawRepresentable {}
-extension KlarnaCore.KlarnaDebugEventType : Swift.Equatable {}
-extension KlarnaCore.KlarnaDebugEventType : Swift.Hashable {}
-extension KlarnaCore.KlarnaDebugEventType : Swift.RawRepresentable {}
 extension KlarnaCore.KlarnaLoggingLevel : Swift.Equatable {}
 extension KlarnaCore.KlarnaLoggingLevel : Swift.Hashable {}
 extension KlarnaCore.KlarnaLoggingLevel : Swift.RawRepresentable {}

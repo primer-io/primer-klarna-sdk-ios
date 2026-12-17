@@ -38,6 +38,8 @@ KlarnaNetworkIdentity.xcframework/
 KlarnaNetworkMessaging.xcframework/
 KlarnaNetworkPayment.xcframework/
 KlarnaPayments.xcframework/
+KlarnaWebViewHybrid.xcframework/
+KlarnaWebViewStandalone.xcframework/
 XCFrameworks.zip                      # required for the CocoaPod
 ```
 
@@ -86,7 +88,7 @@ Run all of the following locally — this repo has no PR test CI. Only Danger ru
 
 ## Conventions & guardrails
 
-- **Do not hand-edit `*.xcframework/` directories or `XCFrameworks.zip`.** The Klarna ones (`KlarnaMobileSDK`, `KlarnaCore`, `KlarnaCoreWebView`, `KlarnaNetwork*`, `KlarnaPayments`) are vendored — to upgrade, replace the whole directory with the new Klarna release. `PrimerKlarnaSDK.xcframework/` and `XCFrameworks.zip` are outputs of `Scripts/make.sh` — edit `Sources/`, then rerun the script.
+- **Do not hand-edit `*.xcframework/` directories or `XCFrameworks.zip`.** The Klarna ones (`KlarnaMobileSDK`, `KlarnaCore`, `KlarnaCoreWebView`, `KlarnaNetwork*`, `KlarnaPayments`, `KlarnaWebView*`) are vendored — to upgrade, replace the whole directory with the new Klarna release. `PrimerKlarnaSDK.xcframework/` and `XCFrameworks.zip` are outputs of `Scripts/make.sh` — edit `Sources/`, then rerun the script.
 - **The Klarna xcframeworks appear twice** — at the repo root (shipped via pod / SPM) and under `Framework/PrimerKlarnaSDK/Framework/` (linked by the Xcode project). When upgrading Klarna, update **both** copies.
 - **Version bumps are Commitizen-driven.** Do not hand-edit `Framework/PrimerKlarnaSDK/Sources/Version/version.swift`, `PrimerKlarnaSDK.podspec`'s `spec.version`, or `.cz.toml` directly — the `Create Release` GitHub workflow runs `cz bump` and opens the release PR. Merging the PR tags the release and triggers the GitLab job that pushes to CocoaPods trunk.
 - **`Scripts/*.sh` is legacy.** The team is migrating wrapper SDKs to a Fastlane build (as done in `primer-stripe-sdk-ios`). Until that lands here, `make.sh` is still the correct way to rebuild — don't invest in extending the bash scripts.

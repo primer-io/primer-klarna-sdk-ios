@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		4yOrmS1Se8U3vALQ/W2B5PX9UME=
+		IJwwuldZQA5TUCJTbIwuS+eG8Ww=
 		</data>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		hDJWioX0sRXZLxLSyIeeDAzu+hA=
+		se4uGZrVXnfbBSWkg6WFPXKsG38=
 		</data>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ZvPtgrB7pRD5DSbRp8saWEXxCZA=
+		Mgs46pHYLXHZxt8g7wRBQ1EMjMo=
 		</data>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		aL0f+snXQRzJDrW2WJ2nWrxi23o=
+		06l18/sVIFAXsIWOUGAxEXZPVqc=
 		</data>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		hDJWioX0sRXZLxLSyIeeDAzu+hA=
+		se4uGZrVXnfbBSWkg6WFPXKsG38=
 		</data>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		+wpkJzy9wTEN8O1FAKPR5jleAQY=
+		USNV3TCRzuRswVU5iyIegRMna70=
 		</data>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		F1tsOLujHhTe/gwFcIaB5/APDDU=
+		yXNH9WxDYQ2fZD/opQ8xk1VJUPU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,7 +81,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			GBYkSAaJa12vpfORU2YwDIiFWaS2JeHLjgKGa200E6k=
+			WrTXRa1LhPReUK/F5gf+qwR9CrXnmPTiC+e36SH0tWQ=
 			</data>
 		</dict>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -95,7 +95,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			95Lfp1F2LUmf9FLZtMBoiRTD7TukuBgqzbpHOEEytmQ=
+			ygzNs3TPgAsSNthjhNpBAW6p7y+zOyKxdqITOQhVPow=
 			</data>
 		</dict>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -109,14 +109,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WFoaQNfYDA75gP9ZwrCN7M/Ei9lQ8S+bRgYgws71I6E=
+			QG3Pfg7H4kRBmT7VwMlrw51mB/xc+22ZEA42wlWO3VA=
 			</data>
 		</dict>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GBYkSAaJa12vpfORU2YwDIiFWaS2JeHLjgKGa200E6k=
+			WrTXRa1LhPReUK/F5gf+qwR9CrXnmPTiC+e36SH0tWQ=
 			</data>
 		</dict>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -130,7 +130,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+Xpid1CgKv1fHd3ndEAqh6RFkk2PDJWMVU6pk72ISWs=
+			hZi4D9Xxm3uMoz9nWWQGzFh/jgubImlf2niLns4oAYQ=
 			</data>
 		</dict>
 		<key>Modules/KlarnaNetworkIdentity.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			336Ivgd3nU4gD3ZyCACCbF/8Shi4bPbRlzxQup7v48E=
+			W5cSBCys31MAD9ZNPc+DUAWHlOzjdsz51wKim4YGu7E=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

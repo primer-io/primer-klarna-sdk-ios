@@ -10,7 +10,7 @@
 		</data>
 		<key>Headers/KlarnaCore-Swift.h</key>
 		<data>
-		+DUVpdCnmVrXkqYKw9D1B8CH0vc=
+		3RVkZ4UtNV0DiOqEuMBktrEwuf4=
 		</data>
 		<key>Headers/KlarnaCore.h</key>
 		<data>
@@ -18,51 +18,51 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		9M4yf11CEm4XZiYmpsfsSwRMius=
+		gaCzJ+3vkGk4C7ZiC4iIaqt3Xw4=
 		</data>
 		<key>KlarnaCore-Build.plist</key>
 		<data>
-		dEmE1hCD7uiFjziipohCVqM8UCI=
+		j2hTbxICeqa3wHelPjxkWFL4m7Q=
 		</data>
 		<key>Modules/KlarnaCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		kFmqMLcLeY2ssqQnId11YwJTLLU=
+		aQUSiq/2gJEa2enT8PnvgFQy3y8=
 		</data>
 		<key>Modules/KlarnaCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		ZD//YHK0ymwtUUxTlGE/LRTyu18=
+		KOQiEQtPUBCtRJGrwevusFlIWN0=
 		</data>
 		<key>Modules/KlarnaCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		TvOdJ3TCE1QvkSB96zliIqXIAKI=
+		2h8+xhR9pXnSLxUak1P+gmhpAJw=
 		</data>
 		<key>Modules/KlarnaCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		oYFe5WG3rntgof44jVoE0qFgkfQ=
+		5aCxd3vtSShx0RDFYQ5gnNZT7Zw=
 		</data>
 		<key>Modules/KlarnaCore.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		tYW0qk7mMCHwZIZbm/hZrlb/5bI=
+		3d5H3Ol9Vbb2uZrREJGmWO5Igvk=
 		</data>
 		<key>Modules/KlarnaCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		kFmqMLcLeY2ssqQnId11YwJTLLU=
+		aQUSiq/2gJEa2enT8PnvgFQy3y8=
 		</data>
 		<key>Modules/KlarnaCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		WBnhtM8zUyzlqUYEOx6d6GIJju4=
+		rV5C1vbOCTT7kBtGsBEWvNNGT+E=
 		</data>
 		<key>Modules/KlarnaCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		fGqdem0wSqPbqPbmPHy7Nud+bqM=
+		9cPKOufuyobbbYu+ViN/RXhCaDo=
 		</data>
 		<key>Modules/KlarnaCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		E50HF+wVMboPIbikB1aUSAggMPE=
+		jSpaO7XcO9B3+69egv0eWCVcqk0=
 		</data>
 		<key>Modules/KlarnaCore.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Uhv7Jsf3zb537m6An2/SWlwZKkc=
+		wxKFM8ZbwVo7c5VT3STMc7f3xEE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -70,11 +70,11 @@
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
-		xLb+nhUjMVs4T0Wy2MdRegJZ7VU=
+		itgolGdaidUH8OBQ60CRs2l2vZY=
 		</data>
 		<key>config.json</key>
 		<data>
-		ApyiQFvx6LqXYIFsGmEZJJFDbDI=
+		ivnqALaqGXOzXU8PNB/LZjSmSfA=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -94,11 +94,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			+DUVpdCnmVrXkqYKw9D1B8CH0vc=
+			3RVkZ4UtNV0DiOqEuMBktrEwuf4=
 			</data>
 			<key>hash2</key>
 			<data>
-			7C4p9qaFxMVQrc619+J5/3RyTXrkI1lnHz+bxGXTXYM=
+			Kj6IGj3Qf4dJxpty2QWOHznLFbXY5HhxdyV5TNXdHdw=
 			</data>
 		</dict>
 		<key>Headers/KlarnaCore.h</key>
@@ -116,121 +116,121 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			dEmE1hCD7uiFjziipohCVqM8UCI=
+			j2hTbxICeqa3wHelPjxkWFL4m7Q=
 			</data>
 			<key>hash2</key>
 			<data>
-			pu1zjsGvNa9Brd5JPpfNXcphEeNjSFw/nu2LiwU9PyI=
+			hqDl1mQ6X67VRSSGRzjaw/zNXkYSB9KsqNZH0bv1I3w=
 			</data>
 		</dict>
 		<key>Modules/KlarnaCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			kFmqMLcLeY2ssqQnId11YwJTLLU=
+			aQUSiq/2gJEa2enT8PnvgFQy3y8=
 			</data>
 			<key>hash2</key>
 			<data>
-			OycPFygmkgWhXq2Vrr2q4BZMS/PvtRZ4MGaK8zeDzuo=
+			+rxLhUduDW0zk30lNm5eELHrtEdMl2CSL4jXMkl8luI=
 			</data>
 		</dict>
 		<key>Modules/KlarnaCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			ZD//YHK0ymwtUUxTlGE/LRTyu18=
+			KOQiEQtPUBCtRJGrwevusFlIWN0=
 			</data>
 			<key>hash2</key>
 			<data>
-			vfU8+uBpzcyHxwABc038//1bmihQDOLkvfQ23VMzCB4=
+			QNNkopsaEvYSupkf7Yvsssl+3vWDnUjO6iGJkyO9xJU=
 			</data>
 		</dict>
 		<key>Modules/KlarnaCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			TvOdJ3TCE1QvkSB96zliIqXIAKI=
+			2h8+xhR9pXnSLxUak1P+gmhpAJw=
 			</data>
 			<key>hash2</key>
 			<data>
-			4G0EmH+eeKTgcrwnsRnb/ihmYIBqd1qO+h5KleM2zXA=
+			ZhhcsvI/Ux0baaSw0XDplwiP/SzlvHghdDA8m/pLrT0=
 			</data>
 		</dict>
 		<key>Modules/KlarnaCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			oYFe5WG3rntgof44jVoE0qFgkfQ=
+			5aCxd3vtSShx0RDFYQ5gnNZT7Zw=
 			</data>
 			<key>hash2</key>
 			<data>
-			TnlbAAhavRsYgr4d0+uUmA4GhPU1CcE369qQ4sUowFk=
+			IrVEEz2eNQyOh6XjDqM58YWO8r1pxg8dfyu0FODNaJU=
 			</data>
 		</dict>
 		<key>Modules/KlarnaCore.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			tYW0qk7mMCHwZIZbm/hZrlb/5bI=
+			3d5H3Ol9Vbb2uZrREJGmWO5Igvk=
 			</data>
 			<key>hash2</key>
 			<data>
-			BhGthwhmXb7zpYO08+b7nG7AE4aj3fg15S7mRyl784Y=
+			Slw2BxoP6ISfkONbTk0rcY8ujIa4tb6nRqHS7aVgNpg=
 			</data>
 		</dict>
 		<key>Modules/KlarnaCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			kFmqMLcLeY2ssqQnId11YwJTLLU=
+			aQUSiq/2gJEa2enT8PnvgFQy3y8=
 			</data>
 			<key>hash2</key>
 			<data>
-			OycPFygmkgWhXq2Vrr2q4BZMS/PvtRZ4MGaK8zeDzuo=
+			+rxLhUduDW0zk30lNm5eELHrtEdMl2CSL4jXMkl8luI=
 			</data>
 		</dict>
 		<key>Modules/KlarnaCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			WBnhtM8zUyzlqUYEOx6d6GIJju4=
+			rV5C1vbOCTT7kBtGsBEWvNNGT+E=
 			</data>
 			<key>hash2</key>
 			<data>
-			L1vcJ3sLYE4ldZwnudelP/eEbzPqBmir/P+NK8vqsY0=
+			7/zRr6Rl2+8YU/rnKGXKyQpGnbK9PaYBDedYPqLwfv8=
 			</data>
 		</dict>
 		<key>Modules/KlarnaCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			fGqdem0wSqPbqPbmPHy7Nud+bqM=
+			9cPKOufuyobbbYu+ViN/RXhCaDo=
 			</data>
 			<key>hash2</key>
 			<data>
-			DeM5PjeBhG104e/C81xJptqjcRLH4K7cY1vRzYeH81c=
+			1gl4lrgt16+/f3fouj3RkvtOgN8sCkgdPGWirmwYYV0=
 			</data>
 		</dict>
 		<key>Modules/KlarnaCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			E50HF+wVMboPIbikB1aUSAggMPE=
+			jSpaO7XcO9B3+69egv0eWCVcqk0=
 			</data>
 			<key>hash2</key>
 			<data>
-			vF8uKkoW5IOIIHqtEkwRw3PCubtJkMTIUOGMalKpaiU=
+			milgb+AbbpDR2T7jN+zz8fbqqR1QhfWy0Nth5Qti7Qk=
 			</data>
 		</dict>
 		<key>Modules/KlarnaCore.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			Uhv7Jsf3zb537m6An2/SWlwZKkc=
+			wxKFM8ZbwVo7c5VT3STMc7f3xEE=
 			</data>
 			<key>hash2</key>
 			<data>
-			FvPgX0BzotnUuAsj9VBHTazrQIGupr4HlO5TTxQ4luM=
+			4tc3LpSMdNKb4Vl7CAETbClINRObhb0+xUH587+C4hc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -248,22 +248,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			xLb+nhUjMVs4T0Wy2MdRegJZ7VU=
+			itgolGdaidUH8OBQ60CRs2l2vZY=
 			</data>
 			<key>hash2</key>
 			<data>
-			cR4HufEywVHFFESbUcXR6Xgfe39IPW4sjQYtWEFmE/o=
+			gR3NKQiQKENgxukEXWoIdQtKCLUYUQDvIkUEV4sSXn8=
 			</data>
 		</dict>
 		<key>config.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			ApyiQFvx6LqXYIFsGmEZJJFDbDI=
+			ivnqALaqGXOzXU8PNB/LZjSmSfA=
 			</data>
 			<key>hash2</key>
 			<data>
-			nBa6mmb+Iit32MJOKFU1DssXCMridIwXNW0QmFFQ5Ms=
+			N9j027sJcGBqIxOY+Ng0S0WmmLM7aM1shxsBVY9akQU=
 			</data>
 		</dict>
 	</dict>

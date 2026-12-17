@@ -1,0 +1,113 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2 effective-5.10 (swiftlang-6.2.0.19.9 clang-1700.3.19.1)
+// swift-module-flags: -target x86_64-apple-ios10.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name KlarnaWebViewHybrid
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2
+import Foundation
+import JavaScriptCore
+@_exported @_spi(KLARNA) import KlarnaCore
+@_spi(KLARNA) import KlarnaCoreWebView
+import Swift
+import WebKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_hasMissingDesignatedInitializers @objc public class KlarnaHybridSDK : ObjectiveC.NSObject {
+  @objc deinit
+}
+@available(*, deprecated, message: "Use KlarnaEventHandler and KlarnaFullscreenEventListener instead.")
+@objc public protocol KlarnaHybridEventListener : KlarnaWebViewHybrid.KlarnaFullscreenEventListener {
+  @objc func klarnaFailed(inWebView webView: any KlarnaCore.KlarnaWebView, withError error: KlarnaCore.KlarnaMobileSDKError)
+}
+@objc public protocol KlarnaFullscreenEventListener {
+  @objc func klarnaWillShowFullscreen(inWebView webView: any KlarnaCore.KlarnaWebView, completionHandler: @escaping () -> Swift.Void)
+  @objc func klarnaDidShowFullscreen(inWebView webView: any KlarnaCore.KlarnaWebView, completionHandler: @escaping () -> Swift.Void)
+  @objc func klarnaWillHideFullscreen(inWebView webView: any KlarnaCore.KlarnaWebView, completionHandler: @escaping () -> Swift.Void)
+  @objc func klarnaDidHideFullscreen(inWebView webView: any KlarnaCore.KlarnaWebView, completionHandler: @escaping () -> Swift.Void)
+}
+@objc extension KlarnaWebViewHybrid.KlarnaHybridSDK {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc @available(*, deprecated, message: "This has been replaced with KlarnaProductOptions to accommodate more options.")
+  dynamic public var klarnaInitData: Swift.String? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc dynamic public var productOptions: KlarnaCore.KlarnaProductOptions {
+    @objc get
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc dynamic public var fullscreenEventListener: (any KlarnaWebViewHybrid.KlarnaFullscreenEventListener)? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc @available(*, deprecated, message: "Use the new initializer instead.")
+  convenience dynamic public init(returnUrl: Foundation.URL, eventListener: any KlarnaWebViewHybrid.KlarnaHybridEventListener, resourceEndpoint: KlarnaCore.KlarnaResourceEndpoint = .alternative1)
+  @objc @available(*, deprecated, message: "Use the new initializer instead.")
+  convenience dynamic public init(returnUrl: Foundation.URL, eventListener: any KlarnaWebViewHybrid.KlarnaHybridEventListener)
+  @objc @available(*, deprecated, message: "Use the new initializer instead.")
+  convenience dynamic public init(returnUrl: Foundation.URL, klarnaEventListener: any KlarnaCore.KlarnaEventListener, resourceEndpoint: KlarnaCore.KlarnaResourceEndpoint = .alternative1)
+  @objc @available(*, deprecated, message: "Use the new initializer instead.")
+  convenience dynamic public init(returnUrl: Foundation.URL, klarnaEventListener: any KlarnaCore.KlarnaEventListener)
+  @objc convenience dynamic public init(returnUrl: Foundation.URL, klarnaEventHandler: any KlarnaCore.KlarnaEventHandler, resourceEndpoint: KlarnaCore.KlarnaResourceEndpoint = .alternative1)
+  @objc convenience dynamic public init(returnUrl: Foundation.URL, klarnaEventHandler: any KlarnaCore.KlarnaEventHandler, environment: KlarnaCore.KlarnaEnvironment, region: KlarnaCore.KlarnaRegion, resourceEndpoint: KlarnaCore.KlarnaResourceEndpoint = .alternative1)
+}
+@objc extension KlarnaWebViewHybrid.KlarnaHybridSDK {
+  @objc dynamic public func addWebView(_ webView: WebKit.WKWebView)
+  @objc dynamic public func newPageLoad(in webView: WebKit.WKWebView)
+  @objc @available(*, deprecated, message: "Use the `newPageLoad` instead.")
+  dynamic public func newPageWillLoad(in webView: WebKit.WKWebView)
+  @objc dynamic public func shouldFollowNavigation(withRequest request: Foundation.URLRequest) -> Swift.Bool
+  @objc @available(*, deprecated, message: "Do not use.")
+  public static func deviceIdentifier() -> Swift.String
+  @objc @available(*, deprecated, message: "SDK does not need this to be called anymore. Will be removed in future releases.")
+  public static func handleDeeplink(withUrl url: Foundation.URL, options: [UIKit.UIApplication.OpenURLOptionsKey : Any])
+  @objc @available(*, deprecated, message: "Replaced with implementing KlarnaEventHandler set as EventHandler.")
+  dynamic public func registerEventListener(withCallback callback: @escaping (KlarnaCore.KlarnaEvent) -> Swift.Void)
+}
+@objc extension KlarnaWebViewHybrid.KlarnaHybridSDK : KlarnaCore.KlarnaMultiComponent {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc dynamic public var region: KlarnaCore.KlarnaRegion? {
+    @objc get
+    @objc set
+  }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc dynamic public var environment: KlarnaCore.KlarnaEnvironment? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc dynamic public var resourceEndpoint: KlarnaCore.KlarnaResourceEndpoint {
+    @objc get
+    @objc set
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc dynamic public var returnURL: Foundation.URL? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc dynamic public var theme: KlarnaCore.KlarnaTheme {
+    @objc get
+    @objc set
+  }
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc dynamic public var eventHandler: (any KlarnaCore.KlarnaEventHandler)? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc dynamic public var loggingLevel: KlarnaCore.KlarnaLoggingLevel {
+    @objc get
+    @objc set
+  }
+  @objc dynamic public var products: KlarnaCore.KlarnaProducts {
+    @objc get
+  }
+  @objc dynamic public var enabledProducts: KlarnaCore.KlarnaProducts {
+    @objc get
+    @objc set
+  }
+  @objc dynamic public func sendEvent(_ event: KlarnaCore.KlarnaProductEvent)
+}

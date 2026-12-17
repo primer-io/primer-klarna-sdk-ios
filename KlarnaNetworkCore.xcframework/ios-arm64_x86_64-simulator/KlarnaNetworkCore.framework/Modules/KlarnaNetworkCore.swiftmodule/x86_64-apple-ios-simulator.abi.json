@@ -283,247 +283,6 @@
         ]
       },
       {
-        "kind": "TypeDecl",
-        "name": "ApiResponsePayload",
-        "printedName": "ApiResponsePayload",
-        "children": [
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(code:correlationId:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "ApiResponsePayload",
-                "printedName": "KlarnaNetworkCore.ApiResponsePayload",
-                "usr": "s:17KlarnaNetworkCore18ApiResponsePayloadV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:17KlarnaNetworkCore18ApiResponsePayloadV4code13correlationIdACSSSg_AFtcfc",
-            "mangledName": "$s17KlarnaNetworkCore18ApiResponsePayloadV4code13correlationIdACSSSg_AFtcfc",
-            "moduleName": "KlarnaNetworkCore",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "spi_group_names": [
-              "KLARNA"
-            ],
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Var",
-            "name": "identifier",
-            "printedName": "identifier",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:17KlarnaNetworkCore18ApiResponsePayloadV10identifierSSvp",
-            "mangledName": "$s17KlarnaNetworkCore18ApiResponsePayloadV10identifierSSvp",
-            "moduleName": "KlarnaNetworkCore",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "spi_group_names": [
-              "KLARNA"
-            ],
-            "isLet": true,
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:17KlarnaNetworkCore18ApiResponsePayloadV10identifierSSvg",
-                "mangledName": "$s17KlarnaNetworkCore18ApiResponsePayloadV10identifierSSvg",
-                "moduleName": "KlarnaNetworkCore",
-                "implicit": true,
-                "spi_group_names": [
-                  "KLARNA"
-                ],
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Function",
-            "name": "payload",
-            "printedName": "payload()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Dictionary",
-                "printedName": "[Swift.String : Swift.String]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:SD"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:17KlarnaNetworkCore18ApiResponsePayloadV7payloadSDyS2SGyF",
-            "mangledName": "$s17KlarnaNetworkCore18ApiResponsePayloadV7payloadSDyS2SGyF",
-            "moduleName": "KlarnaNetworkCore",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "spi_group_names": [
-              "KLARNA"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "create",
-            "printedName": "create(networkResponse:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "ApiResponsePayload",
-                "printedName": "KlarnaNetworkCore.ApiResponsePayload",
-                "usr": "s:17KlarnaNetworkCore18ApiResponsePayloadV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "KlarnaCore.NetworkResponse?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "NetworkResponse",
-                    "printedName": "KlarnaCore.NetworkResponse",
-                    "usr": "s:10KlarnaCore15NetworkResponseV"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:17KlarnaNetworkCore18ApiResponsePayloadV6create07networkE0AC0aC00bE0VSg_tFZ",
-            "mangledName": "$s17KlarnaNetworkCore18ApiResponsePayloadV6create07networkE0AC0aC00bE0VSg_tFZ",
-            "moduleName": "KlarnaNetworkCore",
-            "static": true,
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "spi_group_names": [
-              "KLARNA"
-            ],
-            "funcSelfKind": "NonMutating"
-          }
-        ],
-        "declKind": "Struct",
-        "usr": "s:17KlarnaNetworkCore18ApiResponsePayloadV",
-        "mangledName": "$s17KlarnaNetworkCore18ApiResponsePayloadV",
-        "moduleName": "KlarnaNetworkCore",
-        "declAttributes": [
-          "AccessControl",
-          "SPIAccessControl"
-        ],
-        "spi_group_names": [
-          "KLARNA"
-        ],
-        "conformances": [
-          {
-            "kind": "Conformance",
-            "name": "Copyable",
-            "printedName": "Copyable",
-            "usr": "s:s8CopyableP",
-            "mangledName": "$ss8CopyableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "AnalyticsPayload",
-            "printedName": "AnalyticsPayload",
-            "usr": "s:10KlarnaCore16AnalyticsPayloadP",
-            "mangledName": "$s10KlarnaCore16AnalyticsPayloadP"
-          }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "KlarnaNetworkCore",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "KlarnaCore",
-        "printedName": "KlarnaCore",
-        "declKind": "Import",
-        "moduleName": "KlarnaNetworkCore",
-        "declAttributes": [
-          "SPIAccessControl"
-        ]
-      },
-      {
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
@@ -3490,7 +3249,8 @@
             "mangledName": "$s17KlarnaNetworkCore0A18SessionManagerImplC26fetchInteroperabilityToken10completionyys6ResultOySSAA0dI5ErrorOGc_tF",
             "moduleName": "KlarnaNetworkCore",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "spi_group_names": [
               "KLARNA"
@@ -3640,7 +3400,8 @@
             "mangledName": "$s17KlarnaNetworkCore0A18SessionManagerImplC016provideClientApibH00aC00bH0_pSgyF",
             "moduleName": "KlarnaNetworkCore",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "spi_group_names": [
               "KLARNA"
@@ -3677,7 +3438,8 @@
             "mangledName": "$s17KlarnaNetworkCore0A18SessionManagerImplC05clearD0s6ResultOyytAA0A8SDKErrorVGyF",
             "moduleName": "KlarnaNetworkCore",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "spi_group_names": [
               "KLARNA"
@@ -3738,45 +3500,6 @@
               "KLARNA"
             ],
             "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "headerValue",
-            "printedName": "headerValue(for:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "Swift.String?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:17KlarnaNetworkCore0A18SessionManagerImplC11headerValue3forSSSgSS_tF",
-            "mangledName": "$s17KlarnaNetworkCore0A18SessionManagerImplC11headerValue3forSSSgSS_tF",
-            "moduleName": "KlarnaNetworkCore",
-            "declAttributes": [
-              "AccessControl"
-            ],
-            "isFromExtension": true,
-            "spi_group_names": [
-              "KLARNA"
-            ],
-            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Class",
@@ -3812,13 +3535,6 @@
             "printedName": "KlarnaSessionManager",
             "usr": "s:17KlarnaNetworkCore0A14SessionManagerP",
             "mangledName": "$s17KlarnaNetworkCore0A14SessionManagerP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "HeaderInterceptorDelegate",
-            "printedName": "HeaderInterceptorDelegate",
-            "usr": "s:10KlarnaCore25HeaderInterceptorDelegateP",
-            "mangledName": "$s10KlarnaCore25HeaderInterceptorDelegateP"
           }
         ]
       },
@@ -5943,13 +5659,22 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "KlarnaCore",
         "printedName": "KlarnaCore",
         "declKind": "Import",
         "moduleName": "KlarnaNetworkCore",
         "declAttributes": [
-          "SPIAccessControl",
-          "RawDocComment"
+          "SPIAccessControl"
         ]
       },
       {
@@ -6231,6 +5956,46 @@
         "declAttributes": [
           "SPIAccessControl",
           "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkCore",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkCore",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkCore",
+        "declAttributes": [
+          "SPIAccessControl"
         ]
       },
       {
@@ -11819,13 +11584,6 @@
       "value": "\"networkSessionClearLoginStateFailed\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkCore\/Sources\/Internal\/Analytics\/Payload\/ApiResponsePayload.swift",
-      "kind": "StringLiteral",
-      "offset": 394,
-      "length": 13,
-      "value": "\"apiResponse\""
-    },
-    {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkCore\/Sources\/Internal\/Analytics\/Payload\/KlarnaConfigurationPayload.swift",
       "kind": "StringLiteral",
       "offset": 304,
@@ -12323,13 +12081,6 @@
       "value": "false"
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkCore\/Sources\/Internal\/KlarnaSessionManagerImpl.swift",
-      "kind": "BooleanLiteral",
-      "offset": 509,
-      "length": 5,
-      "value": "false"
-    },
-    {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkCore\/Sources\/Internal\/Models\/Common\/KlarnaButtonState.swift",
       "kind": "StringLiteral",
       "offset": 317,
@@ -12400,9 +12151,16 @@
       "value": "\"klarna-integration-metadata\""
     },
     {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkCore\/Sources\/Internal\/Network\/Interceptors\/KlarnaPartnerAccountInterceptor.swift",
+      "kind": "StringLiteral",
+      "offset": 396,
+      "length": 24,
+      "value": "\"Klarna-Partner-Account\""
+    },
+    {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkCore\/Sources\/Internal\/Network\/Interceptors\/ShoppingSessionIdInterceptor.swift",
       "kind": "StringLiteral",
-      "offset": 195,
+      "offset": 749,
       "length": 28,
       "value": "\"klarna-shopping-session-id\""
     },
@@ -12493,9 +12251,30 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkCore\/Sources\/Internal\/ShoppingSessionClientAPI\/ShoppingSessionClientServiceImpl.swift",
       "kind": "StringLiteral",
-      "offset": 317,
+      "offset": 214,
       "length": 23,
       "value": "\"\/shopping\/v2\/sessions\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkCore\/Sources\/Internal\/ShoppingSessionClientAPI\/ShoppingSessionClientServiceImpl.swift",
+      "kind": "IntegerLiteral",
+      "offset": 292,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkCore\/Sources\/Internal\/ShoppingSessionId\/ShoppingSessionIdStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1264,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkCore\/Sources\/Internal\/ShoppingSessionId\/ShoppingSessionIdStore.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1300,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkCore\/Sources\/Internal\/UI\/LoadingIndicatorViewController.swift",
@@ -12521,7 +12300,7 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkCore\/Sources\/Public\/Klarna.swift",
       "kind": "Dictionary",
-      "offset": 1934,
+      "offset": 1897,
       "length": 3,
       "value": "[]"
     },

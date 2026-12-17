@@ -578,8 +578,10 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 @class KlarnaRegion;
 @class KlarnaResourceEndpoint;
 @interface KlarnaPaymentView (SWIFT_EXTENSION(KlarnaPayments))
-/// Payment method category this view will be / is displaying.
-@property (nonatomic, readonly, copy) NSString * _Nonnull category;
+/// Category of payment method used by this view, or nil for none; a blank value counts as nil.
+/// It can be changed at any time. Load, reauthorize and finalize use the value it has when they are called;
+/// authorize ignores it and authorizes what the last load rendered.
+@property (nonatomic, copy) NSString * _Nullable category;
 /// Informs whether this <code>KlarnaPaymentView</code> should be displayed to the customer.
 /// Will be false until a successful load() call has been performed.
 @property (nonatomic, readonly) BOOL isLoaded;
@@ -597,11 +599,11 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// When the payment view is initialized, this initializer <em>wont</em> call <code>initialize()</code>
 /// automatically. You need to call initialize yourself.
-/// \param category Category of payment methods to be loaded.
+/// \param category The optional payment category which should be rendered.
 ///
 /// \param eventListener A listener object that will receive events from this view.
 ///
-- (nonnull instancetype)initWithCategory:(NSString * _Nonnull)category eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener;
+- (nonnull instancetype)initWithCategory:(NSString * _Nullable)category eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener;
 /// Create a Klarna Payment View
 /// note:
 ///
@@ -611,13 +613,13 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// When the payment view is initialized, this initializer <em>wont</em> call <code>initialize()</code>
 /// automatically. You need to call initialize yourself.
-/// \param category Category of payment methods to be loaded.
+/// \param category The optional payment category which should be rendered.
 ///
 /// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
 ///
 /// \param eventListener A listener object that will receive events from this view.
 ///
-- (nonnull instancetype)initWithCategory:(NSString * _Nonnull)category returnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener;
+- (nonnull instancetype)initWithCategory:(NSString * _Nullable)category returnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener;
 /// Create a Klarna Payment View
 /// note:
 ///
@@ -627,7 +629,7 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// When the payment view is initialized, this initializer <em>wont</em> call <code>initialize()</code>
 /// automatically. You need to call initialize yourself.
-/// \param category Category of payment methods to be loaded.
+/// \param category The optional payment category which should be rendered.
 ///
 /// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
 ///
@@ -637,7 +639,7 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// \param region Initialises the SDK with a specified Region. For possible values check <code>KlarnaRegion</code>.
 ///
-- (nonnull instancetype)initWithCategory:(NSString * _Nonnull)category returnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region;
+- (nonnull instancetype)initWithCategory:(NSString * _Nullable)category returnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region;
 /// Create a Klarna Payment View
 /// note:
 ///
@@ -647,13 +649,13 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// When the payment view is initialized, this initializer <em>wont</em> call <code>initialize()</code>
 /// automatically. You need to call initialize yourself.
-/// \param category Category of payment methods to be loaded.
+/// \param category The optional payment category which should be rendered.
 ///
 /// \param eventListener A listener object that will receive events from this view.
 ///
 /// \param resourceEndpoint Initialises the SDK with an alternative endpoint.
 ///
-- (nonnull instancetype)initWithCategory:(NSString * _Nonnull)category eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint;
+- (nonnull instancetype)initWithCategory:(NSString * _Nullable)category eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint;
 /// Create a Klarna Payment View
 /// note:
 ///
@@ -663,7 +665,7 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// When the payment view is initialized, this initializer <em>wont</em> call <code>initialize()</code>
 /// automatically. You need to call initialize yourself.
-/// \param category Category of payment methods to be loaded.
+/// \param category The optional payment category which should be rendered.
 ///
 /// \param returnUrl Your apps custom URL scheme <code>CFBundleURLSchemes</code>.
 ///
@@ -671,7 +673,7 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// \param resourceEndpoint Initialises the SDK with an alternative endpoint.
 ///
-- (nonnull instancetype)initWithCategory:(NSString * _Nonnull)category returnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint;
+- (nonnull instancetype)initWithCategory:(NSString * _Nullable)category returnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint;
 @end
 
 @protocol KlarnaEventHandler;
@@ -1289,8 +1291,10 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 @class KlarnaRegion;
 @class KlarnaResourceEndpoint;
 @interface KlarnaPaymentView (SWIFT_EXTENSION(KlarnaPayments))
-/// Payment method category this view will be / is displaying.
-@property (nonatomic, readonly, copy) NSString * _Nonnull category;
+/// Category of payment method used by this view, or nil for none; a blank value counts as nil.
+/// It can be changed at any time. Load, reauthorize and finalize use the value it has when they are called;
+/// authorize ignores it and authorizes what the last load rendered.
+@property (nonatomic, copy) NSString * _Nullable category;
 /// Informs whether this <code>KlarnaPaymentView</code> should be displayed to the customer.
 /// Will be false until a successful load() call has been performed.
 @property (nonatomic, readonly) BOOL isLoaded;
@@ -1308,11 +1312,11 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// When the payment view is initialized, this initializer <em>wont</em> call <code>initialize()</code>
 /// automatically. You need to call initialize yourself.
-/// \param category Category of payment methods to be loaded.
+/// \param category The optional payment category which should be rendered.
 ///
 /// \param eventListener A listener object that will receive events from this view.
 ///
-- (nonnull instancetype)initWithCategory:(NSString * _Nonnull)category eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener;
+- (nonnull instancetype)initWithCategory:(NSString * _Nullable)category eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener;
 /// Create a Klarna Payment View
 /// note:
 ///
@@ -1322,13 +1326,13 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// When the payment view is initialized, this initializer <em>wont</em> call <code>initialize()</code>
 /// automatically. You need to call initialize yourself.
-/// \param category Category of payment methods to be loaded.
+/// \param category The optional payment category which should be rendered.
 ///
 /// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
 ///
 /// \param eventListener A listener object that will receive events from this view.
 ///
-- (nonnull instancetype)initWithCategory:(NSString * _Nonnull)category returnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener;
+- (nonnull instancetype)initWithCategory:(NSString * _Nullable)category returnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener;
 /// Create a Klarna Payment View
 /// note:
 ///
@@ -1338,7 +1342,7 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// When the payment view is initialized, this initializer <em>wont</em> call <code>initialize()</code>
 /// automatically. You need to call initialize yourself.
-/// \param category Category of payment methods to be loaded.
+/// \param category The optional payment category which should be rendered.
 ///
 /// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
 ///
@@ -1348,7 +1352,7 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// \param region Initialises the SDK with a specified Region. For possible values check <code>KlarnaRegion</code>.
 ///
-- (nonnull instancetype)initWithCategory:(NSString * _Nonnull)category returnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region;
+- (nonnull instancetype)initWithCategory:(NSString * _Nullable)category returnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region;
 /// Create a Klarna Payment View
 /// note:
 ///
@@ -1358,13 +1362,13 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// When the payment view is initialized, this initializer <em>wont</em> call <code>initialize()</code>
 /// automatically. You need to call initialize yourself.
-/// \param category Category of payment methods to be loaded.
+/// \param category The optional payment category which should be rendered.
 ///
 /// \param eventListener A listener object that will receive events from this view.
 ///
 /// \param resourceEndpoint Initialises the SDK with an alternative endpoint.
 ///
-- (nonnull instancetype)initWithCategory:(NSString * _Nonnull)category eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint;
+- (nonnull instancetype)initWithCategory:(NSString * _Nullable)category eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint;
 /// Create a Klarna Payment View
 /// note:
 ///
@@ -1374,7 +1378,7 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// When the payment view is initialized, this initializer <em>wont</em> call <code>initialize()</code>
 /// automatically. You need to call initialize yourself.
-/// \param category Category of payment methods to be loaded.
+/// \param category The optional payment category which should be rendered.
 ///
 /// \param returnUrl Your apps custom URL scheme <code>CFBundleURLSchemes</code>.
 ///
@@ -1382,7 +1386,7 @@ SWIFT_CLASS("_TtC14KlarnaPayments17KlarnaPaymentView")
 ///
 /// \param resourceEndpoint Initialises the SDK with an alternative endpoint.
 ///
-- (nonnull instancetype)initWithCategory:(NSString * _Nonnull)category returnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint;
+- (nonnull instancetype)initWithCategory:(NSString * _Nullable)category returnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaPaymentEventListener> _Nonnull)eventListener resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint;
 @end
 
 @protocol KlarnaEventHandler;

@@ -307,6 +307,17 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 
 @class NSCoder;
 @class UITraitCollection;
+/// A view that shows a Klarna messaging placement, such as a credit promotion.
+/// The view loads its content as soon as it’s created and stays empty until the
+/// content arrives. Give it a width with Auto Layout; its height follows the content.
+/// The view is transparent, so set its <code>backgroundColor</code> to show a background.
+/// \code
+/// let placementView = KlarnaMessagingPlacementView(
+///     klarna: klarna,
+///     configuration: .creditPromotionAutoSize(amount: 4999, currency: "USD", theme: .automatic)
+/// )
+///
+/// \endcodeIn SwiftUI, use <code>KlarnaMessagingPlacement</code> from <code>KlarnaNetworkMessagingSwiftUI</code>.
 SWIFT_CLASS("_TtC22KlarnaNetworkMessaging28KlarnaMessagingPlacementView")
 @interface KlarnaMessagingPlacementView : UIView
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder SWIFT_UNAVAILABLE;
@@ -633,6 +644,17 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 
 @class NSCoder;
 @class UITraitCollection;
+/// A view that shows a Klarna messaging placement, such as a credit promotion.
+/// The view loads its content as soon as it’s created and stays empty until the
+/// content arrives. Give it a width with Auto Layout; its height follows the content.
+/// The view is transparent, so set its <code>backgroundColor</code> to show a background.
+/// \code
+/// let placementView = KlarnaMessagingPlacementView(
+///     klarna: klarna,
+///     configuration: .creditPromotionAutoSize(amount: 4999, currency: "USD", theme: .automatic)
+/// )
+///
+/// \endcodeIn SwiftUI, use <code>KlarnaMessagingPlacement</code> from <code>KlarnaNetworkMessagingSwiftUI</code>.
 SWIFT_CLASS("_TtC22KlarnaNetworkMessaging28KlarnaMessagingPlacementView")
 @interface KlarnaMessagingPlacementView : UIView
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder SWIFT_UNAVAILABLE;
