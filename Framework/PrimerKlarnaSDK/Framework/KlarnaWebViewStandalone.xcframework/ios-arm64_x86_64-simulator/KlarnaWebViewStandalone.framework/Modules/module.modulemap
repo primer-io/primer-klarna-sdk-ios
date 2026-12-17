@@ -1,0 +1,4 @@
+framework module KlarnaWebViewStandalone {
+  header "KlarnaWebViewStandalone-Swift.h"
+  requires objc
+}

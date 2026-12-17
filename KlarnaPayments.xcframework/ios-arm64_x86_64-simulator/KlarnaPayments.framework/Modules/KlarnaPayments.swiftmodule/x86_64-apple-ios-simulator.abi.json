@@ -186,25 +186,8 @@
       },
       {
         "kind": "Import",
-        "name": "WebKit",
-        "printedName": "WebKit",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments"
-      },
-      {
-        "kind": "Import",
         "name": "KlarnaCore",
         "printedName": "KlarnaCore",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "SPIAccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "KlarnaCoreWebView",
-        "printedName": "KlarnaCoreWebView",
         "declKind": "Import",
         "moduleName": "KlarnaPayments",
         "declAttributes": [
@@ -233,8 +216,8 @@
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
+        "name": "UIKit",
+        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "KlarnaPayments",
         "declAttributes": [
@@ -858,6 +841,306 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaPayments",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "KlarnaCoreWebView",
         "printedName": "KlarnaCoreWebView",
         "declKind": "Import",
@@ -1172,14 +1455,22 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
             "usr": "c:@CM@KlarnaPayments@objc(cs)KlarnaPaymentView(py)category",
-            "mangledName": "$s14KlarnaPayments0A11PaymentViewC8categorySSvp",
+            "mangledName": "$s14KlarnaPayments0A11PaymentViewC8categorySSSgvp",
             "moduleName": "KlarnaPayments",
             "declAttributes": [
               "Dynamic",
@@ -1197,14 +1488,22 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
                 "usr": "c:@CM@KlarnaPayments@objc(cs)KlarnaPaymentView(im)category",
-                "mangledName": "$s14KlarnaPayments0A11PaymentViewC8categorySSvg",
+                "mangledName": "$s14KlarnaPayments0A11PaymentViewC8categorySSSgvg",
                 "moduleName": "KlarnaPayments",
                 "declAttributes": [
                   "Dynamic",
@@ -1212,6 +1511,42 @@
                 ],
                 "isFromExtension": true,
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@KlarnaPayments@objc(cs)KlarnaPaymentView(im)setCategory:",
+                "mangledName": "$s14KlarnaPayments0A11PaymentViewC8categorySSSgvs",
+                "moduleName": "KlarnaPayments",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
               }
             ]
           },
@@ -1378,9 +1713,17 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -1391,7 +1734,7 @@
             ],
             "declKind": "Constructor",
             "usr": "c:@CM@KlarnaPayments@objc(cs)KlarnaPaymentView(im)initWithCategory:eventListener:",
-            "mangledName": "$s14KlarnaPayments0A11PaymentViewC8category13eventListenerACSS_AA0ac5EventG0_ptcfc",
+            "mangledName": "$s14KlarnaPayments0A11PaymentViewC8category13eventListenerACSSSg_AA0ac5EventG0_ptcfc",
             "moduleName": "KlarnaPayments",
             "declAttributes": [
               "Dynamic",
@@ -1417,9 +1760,17 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -1436,7 +1787,7 @@
             ],
             "declKind": "Constructor",
             "usr": "c:@CM@KlarnaPayments@objc(cs)KlarnaPaymentView(im)initWithCategory:returnUrl:eventListener:",
-            "mangledName": "$s14KlarnaPayments0A11PaymentViewC8category9returnUrl13eventListenerACSS_10Foundation3URLVAA0ac5EventI0_ptcfc",
+            "mangledName": "$s14KlarnaPayments0A11PaymentViewC8category9returnUrl13eventListenerACSSSg_10Foundation3URLVAA0ac5EventI0_ptcfc",
             "moduleName": "KlarnaPayments",
             "declAttributes": [
               "Dynamic",
@@ -1462,9 +1813,17 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -1493,7 +1852,7 @@
             ],
             "declKind": "Constructor",
             "usr": "c:@CM@KlarnaPayments@objc(cs)KlarnaPaymentView(im)initWithCategory:returnUrl:eventListener:environment:region:",
-            "mangledName": "$s14KlarnaPayments0A11PaymentViewC8category9returnUrl13eventListener11environment6regionACSS_10Foundation3URLVAA0ac5EventI0_p0A4Core0A11EnvironmentCAM0A6RegionCtcfc",
+            "mangledName": "$s14KlarnaPayments0A11PaymentViewC8category9returnUrl13eventListener11environment6regionACSSSg_10Foundation3URLVAA0ac5EventI0_p0A4Core0A11EnvironmentCAN0A6RegionCtcfc",
             "moduleName": "KlarnaPayments",
             "declAttributes": [
               "Dynamic",
@@ -1519,9 +1878,17 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -1538,7 +1905,7 @@
             ],
             "declKind": "Constructor",
             "usr": "c:@CM@KlarnaPayments@objc(cs)KlarnaPaymentView(im)initWithCategory:eventListener:resourceEndpoint:",
-            "mangledName": "$s14KlarnaPayments0A11PaymentViewC8category13eventListener16resourceEndpointACSS_AA0ac5EventG0_p0A4Core0a8ResourceI0Ctcfc",
+            "mangledName": "$s14KlarnaPayments0A11PaymentViewC8category13eventListener16resourceEndpointACSSSg_AA0ac5EventG0_p0A4Core0a8ResourceI0Ctcfc",
             "moduleName": "KlarnaPayments",
             "declAttributes": [
               "Dynamic",
@@ -1564,9 +1931,17 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -1589,7 +1964,7 @@
             ],
             "declKind": "Constructor",
             "usr": "c:@CM@KlarnaPayments@objc(cs)KlarnaPaymentView(im)initWithCategory:returnUrl:eventListener:resourceEndpoint:",
-            "mangledName": "$s14KlarnaPayments0A11PaymentViewC8category9returnUrl13eventListener16resourceEndpointACSS_10Foundation3URLVAA0ac5EventI0_p0A4Core0a8ResourceK0Ctcfc",
+            "mangledName": "$s14KlarnaPayments0A11PaymentViewC8category9returnUrl13eventListener16resourceEndpointACSSSg_10Foundation3URLVAA0ac5EventI0_p0A4Core0a8ResourceK0Ctcfc",
             "moduleName": "KlarnaPayments",
             "declAttributes": [
               "Dynamic",
@@ -1621,9 +1996,17 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -1646,8 +2029,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:14KlarnaPayments0A11PaymentViewC11clientToken8category9returnUrl8delegate16resourceEndpointACSS_SS10Foundation3URLVAA0acD8Delegate_p0A4Core0a8ResourceL0Ctcfc",
-            "mangledName": "$s14KlarnaPayments0A11PaymentViewC11clientToken8category9returnUrl8delegate16resourceEndpointACSS_SS10Foundation3URLVAA0acD8Delegate_p0A4Core0a8ResourceL0Ctcfc",
+            "usr": "s:14KlarnaPayments0A11PaymentViewC11clientToken8category9returnUrl8delegate16resourceEndpointACSS_SSSg10Foundation3URLVAA0acD8Delegate_p0A4Core0a8ResourceL0Ctcfc",
+            "mangledName": "$s14KlarnaPayments0A11PaymentViewC11clientToken8category9returnUrl8delegate16resourceEndpointACSS_SSSg10Foundation3URLVAA0acD8Delegate_p0A4Core0a8ResourceL0Ctcfc",
             "moduleName": "KlarnaPayments",
             "deprecated": true,
             "declAttributes": [
@@ -3684,136 +4067,6 @@
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "KlarnaCore",
-        "printedName": "KlarnaCore",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "SPIAccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "KlarnaCore",
-        "printedName": "KlarnaCore",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "SPIAccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "KlarnaCore",
-        "printedName": "KlarnaCore",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "SPIAccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "KlarnaCore",
-        "printedName": "KlarnaCore",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "SPIAccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "KlarnaCore",
-        "printedName": "KlarnaCore",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "SPIAccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "KlarnaCore",
-        "printedName": "KlarnaCore",
-        "declKind": "Import",
-        "moduleName": "KlarnaPayments",
-        "declAttributes": [
-          "SPIAccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
         "name": "KlarnaCore",
         "printedName": "KlarnaCore",
         "declKind": "Import",
@@ -4389,6 +4642,87 @@
                 "declKind": "Accessor",
                 "usr": "s:14KlarnaPayments0A42ExpressCheckoutButtonAuthorizationResponseC18merchantReference2SSSgvg",
                 "mangledName": "$s14KlarnaPayments0A42ExpressCheckoutButtonAuthorizationResponseC18merchantReference2SSSgvg",
+                "moduleName": "KlarnaPayments",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "paymentMethodCategories",
+            "printedName": "paymentMethodCategories",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:14KlarnaPayments0A42ExpressCheckoutButtonAuthorizationResponseC23paymentMethodCategoriesSaySSGSgvp",
+            "mangledName": "$s14KlarnaPayments0A42ExpressCheckoutButtonAuthorizationResponseC23paymentMethodCategoriesSaySSGSgvp",
+            "moduleName": "KlarnaPayments",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.String]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14KlarnaPayments0A42ExpressCheckoutButtonAuthorizationResponseC23paymentMethodCategoriesSaySSGSgvg",
+                "mangledName": "$s14KlarnaPayments0A42ExpressCheckoutButtonAuthorizationResponseC23paymentMethodCategoriesSaySSGSgvg",
                 "moduleName": "KlarnaPayments",
                 "implicit": true,
                 "declAttributes": [
@@ -6560,47 +6894,6 @@
         "children": [
           {
             "kind": "Function",
-            "name": "registerTestAppDelegate",
-            "printedName": "registerTestAppDelegate(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeFunc",
-                "name": "Function",
-                "printedName": "(KlarnaCore.KlarnaDebugEvent) -> ()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "KlarnaDebugEvent",
-                    "printedName": "KlarnaCore.KlarnaDebugEvent",
-                    "usr": "c:@M@KlarnaCore@objc(cs)KlarnaDebugEvent"
-                  }
-                ]
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:14KlarnaPayments0A16PaymentViewDebugC23registerTestAppDelegateyyy0A4Core0aE5EventCcF",
-            "mangledName": "$s14KlarnaPayments0A16PaymentViewDebugC23registerTestAppDelegateyyy0A4Core0aE5EventCcF",
-            "moduleName": "KlarnaPayments",
-            "declAttributes": [
-              "Preconcurrency",
-              "Custom",
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
             "name": "loadUrl",
             "printedName": "loadUrl(_:)",
             "children": [
@@ -6976,254 +7269,331 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 4650,
+      "offset": 5189,
       "length": 12,
       "value": "\"actionType\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 4689,
+      "offset": 5228,
       "length": 10,
       "value": "\"approved\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 4734,
+      "offset": 5273,
       "length": 18,
       "value": "\"finalizeRequired\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 4779,
+      "offset": 5318,
       "length": 10,
       "value": "\"isPublic\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 4815,
+      "offset": 5354,
       "length": 9,
       "value": "\"isFatal\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 4848,
+      "offset": 5387,
       "length": 7,
       "value": "\"error\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 4881,
+      "offset": 5420,
       "length": 9,
       "value": "\"message\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 4915,
+      "offset": 5454,
       "length": 8,
       "value": "\"action\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 4950,
+      "offset": 5489,
       "length": 10,
       "value": "\"showForm\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 4988,
+      "offset": 5527,
       "length": 11,
       "value": "\"sessionId\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 5036,
+      "offset": 5575,
       "length": 20,
       "value": "\"authorizationToken\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 5086,
+      "offset": 5625,
       "length": 13,
       "value": "\"clientToken\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 5142,
+      "offset": 5681,
       "length": 26,
       "value": "\"collectedShippingAddress\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 5205,
+      "offset": 5744,
       "length": 20,
       "value": "\"merchantReference1\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 5262,
+      "offset": 5801,
       "length": 20,
       "value": "\"merchantReference2\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Action\/ExpressCheckoutActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 345,
-      "length": 34,
-      "value": "\"expressCheckoutButtonInitialized\""
+      "offset": 5863,
+      "length": 25,
+      "value": "\"paymentMethodCategories\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutAuthorizeEventLogger.swift",
       "kind": "StringLiteral",
-      "offset": 454,
-      "length": 31,
-      "value": "\"expressCheckoutButtonAttached\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 560,
-      "length": 31,
-      "value": "\"expressCheckoutButtonDetached\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 665,
-      "length": 30,
-      "value": "\"expressCheckoutButtonClicked\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 830,
-      "length": 38,
-      "value": "\"expressCheckoutControllerInitialized\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 946,
-      "length": 34,
-      "value": "\"expressCheckoutValidationStarted\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 1059,
-      "length": 34,
-      "value": "\"expressCheckoutValidationSuccess\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 1172,
-      "length": 34,
-      "value": "\"expressCheckoutAlreadyInProgress\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 1285,
-      "length": 34,
-      "value": "\"expressCheckoutValidationFailure\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 1396,
-      "length": 32,
-      "value": "\"expressCheckoutAuthorizeCalled\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 1515,
+      "offset": 333,
       "length": 43,
-      "value": "\"expressCheckoutOnAuthorizedCallbackCalled\""
+      "value": "\"expressCheckoutAuthorizeAlreadyInProgress\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutAuthorizeEventLogger.swift",
       "kind": "StringLiteral",
-      "offset": 1640,
-      "length": 38,
-      "value": "\"expressCheckoutOnErrorCallbackCalled\""
+      "offset": 458,
+      "length": 33,
+      "value": "\"expressCheckoutAuthorizeStarted\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutAuthorizeEventLogger.swift",
       "kind": "StringLiteral",
-      "offset": 1767,
-      "length": 45,
-      "value": "\"expressCheckoutOnAuthorizedCallbackNotFound\""
+      "offset": 573,
+      "length": 33,
+      "value": "\"expressCheckoutValidationFailed\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutAuthorizeEventLogger.swift",
       "kind": "StringLiteral",
-      "offset": 1897,
-      "length": 40,
-      "value": "\"expressCheckoutOnErrorCallbackNotFound\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 2025,
-      "length": 43,
-      "value": "\"expressCheckoutOnAuthorizedButtonNotFound\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 2151,
-      "length": 38,
-      "value": "\"expressCheckoutOnErrorButtonNotFound\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 2323,
+      "offset": 690,
       "length": 34,
       "value": "\"expressCheckoutAuthorizeResponse\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutAuthorizeEventLogger.swift",
       "kind": "StringLiteral",
-      "offset": 2449,
-      "length": 48,
-      "value": "\"expressCheckoutAuthorizeResponseParsingFailure\""
+      "offset": 807,
+      "length": 34,
+      "value": "\"expressCheckoutAuthorizeApproved\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutAuthorizeEventLogger.swift",
       "kind": "StringLiteral",
-      "offset": 2572,
+      "offset": 925,
+      "length": 35,
+      "value": "\"expressCheckoutAuthorizeSucceeded\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutAuthorizeEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1041,
+      "length": 32,
+      "value": "\"expressCheckoutAuthorizeFailed\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 329,
+      "length": 31,
+      "value": "\"expressCheckoutCallbackCalled\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 445,
+      "length": 35,
+      "value": "\"expressCheckoutCallbackCallFailed\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 534,
+      "length": 14,
+      "value": "\"onAuthorized\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 580,
+      "length": 9,
+      "value": "\"onError\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 634,
+      "length": 18,
+      "value": "\"CallbackNotFound\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 699,
+      "length": 53,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 743,
+      "length": 2,
+      "value": "\" is nil.\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 794,
+      "length": 16,
+      "value": "\"ButtonNotFound\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 855,
+      "length": 48,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 891,
+      "length": 3,
+      "value": "\" not found.\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 955,
+      "length": 26,
+      "value": "\"InternalCallbackNotFound\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1036,
+      "length": 52,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1076,
+      "length": 3,
+      "value": "\" not found.\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1201,
+      "length": 45,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1245,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1364,
+      "length": 41,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1404,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutResponseEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 310,
       "length": 30,
       "value": "\"expressCheckoutErrorResponse\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutResponseEventLogger.swift",
       "kind": "StringLiteral",
-      "offset": 2697,
-      "length": 50,
-      "value": "\"expressCheckoutAuthorizeResponseCallbackNotFound\""
+      "offset": 433,
+      "length": 43,
+      "value": "\"expressCheckoutErrorResponseInvalidAction\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutEventName.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/ExpressCheckoutSDKControllerEventLogger.swift",
       "kind": "StringLiteral",
-      "offset": 2838,
-      "length": 46,
-      "value": "\"expressCheckoutErrorResponseCallbackNotFound\""
+      "offset": 281,
+      "length": 38,
+      "value": "\"expressCheckoutControllerInitialized\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/KlarnaExpressCheckoutButtonEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 270,
+      "length": 34,
+      "value": "\"expressCheckoutButtonInitialized\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/KlarnaExpressCheckoutButtonEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 384,
+      "length": 31,
+      "value": "\"expressCheckoutButtonAttached\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/KlarnaExpressCheckoutButtonEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 496,
+      "length": 31,
+      "value": "\"expressCheckoutButtonDetached\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/KlarnaExpressCheckoutButtonEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 607,
+      "length": 30,
+      "value": "\"expressCheckoutButtonClicked\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/Payloads\/ExpressCheckoutAuthorizationResponsePayload.swift",
@@ -7240,25 +7610,18 @@
       "value": "\"expressCheckoutButton\""
     },
     {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/Payloads\/ExpressCheckoutErrorResponsePayload.swift",
+      "kind": "StringLiteral",
+      "offset": 267,
+      "length": 30,
+      "value": "\"expressCheckoutErrorResponse\""
+    },
+    {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/Payloads\/ExpressCheckoutSessionPayload.swift",
       "kind": "StringLiteral",
       "offset": 350,
       "length": 24,
       "value": "\"expressCheckoutSession\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/Payloads\/MerchantCallbackCalledPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 252,
-      "length": 24,
-      "value": "\"merchantCallbackCalled\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Analytics\/Payloads\/MerchantInstancePayload.swift",
-      "kind": "StringLiteral",
-      "offset": 247,
-      "length": 26,
-      "value": "\"merchantCallbackInstance\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/Constants\/ExpressCheckoutConstants.swift",
@@ -7438,7 +7801,7 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/ExpressCheckout\/KlarnaExpressCheckoutButton.swift",
       "kind": "FloatLiteral",
-      "offset": 2583,
+      "offset": 2448,
       "length": 3,
       "value": "0.5"
     },
@@ -7452,79 +7815,527 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Action\/PaymentsActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 8133,
+      "offset": 10563,
       "length": 12,
       "value": "\"actionType\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Action\/PaymentsActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 8172,
+      "offset": 10602,
       "length": 10,
       "value": "\"approved\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Action\/PaymentsActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 8210,
+      "offset": 10640,
       "length": 11,
       "value": "\"authToken\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Action\/PaymentsActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 8256,
+      "offset": 10686,
       "length": 18,
       "value": "\"finalizeRequired\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Action\/PaymentsActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 8301,
+      "offset": 10731,
       "length": 10,
       "value": "\"isPublic\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Action\/PaymentsActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 8337,
+      "offset": 10767,
       "length": 9,
       "value": "\"isFatal\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Action\/PaymentsActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 8370,
+      "offset": 10800,
       "length": 7,
       "value": "\"error\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Action\/PaymentsActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 8403,
+      "offset": 10833,
       "length": 9,
       "value": "\"message\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Action\/PaymentsActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 8437,
+      "offset": 10867,
       "length": 8,
       "value": "\"action\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Action\/PaymentsActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 8477,
+      "offset": 10907,
       "length": 15,
       "value": "\"invalidFields\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Action\/PaymentsActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 8519,
+      "offset": 10949,
       "length": 10,
       "value": "\"showForm\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsAuthorizeRequestPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 207,
+      "length": 26,
+      "value": "\"paymentsAuthorizeRequest\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsAuthorizeResponsePayload.swift",
+      "kind": "StringLiteral",
+      "offset": 209,
+      "length": 27,
+      "value": "\"paymentsAuthorizeResponse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsClientTokenPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 328,
+      "length": 21,
+      "value": "\"paymentsClientToken\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsErrorResponsePayload.swift",
+      "kind": "StringLiteral",
+      "offset": 253,
+      "length": 23,
+      "value": "\"paymentsErrorResponse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsFinalizeRequestPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 205,
+      "length": 25,
+      "value": "\"paymentsFinalizeRequest\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsFinalizeResponsePayload.swift",
+      "kind": "StringLiteral",
+      "offset": 207,
+      "length": 26,
+      "value": "\"paymentsFinalizeResponse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsInitializeRequestPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 209,
+      "length": 27,
+      "value": "\"paymentsInitializeRequest\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsLoadPaymentReviewRequestPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 223,
+      "length": 34,
+      "value": "\"paymentsLoadPaymentReviewRequest\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsLoadPaymentReviewResponsePayload.swift",
+      "kind": "StringLiteral",
+      "offset": 300,
+      "length": 35,
+      "value": "\"paymentsLoadPaymentReviewResponse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsLoadRequestPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 197,
+      "length": 21,
+      "value": "\"paymentsLoadRequest\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsLoadResponsePayload.swift",
+      "kind": "StringLiteral",
+      "offset": 199,
+      "length": 22,
+      "value": "\"paymentsLoadResponse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsReauthorizeRequestPayload.swift",
+      "kind": "StringLiteral",
+      "offset": 211,
+      "length": 28,
+      "value": "\"paymentsReauthorizeRequest\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/Payloads\/PaymentsReauthorizeResponsePayload.swift",
+      "kind": "StringLiteral",
+      "offset": 213,
+      "length": 29,
+      "value": "\"paymentsReauthorizeResponse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 659,
+      "length": 37,
+      "value": "\"paymentsInitializeAlreadyInProgress\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 742,
+      "length": 27,
+      "value": "\"paymentsInitializeStarted\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 816,
+      "length": 28,
+      "value": "\"paymentsInitializeResponse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 915,
+      "length": 29,
+      "value": "\"paymentsInitializeSucceeded\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 989,
+      "length": 26,
+      "value": "\"paymentsInitializeFailed\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1127,
+      "length": 31,
+      "value": "\"paymentsLoadAlreadyInProgress\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1204,
+      "length": 21,
+      "value": "\"paymentsLoadStarted\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1272,
+      "length": 22,
+      "value": "\"paymentsLoadResponse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1365,
+      "length": 23,
+      "value": "\"paymentsLoadSucceeded\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1433,
+      "length": 20,
+      "value": "\"paymentsLoadFailed\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1578,
+      "length": 44,
+      "value": "\"paymentsLoadPaymentReviewAlreadyInProgress\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1668,
+      "length": 34,
+      "value": "\"paymentsLoadPaymentReviewStarted\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1749,
+      "length": 35,
+      "value": "\"paymentsLoadPaymentReviewResponse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1855,
+      "length": 36,
+      "value": "\"paymentsLoadPaymentReviewSucceeded\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1936,
+      "length": 33,
+      "value": "\"paymentsLoadPaymentReviewFailed\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2086,
+      "length": 36,
+      "value": "\"paymentsAuthorizeAlreadyInProgress\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2168,
+      "length": 26,
+      "value": "\"paymentsAuthorizeStarted\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2241,
+      "length": 27,
+      "value": "\"paymentsAuthorizeResponse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2315,
+      "length": 27,
+      "value": "\"paymentsAuthorizeApproved\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2390,
+      "length": 28,
+      "value": "\"paymentsAuthorizeSucceeded\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2463,
+      "length": 25,
+      "value": "\"paymentsAuthorizeFailed\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2607,
+      "length": 38,
+      "value": "\"paymentsReauthorizeAlreadyInProgress\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2691,
+      "length": 28,
+      "value": "\"paymentsReauthorizeStarted\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2766,
+      "length": 29,
+      "value": "\"paymentsReauthorizeResponse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2842,
+      "length": 29,
+      "value": "\"paymentsReauthorizeApproved\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2919,
+      "length": 30,
+      "value": "\"paymentsReauthorizeSucceeded\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 2994,
+      "length": 27,
+      "value": "\"paymentsReauthorizeFailed\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3137,
+      "length": 35,
+      "value": "\"paymentsFinalizeAlreadyInProgress\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3218,
+      "length": 25,
+      "value": "\"paymentsFinalizeStarted\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3290,
+      "length": 26,
+      "value": "\"paymentsFinalizeResponse\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3363,
+      "length": 26,
+      "value": "\"paymentsFinalizeApproved\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3437,
+      "length": 27,
+      "value": "\"paymentsFinalizeSucceeded\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3509,
+      "length": 24,
+      "value": "\"paymentsFinalizeFailed\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3596,
+      "length": 14,
+      "value": "\"ViewNotFound\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsActionEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 3653,
+      "length": 42,
+      "value": "\"The payment view is no longer available.\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 307,
+      "length": 24,
+      "value": "\"paymentsCallbackCalled\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 409,
+      "length": 28,
+      "value": "\"paymentsCallbackCallFailed\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 492,
+      "length": 15,
+      "value": "\"onInitialized\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 540,
+      "length": 10,
+      "value": "\"onLoaded\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 594,
+      "length": 21,
+      "value": "\"onLoadPaymentReview\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 652,
+      "length": 14,
+      "value": "\"onAuthorized\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 705,
+      "length": 16,
+      "value": "\"onReauthorized\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 757,
+      "length": 13,
+      "value": "\"onFinalized\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 810,
+      "length": 17,
+      "value": "\"onErrorOccurred\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 872,
+      "length": 18,
+      "value": "\"CallbackNotFound\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 937,
+      "length": 42,
+      "value": "\"No KlarnaPaymentViewCallback registered.\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsCallbackEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 1088,
+      "length": 28,
+      "value": "\"KlarnaPaymentEventListener\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 255,
+      "length": 31,
+      "value": "\"paymentsControllerInitialized\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 357,
+      "length": 22,
+      "value": "\"paymentsViewAttached\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 451,
+      "length": 22,
+      "value": "\"paymentsViewDetached\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Analytics\/PaymentsSDKControllerEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 539,
+      "length": 16,
+      "value": "\"debugModeInUse\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/Debug\/PaymentsSDKController+Debug.swift",
@@ -7543,163 +8354,72 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/PaymentsSDKController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2434,
+      "offset": 2631,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/PaymentsSDKController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2560,
+      "offset": 2757,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/EventNames\/DebugClassEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 280,
-      "length": 19,
-      "value": "\"merchantUsedDebug\""
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/PaymentsSDKController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 25551,
+      "length": 5,
+      "value": "false"
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/EventNames\/DebugClassEventName.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/WebViewMessage\/WebViewMessage+KPActions.swift",
       "kind": "StringLiteral",
-      "offset": 368,
-      "length": 25,
-      "value": "\"merchantUsedDebugInProd\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/EventNames\/PaymentViewEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 294,
-      "length": 32,
-      "value": "\"paymentViewAvailabilityChanged\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/EventNames\/PaymentViewEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 391,
-      "length": 21,
-      "value": "\"paymentViewAttached\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/EventNames\/PaymentViewEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 478,
-      "length": 21,
-      "value": "\"paymentViewDetached\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/EventNames\/PaymentsEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 650,
-      "length": 23,
-      "value": "\"paymentsActionRequest\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/EventNames\/PaymentsEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 747,
-      "length": 30,
-      "value": "\"paymentsActionRequestPending\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/EventNames\/PaymentsEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 845,
-      "length": 24,
-      "value": "\"paymentsActionResponse\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/EventNames\/PaymentsEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 942,
-      "length": 29,
-      "value": "\"paymentViewCallbackNotified\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/EventNames\/PaymentsWrapperEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 287,
-      "length": 21,
-      "value": "\"paymentsWrapperLoad\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/EventNames\/PaymentsWrapperEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 376,
-      "length": 23,
-      "value": "\"paymentsWrapperUpdate\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/Payloads\/ClientTokenPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1049,
+      "offset": 4022,
       "length": 12,
-      "value": "\"session_id\""
+      "value": "\"actionType\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/Payloads\/ClientTokenPayload.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/WebViewMessage\/WebViewMessage+KPActions.swift",
       "kind": "StringLiteral",
-      "offset": 1093,
-      "length": 18,
-      "value": "\"purchase_country\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/Payloads\/ClientTokenPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1140,
-      "length": 15,
-      "value": "\"merchant_name\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/Payloads\/ClientTokenPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1183,
+      "offset": 4064,
       "length": 13,
-      "value": "\"environment\""
+      "value": "\"clientToken\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/Payloads\/ClientTokenPayload.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/WebViewMessage\/WebViewMessage+KPActions.swift",
       "kind": "StringLiteral",
-      "offset": 1219,
-      "length": 8,
-      "value": "\"region\""
+      "offset": 4105,
+      "length": 11,
+      "value": "\"returnUrl\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/Payloads\/ClientTokenPayload.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/WebViewMessage\/WebViewMessage+KPActions.swift",
       "kind": "StringLiteral",
-      "offset": 1250,
-      "length": 8,
-      "value": "\"design\""
+      "offset": 4158,
+      "length": 25,
+      "value": "\"paymentMethodCategories\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/Payloads\/ClientTokenPayload.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/WebViewMessage\/WebViewMessage+KPActions.swift",
       "kind": "StringLiteral",
-      "offset": 1283,
-      "length": 10,
-      "value": "\"language\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/Payloads\/ClientTokenPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 1321,
+      "offset": 4213,
       "length": 13,
-      "value": "\"experiments\""
+      "value": "\"sessionData\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/Payloads\/MobileSdkErrorPayload.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/WebViewMessage\/WebViewMessage+KPActions.swift",
       "kind": "StringLiteral",
-      "offset": 235,
-      "length": 16,
-      "value": "\"mobileSdkError\""
+      "offset": 4262,
+      "length": 19,
+      "value": "\"sessionDataString\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/Payloads\/PaymentViewCallbackPayload.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Payments\/WebViewMessage\/WebViewMessage+KPActions.swift",
       "kind": "StringLiteral",
-      "offset": 306,
-      "length": 21,
-      "value": "\"paymentViewCallback\""
+      "offset": 4312,
+      "length": 14,
+      "value": "\"autoFinalize\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/Payloads\/PaymentViewPayload.swift",
@@ -7709,11 +8429,39 @@
       "value": "\"paymentView\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/Payloads\/PaymentsPayload.swift",
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/PaymentsWrapperEventLogger.swift",
       "kind": "StringLiteral",
-      "offset": 284,
-      "length": 10,
-      "value": "\"payments\""
+      "offset": 330,
+      "length": 28,
+      "value": "\"paymentsWrapperLoadStarted\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/PaymentsWrapperEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 438,
+      "length": 30,
+      "value": "\"paymentsWrapperLoadSucceeded\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/PaymentsWrapperEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 545,
+      "length": 27,
+      "value": "\"paymentsWrapperLoadFailed\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/PaymentsWrapperEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 621,
+      "length": 11,
+      "value": "\"LoadError\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Internal\/Shared\/Analytics\/PaymentsWrapperEventLogger.swift",
+      "kind": "BooleanLiteral",
+      "offset": 845,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Public\/ExpressCheckout\/Models\/KlarnaExpressCheckoutError.swift",
@@ -7809,7 +8557,7 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaPayments\/Sources\/Public\/Payments\/SDKAPI\/KlarnaPaymentView+Public.swift",
       "kind": "IntegerLiteral",
-      "offset": 14469,
+      "offset": 14896,
       "length": 1,
       "value": "0"
     }

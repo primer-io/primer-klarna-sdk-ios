@@ -286,7 +286,6 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 @import KlarnaCore;
 @import ObjectiveC;
 @import UIKit;
-@import WebKit;
 #endif
 
 #endif
@@ -486,216 +485,6 @@ SWIFT_CLASS("_TtC15KlarnaMobileSDK24KlarnaExpressButtonDebug")
 @interface KlarnaExpressButtonDebug : KlarnaExpressButton
 @end
 
-@protocol KlarnaWebView;
-SWIFT_PROTOCOL("_TtP15KlarnaMobileSDK29KlarnaFullscreenEventListener_")
-@protocol KlarnaFullscreenEventListener
-/// Event to notify the merchant app that the supplied web view will present full-screen content
-/// that it should be displayed in a full-screen format.
-/// \param webView Web view to be presented in fullscreen.
-///
-/// \param completionHandler A callback the merchant should call to let the Hybrid SDK know when any
-/// actions addressing this event are complete.
-///
-- (void)klarnaWillShowFullscreenInWebView:(id <KlarnaWebView> _Nonnull)webView completionHandler:(void (^ _Nonnull)(void))completionHandler;
-/// Event to notify the merchant app that full-screen content in the supplied web view is now
-/// being displayed.
-/// \param webView Web view that has presented full-screen content.
-///
-/// \param completionHandler A callback the merchant should call to let the Hybrid SDK know when any
-/// actions addressing this event are complete.
-///
-- (void)klarnaDidShowFullscreenInWebView:(id <KlarnaWebView> _Nonnull)webView completionHandler:(void (^ _Nonnull)(void))completionHandler;
-/// Event to notify the merchant’s app that the full-screen content in the following web view
-/// will be removed, and the “original” contents will be displayed.
-/// \param webView Web view to be restored to original presentation.
-///
-/// \param completionHandler A callback the merchant should call to let the Hybrid SDK know when any
-/// actions addressing this event are complete
-///
-- (void)klarnaWillHideFullscreenInWebView:(id <KlarnaWebView> _Nonnull)webView completionHandler:(void (^ _Nonnull)(void))completionHandler;
-/// Event to notify merchant that the full-screen content in the web view has been removed and
-/// it’s now displaying content in its orignal presentation.
-/// \param webView Web biew presenting content in original format.
-///
-/// \param completionHandler A callback the merchant should call to let the Hybrid SDK know when any
-/// actions addressing this event are complete
-///
-- (void)klarnaDidHideFullscreenInWebView:(id <KlarnaWebView> _Nonnull)webView completionHandler:(void (^ _Nonnull)(void))completionHandler;
-@end
-
-@class KlarnaError;
-/// An object that will be notified of events happening to the web views <code>KlarnaHybridSDK</code> instance
-/// is observing.
-/// If you’re performinga hybrid integration, you’ll need to implement an instance of this
-/// listener and initialize the <code>KlarnaHybridSDK</code> with it.
-/// warning:
-/// Make sure you listen to to <code>klarnaFailed(inWebView:withError:)</code> for potential
-/// fatal and non-fatal errors. If the error is not fatal, you can call the method again.
-SWIFT_PROTOCOL("_TtP15KlarnaMobileSDK25KlarnaHybridEventListener_") SWIFT_DEPRECATED_MSG("Use KlarnaEventHandler and KlarnaFullscreenEventListener instead.")
-@protocol KlarnaHybridEventListener <KlarnaFullscreenEventListener>
-/// Event to notify merchant that an error occured during Hybrid SDK’s usage.
-/// \param webView The web view the error occured in.
-///
-/// \param error Error details.
-///
-- (void)klarnaFailedInWebView:(id <KlarnaWebView> _Nonnull)webView withError:(KlarnaError * _Nonnull)error;
-@end
-
-/// Klarna’s approach to integrating products with a “hybrid” approach: One in which Klarna’s
-/// products are presented inside a merchant-owned web view.
-SWIFT_CLASS("_TtC15KlarnaMobileSDK15KlarnaHybridSDK")
-@interface KlarnaHybridSDK : NSObject
-- (nonnull instancetype)init SWIFT_UNAVAILABLE;
-+ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
-@end
-
-@class WKWebView;
-@class NSURLRequest;
-@class KlarnaEvent;
-@interface KlarnaHybridSDK (SWIFT_EXTENSION(KlarnaMobileSDK))
-/// Adds a web view that the SDK will keep track of until either the web view or the SDK is
-/// dereferenced.
-/// You may add multiple web views to the same instance.
-/// \param webView Web view that the SDK will keep track of (<code>WKWebView</code>).
-///
-- (void)addWebView:(WKWebView * _Nonnull)webView;
-/// Notify the SDK that a new page will load in the provided web view.
-/// Call should be perfomed in:
-/// <code>webView(_ webView: WKWebView, didStartProvisionalNavigation navigation: WKNavigation!)</code>.
-/// \param webView Web view that the SDK will check (<code>WKWebView</code>).
-///
-- (void)newPageLoadIn:(WKWebView * _Nonnull)webView;
-/// Notify the SDK that a new page will load in the provided web view.
-/// warning:
-/// Use <code>newPageLoad</code> from this same class instead.
-/// \param webView Web view that the SDK will check (<code>WKWebView</code>).
-///
-- (void)newPageWillLoadIn:(WKWebView * _Nonnull)webView SWIFT_DEPRECATED_MSG("Use the `newPageLoad` instead.");
-/// Verify with the SDK whether a request/navigation should be performed in the web view.
-/// Checking should be perfomed in:
-/// <code>webView(_: decidePolicyFor: decisionHandler:)</code> with the <code>navigationAction</code>’s <code>request</code> property.
-/// note:
-///
-/// If it is a page Klarna recognizes as one of its own (e.g. Klarna’s financing terms), the SDK
-/// will return <code>false</code>. You should then block this navigation.
-/// If it’s a page Klarna doesn’t recognize, it’ll fall back to returning <code>true</code>. Your app should
-/// determine whether it wants to load the URL through its own heuristics.
-/// \param request Request the web view will be performing.
-///
-///
-/// returns:
-/// Whether the SDK deems that this navigation should be blocked or not.
-- (BOOL)shouldFollowNavigationWithRequest:(NSURLRequest * _Nonnull)request SWIFT_WARN_UNUSED_RESULT;
-/// Retrieve the SDK’s Device ID for the app install.
-/// warning:
-/// This method is deprecated. Use the static method from <code>KlarnaMobileSDK</code> with the
-/// same name.
-///
-/// returns:
-/// a unique ID, persistent throughout the app’s installation.
-+ (NSString * _Nonnull)deviceIdentifier SWIFT_WARN_UNUSED_RESULT SWIFT_DEPRECATED_MSG("Do not use.");
-/// To be called when the application is re-opened from a third-party application while the SDK
-/// is running.
-/// warning:
-/// This method is deprecated. The SDK does not require it anymore.
-/// \param url URL that is passed in through deep link.
-///
-/// \param options Additional system-provided parameters (like source application bundle ID)
-///
-+ (void)handleDeeplinkWithUrl:(NSURL * _Nonnull)url options:(NSDictionary<UIApplicationOpenURLOptionsKey, id> * _Nonnull)options SWIFT_DEPRECATED_MSG("SDK does not need this to be called anymore. Will be removed in future releases.");
-/// Adds a callback that the SDK will call if Klarna needs to send arbitrary information that will be forward to the merchant.
-/// \param callback Closure to handle message events sent to merchants.
-///
-- (void)registerEventListenerWithCallback:(void (^ _Nonnull)(KlarnaEvent * _Nonnull))callback SWIFT_DEPRECATED_MSG("Replaced with implementing KlarnaEventHandler set as EventHandler.");
-@end
-
-@class KlarnaProductOptions;
-@protocol KlarnaEventListener;
-@interface KlarnaHybridSDK (SWIFT_EXTENSION(KlarnaMobileSDK))
-/// Arbitrary data as string that will be sent to Klarna components in handshake with the SDK.
-@property (nonatomic, copy) NSString * _Nullable klarnaInitData SWIFT_DEPRECATED_MSG("This has been replaced with KlarnaProductOptions to accommodate more options.");
-@property (nonatomic, readonly, strong) KlarnaProductOptions * _Nonnull productOptions;
-@property (nonatomic, strong) id <KlarnaFullscreenEventListener> _Nullable fullscreenEventListener;
-/// Initialize the Klarna Mobile SDK in hybrid mode.
-/// note:
-/// After initializing the SDK, you’ll need to add the web view that the SDK will track.
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
-///
-/// \param eventListener A listener that will receive events from the SDK.
-///
-/// \param resourceEndpoint Initialises the SDK with an alternative endpoint.
-///
-- (nonnull instancetype)initWithReturnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaHybridEventListener> _Nonnull)eventListener resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint SWIFT_DEPRECATED_MSG("Use the new initializer instead.");
-/// Initialize the Klarna Mobile SDK in hybrid mode.
-/// note:
-/// After initializing the SDK, you’ll need to add the web view that the SDK will track.
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
-///
-/// \param eventListener A listener that will receive events from the SDK.
-///
-- (nonnull instancetype)initWithReturnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaHybridEventListener> _Nonnull)eventListener SWIFT_DEPRECATED_MSG("Use the new initializer instead.");
-/// Initialize the Klarna Mobile SDK in hybrid mode.
-/// note:
-/// After initializing the SDK, you’ll need to add the web view that the SDK will track.
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
-///
-/// \param klarnaEventListener A listener that will receive events from the SDK.
-///
-/// \param resourceEndpoint Initialises the SDK with an alternative endpoint.
-///
-- (nonnull instancetype)initWithReturnUrl:(NSURL * _Nonnull)returnUrl klarnaEventListener:(id <KlarnaEventListener> _Nonnull)klarnaEventListener resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint SWIFT_DEPRECATED_MSG("Use the new initializer instead.");
-/// Initialize the Klarna Mobile SDK in hybrid mode.
-/// note:
-/// After initializing the SDK, you’ll need to add the web view that the SDK will track.
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
-///
-/// \param klarnaEventListener A listener that will receive events from the SDK.
-///
-- (nonnull instancetype)initWithReturnUrl:(NSURL * _Nonnull)returnUrl klarnaEventListener:(id <KlarnaEventListener> _Nonnull)klarnaEventListener SWIFT_DEPRECATED_MSG("Use the new initializer instead.");
-/// Initialize the Klarna Mobile SDK in hybrid mode.
-/// note:
-/// After initializing the SDK, you’ll need to add the web view that the SDK will track.
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
-///
-/// \param klarnaEventHandler A listener that will receive events from the SDK.
-///
-/// \param resourceEndpoint Initialises the SDK with an alternative endpoint.
-///
-- (nonnull instancetype)initWithReturnUrl:(NSURL * _Nonnull)returnUrl klarnaEventHandler:(id <KlarnaEventHandler> _Nonnull)klarnaEventHandler resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint;
-/// Initialize the Klarna Mobile SDK in hybrid mode.
-/// note:
-/// After initializing the SDK, you’ll need to add the web view that the SDK will track.
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
-///
-/// \param klarnaEventHandler A listener that will receive events from the SDK.
-///
-/// \param environment Initialises the SDK with the specified Environment. For possible values check <code>KlarnaEnvironment</code>.
-///
-/// \param region Initialises the SDK with a specified Region. For possible values check <code>KlarnaRegion</code>.
-///
-/// \param resourceEndpoint Initialises the SDK with an alternative endpoint.
-///
-- (nonnull instancetype)initWithReturnUrl:(NSURL * _Nonnull)returnUrl klarnaEventHandler:(id <KlarnaEventHandler> _Nonnull)klarnaEventHandler environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint;
-@end
-
-@class KlarnaProductEvent;
-@interface KlarnaHybridSDK (SWIFT_EXTENSION(KlarnaMobileSDK)) <KlarnaMultiComponent>
-@property (nonatomic, strong) KlarnaRegion * _Nullable region;
-@property (nonatomic, strong) KlarnaEnvironment * _Nullable environment;
-@property (nonatomic, strong) KlarnaResourceEndpoint * _Nonnull resourceEndpoint;
-@property (nonatomic, copy) NSURL * _Nullable returnURL;
-@property (nonatomic) enum KlarnaTheme theme;
-@property (nonatomic, strong) id <KlarnaEventHandler> _Nullable eventHandler;
-@property (nonatomic) enum KlarnaLoggingLevel loggingLevel;
-@property (nonatomic, readonly, copy) NSSet<NSString *> * _Nonnull products;
-@property (nonatomic, copy) NSSet<NSString *> * _Nonnull enabledProducts;
-- (void)sendEvent:(KlarnaProductEvent * _Nonnull)event;
-@end
-
-SWIFT_CLASS("_TtC15KlarnaMobileSDK20KlarnaHybridSDKDebug")
-@interface KlarnaHybridSDKDebug : KlarnaHybridSDK
-@end
-
 /// On Site Messaging placement style configuration.
 SWIFT_CLASS("_TtC15KlarnaMobileSDK27KlarnaOSMStyleConfiguration")
 @interface KlarnaOSMStyleConfiguration : NSObject
@@ -733,6 +522,7 @@ SWIFT_CLASS("_TtC15KlarnaMobileSDK13KlarnaOSMView")
 
 @protocol KlarnaOSMViewEventListener;
 @class NSNumber;
+@class KlarnaError;
 @interface KlarnaOSMView (SWIFT_EXTENSION(KlarnaMobileSDK))
 /// Merchant’s Client ID (required)
 @property (nonatomic, copy) NSString * _Nullable clientId;
@@ -972,7 +762,9 @@ SWIFT_CLASS("_TtC15KlarnaMobileSDK18KlarnaSignInButton") SWIFT_AVAILABILITY(ios,
 ///
 /// \param resourceEndpoint Allows the SDK to make requests against an alternative cloud provider. Do not set unless absolutely necessary.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless <code>redirectUrl</code> is set, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When <code>redirectUrl</code> is set, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
@@ -1001,6 +793,17 @@ SWIFT_AVAILABILITY(ios,introduced=13.0)
 @property (nonatomic, copy) NSString * _Nullable market;
 /// The language to be presented to the user.
 @property (nonatomic, copy) NSString * _Nullable locale;
+/// Optional URL that completes the sign-in: Klarna sends the user back to it with the sign-in result (the OAuth <code>redirect_uri</code>).
+/// Set it before the sign-in starts.
+/// When it is set, <code>returnURL</code> is only used by eID apps such as BankID to reopen your app, while the sign-in carries on.
+/// <code>returnURL</code> must then differ from this URL (use a different scheme if this URL is a custom scheme). Because it is opened
+/// by another app, <code>returnURL</code> reaches your app’s URL handler, not the SDK: treat it as a plain return to the app, without
+/// resetting its navigation. When it is not set, <code>returnURL</code> completes the sign-in.
+/// On iOS 17.4+ an <code>https</code> Universal Link on a domain declared in your app’s Associated Domains with the <code>webcredentials:</code>
+/// service is recommended. A custom URL scheme is supported, and is required below iOS 17.4, where an <code>https</code> URL cannot be
+/// matched. An invalid combination is reported as a fatal <code>KlarnaSignInErrorName.klarnaSignInInvalidAppReturnUrl</code> error and the
+/// sign-in does not start.
+@property (nonatomic, copy) NSURL * _Nullable redirectUrl;
 /// Creates a Klarna Sign-In Button Instance
 /// \param clientId This is the UUID you get when creating your Klarna OAuth 2.0 app.
 ///
@@ -1012,11 +815,13 @@ SWIFT_AVAILABILITY(ios,introduced=13.0)
 ///
 /// \param presentationContext An interface the session uses to ask a delegate for a presentation context.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless <code>redirectUrl</code> is set, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When <code>redirectUrl</code> is set, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
-- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler;
+- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler SWIFT_DEPRECATED_MSG("Use the initializer that takes a redirectUrl, which is required.");
 /// Creates a Klarna Sign-In Button Instance
 /// \param clientId This is the UUID you get when creating your Klarna OAuth 2.0 app.
 ///
@@ -1032,11 +837,13 @@ SWIFT_AVAILABILITY(ios,introduced=13.0)
 ///
 /// \param region Defines the regional endpoint requests are made to. For possible values check <code>KlarnaRegion</code>.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless <code>redirectUrl</code> is set, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When <code>redirectUrl</code> is set, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
-- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler;
+- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler SWIFT_DEPRECATED_MSG("Use the initializer that takes a redirectUrl, which is required.");
 /// Creates a Klarna Sign-In Button Instance
 /// \param clientId This is the UUID you get when creating your Klarna OAuth 2.0 app.
 ///
@@ -1054,11 +861,45 @@ SWIFT_AVAILABILITY(ios,introduced=13.0)
 ///
 /// \param region Defines the regional endpoint requests are made to. For possible values check <code>KlarnaRegion</code>.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless <code>redirectUrl</code> is set, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When <code>redirectUrl</code> is set, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
-- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext theme:(enum KlarnaTheme)theme environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler;
+- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext theme:(enum KlarnaTheme)theme environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler SWIFT_DEPRECATED_MSG("Use the initializer that takes a redirectUrl, which is required.");
+/// Creates a Klarna Sign-In Button Instance that completes the sign-in on <code>redirectUrl</code>, and uses <code>returnUrl</code> only to bring
+/// the user back to your app (e.g. from an eID app such as BankID). The initializers without <code>redirectUrl</code> are deprecated in favour of this one.
+/// \param clientId This is the UUID you get when creating your Klarna OAuth 2.0 app.
+///
+/// \param scope Space-separated list of scopes you would like to request from the user.
+///
+/// \param market The market or the country where this integration is available.
+///
+/// \param locale The language to be presented to the user.
+///
+/// \param presentationContext An interface the session uses to ask a delegate for a presentation context.
+///
+/// \param theme Defines the theme (or style) of the sign-in components <em>Note: (not the button)</em> should use. For possible values check <code>KlarnaTheme</code>.
+///
+/// \param environment Specifies the environemnt the button should run in. For possible values check <code>KlarnaEnvironment</code>.
+///
+/// \param region Defines the regional endpoint requests are made to. For possible values check <code>KlarnaRegion</code>.
+///
+/// \param resourceEndpoint Allows the SDK to make requests against an alternative cloud provider. Do not set unless absolutely necessary.
+///
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. It must differ from <code>redirectUrl</code>.
+///
+/// \param redirectUrl The URL that completes the sign-in (the OAuth <code>redirect_uri</code>). See the <code>redirectUrl</code> property for the rules it follows.
+///
+/// \param eventHandler An object that will receive events from this KlarnaSignInButton instance.
+///
+/// \param loggingLevel Level at which the SDK will log events at.
+///
+/// \param tokenizationDelegate delegate to inform Merchant app to get the tokenizationId
+///
+- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext theme:(enum KlarnaTheme)theme environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint returnUrl:(NSURL * _Nonnull)returnUrl redirectUrl:(NSURL * _Nonnull)redirectUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler loggingLevel:(enum KlarnaLoggingLevel)loggingLevel tokenizationDelegate:(id <KlarnaSignInTokenizationDelegate> _Nullable)tokenizationDelegate;
 @end
 
 SWIFT_AVAILABILITY(ios,introduced=13.0)
@@ -1094,14 +935,48 @@ SWIFT_CLASS("_TtC15KlarnaMobileSDK15KlarnaSignInSDK") SWIFT_AVAILABILITY(ios,int
 ///
 /// \param resourceEndpoint Allows the SDK to make requests against an alternative cloud provider. Do not set unless absolutely necessary.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless you pass a <code>redirectUrl</code> to
+/// <code>signIn(clientId:scope:market:redirectUrl:locale:tokenizationId:presentationContext:)</code>, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When you do, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
 /// \param loggingLevel Level at which the SDK will log events at.
 ///
 - (nonnull instancetype)initWithTheme:(enum KlarnaTheme)theme environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler loggingLevel:(enum KlarnaLoggingLevel)loggingLevel OBJC_DESIGNATED_INITIALIZER;
-/// Sign in the user with the supplied parameters.
+/// Sign in the user with the supplied parameters, completing the sign-in on <code>redirectUrl</code>.
+/// <code>returnUrl</code> (given when creating the instance) is then only used to bring the user back to your app, e.g. from an eID app
+/// such as BankID, and must differ from <code>redirectUrl</code>.
+/// note:
+/// More information about presentation context:
+/// <ul>
+///   <li>
+///     <a href="https://developer.apple.com/documentation/authenticationservices/aswebauthenticationpresentationcontextproviding">Apple Documentation</a>
+///   </li>
+/// </ul>
+/// \param clientId This is the UUID you get when creating your Klarna OAuth 2.0 app.
+///
+/// \param scope Space-separated list of scopes you would like to request from the user.
+///
+/// \param market The market or the country where this integration is available.
+///
+/// \param redirectUrl The URL that completes the sign-in: Klarna sends the user back to it with the sign-in result (the OAuth
+/// <code>redirect_uri</code>). Because <code>returnUrl</code> is opened by another app, it reaches your app’s URL handler, not the SDK: treat it as
+/// a plain return to the app, without resetting its navigation. On iOS 17.4+ an <code>https</code> Universal Link on a domain declared
+/// in your app’s Associated Domains with the <code>webcredentials:</code> service is recommended. A custom URL scheme is supported,
+/// and is required below iOS 17.4, where an <code>https</code> URL cannot be matched. <code>returnUrl</code> must differ from it (use a different
+/// scheme if this URL is a custom scheme). An invalid combination is reported as a fatal
+/// <code>KlarnaSignInErrorName.klarnaSignInInvalidAppReturnUrl</code> error and the sign-in does not start.
+///
+/// \param locale The language to be presented to the user.
+///
+/// \param tokenizationId The id to enable Tokenization
+///
+/// \param presentationContext An interface the session uses to ask a delegate for a presentation context.
+///
+- (void)signInClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market redirectUrl:(NSURL * _Nonnull)redirectUrl locale:(NSString * _Nullable)locale tokenizationId:(NSString * _Nullable)tokenizationId presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext;
+/// Sign in the user with the supplied parameters. The sign-in completes on the <code>returnUrl</code> given when creating the instance.
 /// note:
 /// More information about presentation context:
 /// <ul>
@@ -1121,7 +996,7 @@ SWIFT_CLASS("_TtC15KlarnaMobileSDK15KlarnaSignInSDK") SWIFT_AVAILABILITY(ios,int
 ///
 /// \param presentationContext An interface the session uses to ask a delegate for a presentation context.
 ///
-- (void)signInClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nullable)locale tokenizationId:(NSString * _Nullable)tokenizationId presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext;
+- (void)signInClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nullable)locale tokenizationId:(NSString * _Nullable)tokenizationId presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext SWIFT_DEPRECATED_MSG("Use signIn(clientId:scope:market:redirectUrl:locale:tokenizationId:presentationContext:), which requires a redirectUrl.");
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
@@ -1129,7 +1004,10 @@ SWIFT_CLASS("_TtC15KlarnaMobileSDK15KlarnaSignInSDK") SWIFT_AVAILABILITY(ios,int
 SWIFT_AVAILABILITY(ios,introduced=13.0)
 @interface KlarnaSignInSDK (SWIFT_EXTENSION(KlarnaMobileSDK))
 /// Creates a KlarnaSignInSDK Instance
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless you pass a <code>redirectUrl</code> to
+/// <code>signIn(clientId:scope:market:redirectUrl:locale:tokenizationId:presentationContext:)</code>, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When you do, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
@@ -1139,7 +1017,10 @@ SWIFT_AVAILABILITY(ios,introduced=13.0)
 ///
 /// \param region Initialises the SDK with a specified Region. For possible values check <code>KlarnaRegion</code>.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless you pass a <code>redirectUrl</code> to
+/// <code>signIn(clientId:scope:market:redirectUrl:locale:tokenizationId:presentationContext:)</code>, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When you do, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
@@ -1151,7 +1032,10 @@ SWIFT_AVAILABILITY(ios,introduced=13.0)
 ///
 /// \param region Initialises the SDK with a specified Region. For possible values check <code>KlarnaRegion</code>.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless you pass a <code>redirectUrl</code> to
+/// <code>signIn(clientId:scope:market:redirectUrl:locale:tokenizationId:presentationContext:)</code>, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When you do, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
@@ -1179,159 +1063,6 @@ SWIFT_PROTOCOL("_TtP15KlarnaMobileSDK32KlarnaSignInTokenizationDelegate_")
 @protocol KlarnaSignInTokenizationDelegate
 - (void)onTokenization:(id <KlarnaComponent> _Nonnull)klarnaComponent completionHandler:(void (^ _Nonnull)(NSString * _Nonnull))completionHandler;
 @end
-
-@protocol KlarnaStandaloneWebViewDelegate;
-SWIFT_CLASS("_TtC15KlarnaMobileSDK23KlarnaStandaloneWebView")
-@interface KlarnaStandaloneWebView : UIView
-@property (nonatomic, readonly) double estimatedProgress;
-@property (nonatomic, strong) id <KlarnaStandaloneWebViewDelegate> _Nullable delegate;
-/// Creates a <code>KlarnaStandaloneWebView</code>
-- (nonnull instancetype)initWithReturnURL:(NSURL * _Nonnull)returnURL OBJC_DESIGNATED_INITIALIZER;
-/// Creates a <code>KlarnaStandaloneWebView</code>
-- (nonnull instancetype)initWithReturnURL:(NSURL * _Nonnull)returnURL eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region OBJC_DESIGNATED_INITIALIZER;
-- (nonnull instancetype)initWithFrame:(CGRect)frame SWIFT_UNAVAILABLE;
-- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
-- (void)observeValueForKeyPath:(NSString * _Nullable)keyPath ofObject:(id _Nullable)object change:(NSDictionary<NSKeyValueChangeKey, id> * _Nullable)change context:(void * _Nullable)context;
-@end
-
-@interface KlarnaStandaloneWebView (SWIFT_EXTENSION(KlarnaMobileSDK)) <KlarnaMultiComponent>
-@property (nonatomic, readonly, strong) KlarnaProductOptions * _Nonnull productOptions;
-@property (nonatomic, copy) NSSet<NSString *> * _Nonnull enabledProducts;
-- (void)sendEvent:(KlarnaProductEvent * _Nonnull)event;
-@end
-
-@interface KlarnaStandaloneWebView (SWIFT_EXTENSION(KlarnaMobileSDK)) <KlarnaStandaloneComponent>
-@property (nonatomic, strong) KlarnaRegion * _Nullable region;
-@property (nonatomic, strong) KlarnaEnvironment * _Nullable environment;
-@property (nonatomic, strong) KlarnaResourceEndpoint * _Nonnull resourceEndpoint;
-@property (nonatomic, copy) NSURL * _Nullable returnURL;
-@property (nonatomic) enum KlarnaTheme theme;
-@property (nonatomic, strong) id <KlarnaEventHandler> _Nullable eventHandler;
-@property (nonatomic) enum KlarnaLoggingLevel loggingLevel;
-@property (nonatomic, readonly, copy) NSSet<NSString *> * _Nonnull products;
-@property (nonatomic, readonly) CGFloat contentHeight;
-@property (nonatomic, strong) id <KlarnaSizingDelegate> _Nullable sizingDelegate;
-@property (nonatomic) BOOL isScrollEnabled;
-@property (nonatomic) UIEdgeInsets contentInset;
-@property (nonatomic, readonly) CGPoint contentOffset;
-@property (nonatomic) enum UIScrollViewContentInsetAdjustmentBehavior contentInsetAdjustmentBehavior SWIFT_AVAILABILITY(ios,introduced=11.0);
-@property (nonatomic) enum UIScrollViewKeyboardDismissMode keyboardDismissMode;
-@property (nonatomic, strong) UIScrollView * _Nullable parentScrollView;
-@property (nonatomic) BOOL adjustsParentScrollViewInsets;
-@end
-
-@class WKNavigation;
-@class WKFrameInfo;
-@class WKUserScript;
-@protocol WKScriptMessageHandler;
-@class WKContentWorld;
-@protocol WKScriptMessageHandlerWithReply;
-@interface KlarnaStandaloneWebView (SWIFT_EXTENSION(KlarnaMobileSDK))
-- (WKNavigation * _Nullable)loadURLRequest:(NSURLRequest * _Nonnull)request;
-- (WKNavigation * _Nullable)loadURL:(NSURL * _Nonnull)url;
-- (WKNavigation * _Nullable)loadFileURL:(NSURL * _Nonnull)url allowingReadAccessTo:(NSURL * _Nonnull)readAccessUrl;
-- (WKNavigation * _Nullable)loadHTML:(NSString * _Nonnull)htmlString withBaseURL:(NSURL * _Nullable)baseUrl;
-- (WKNavigation * _Nullable)reload;
-- (WKNavigation * _Nullable)reloadFromOrigin;
-- (void)stopLoading;
-- (WKNavigation * _Nullable)goBack;
-- (WKNavigation * _Nullable)goForward;
-@property (nonatomic, readonly, copy) NSURL * _Nullable url;
-@property (nonatomic, readonly, copy) NSString * _Nullable title;
-@property (nonatomic, readonly) BOOL isLoading;
-@property (nonatomic, readonly) BOOL canGoForward;
-@property (nonatomic, readonly) BOOL canGoBack;
-@property (nonatomic, readonly) CGSize contentSize;
-@property (nonatomic) BOOL isInspectable;
-@property (nonatomic, strong) UIColor * _Nonnull underPageBackgroundColor SWIFT_AVAILABILITY(ios,introduced=15.0);
-@property (nonatomic) BOOL allowsBackForwardAnimationGestures;
-@property (nonatomic) BOOL allowsLinkPreview;
-@property (nonatomic, strong) UIColor * _Nullable backgroundColor;
-@property (nonatomic, getter=isOpaque) BOOL opaque;
-- (void)evaluateJavaScript:(NSString * _Nonnull)javaScript frame:(WKFrameInfo * _Nullable)frame completion:(void (^ _Nullable)(id _Nullable, NSError * _Nullable))completion;
-- (void)addUserScript:(WKUserScript * _Nonnull)script;
-- (void)removeAllUserScripts;
-@property (nonatomic, readonly, copy) NSArray<WKUserScript *> * _Nonnull userScripts;
-- (void)addScriptMessageHandler:(id <WKScriptMessageHandler> _Nonnull)scriptMessageHandler named:(NSString * _Nonnull)name to:(WKContentWorld * _Nonnull)contentWorld SWIFT_AVAILABILITY(ios,introduced=14.0);
-- (void)addScriptMessageHandler:(id <WKScriptMessageHandler> _Nonnull)scriptMessageHandler named:(NSString * _Nonnull)name;
-- (void)addScriptMessageHandlerWithReply:(id <WKScriptMessageHandlerWithReply> _Nonnull)scriptMessageHandlerWithReply named:(NSString * _Nonnull)name to:(WKContentWorld * _Nonnull)contentWorld SWIFT_AVAILABILITY(ios,introduced=14.0);
-- (void)removeScriptMessageHandlerWithNamed:(NSString * _Nonnull)name from:(WKContentWorld * _Nonnull)contentWorld SWIFT_AVAILABILITY(ios,introduced=14.0);
-- (void)removeScriptMessageHandlerWithNamed:(NSString * _Nonnull)name;
-- (void)removeAllScriptMessageHandlersFrom:(WKContentWorld * _Nonnull)contentWorld SWIFT_AVAILABILITY(ios,introduced=14.0);
-- (void)removeAllScriptMessageHandlers;
-@property (nonatomic, readonly, copy) NSArray<id <WKScriptMessageHandler>> * _Nonnull scriptMessageHandlers;
-@property (nonatomic, readonly, copy) NSArray<id <WKScriptMessageHandlerWithReply>> * _Nonnull scriptMessageHandlersWithReply;
-@property (nonatomic) BOOL cachingEnabled;
-- (void)clearCache;
-- (void)clearCookies;
-@end
-
-@class WKNavigationResponse;
-@class WKNavigationAction;
-@class WKWebViewConfiguration;
-@class WKWindowFeatures;
-@class WKSecurityOrigin;
-/// This is the single delegate that you can implement to observe events in the web view.
-/// It’s a combination of <code>WKNavigationDelegate</code> and <code>WKUIDelegate</code>. Its functions behave the
-/// same way as the originals, but we cut down on what we expose to only the most important and make
-/// naming a bit more consistent.
-SWIFT_PROTOCOL("_TtP15KlarnaMobileSDK31KlarnaStandaloneWebViewDelegate_")
-@protocol KlarnaStandaloneWebViewDelegate <NSObject>
-@optional
-/// Asks the delegate for permission to navigate to new content after the response is known.
-/// Use this to allow or deny a request <em>after</em> the web view receives the response to the original
-/// URL request. The <code>navigationResponse</code> contains the details of the response, including the
-/// type of data it contains.
-/// warning:
-/// If this function is implemented, the handler needs to be called, even if only with <code>handler(.allow)</code>.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView decidePolicyFor:(WKNavigationResponse * _Nonnull)navigationResponse handler:(SWIFT_NOESCAPE void (^ _Nonnull)(WKNavigationResponsePolicy))handler;
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView decidePolicyFor:(WKNavigationAction * _Nonnull)navigationAction decisionHandler:(void (^ _Nonnull)(WKNavigationActionPolicy))decisionHandler;
-/// Invoked when a main frame navigation starts.
-/// The web view calls this method after it receives provisional approval to process a navigation
-/// request, but before it receives a response to that request.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView didStartProvisionalNavigation:(WKNavigation * _Nonnull)navigation;
-/// Invoked when a server redirect is received for the main frame.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView didReceiveRedirectForProvisionalNavigation:(WKNavigation * _Nonnull)navigation;
-/// Invoked when content starts arriving for the main frame.
-/// After the delegate’s <code>klarnaStandaloneWebView(_:decidePolicyFor...</code> method
-/// approves the response, the web view begins processing it. The web view calls this method
-/// immediately before it starts to update the main frame.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView didCommit:(WKNavigation * _Nonnull)navigation;
-/// Invoked when a main frame navigation completes.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView didFinish:(WKNavigation * _Nonnull)navigation;
-/// Invoked when an error occurs while starting to load data for the main frame.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView didFailProvisionalNavigation:(WKNavigation * _Nonnull)navigation withError:(NSError * _Nonnull)error;
-/// Invoked when an error occurs during a committed main frame navigation.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView didFail:(WKNavigation * _Nonnull)navigation withError:(NSError * _Nonnull)error;
-/// Will be called when a navigation requesting a new tab or window occurs in the web view.
-/// You can either:
-/// <ul>
-///   <li>
-///     Return a new <code>WKWebView</code>, in which case content will be loaded there (for example if you have an internal browser with a WKWebView that you can use).
-///   </li>
-///   <li>
-///     Return <code>nil</code> and open the URL in <code>navigationAction.request</code> in the system browser - however session data might be lost.
-///   </li>
-///   <li>
-///     Return <code>nil</code> and the navigation will simply be blocked.
-///   </li>
-/// </ul>
-- (WKWebView * _Nullable)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView createWebViewWith:(WKWebViewConfiguration * _Nonnull)configuration forNavigation:(WKNavigationAction * _Nonnull)navigationAction withFeatures:(WKWindowFeatures * _Nonnull)windowFeatures SWIFT_WARN_UNUSED_RESULT;
-/// Determines whether a web resource, which the security origin object describes, can access the
-/// device’s microphone audio and camera video.
-/// warning:
-/// Default behavior if this function is not implemented is to call the handler with
-/// <code>.prompt</code> (i.e., to prompt the user).
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView requestMediaCapturePermissionFor:(WKSecurityOrigin * _Nonnull)origin initiatedByFrame:(WKFrameInfo * _Nonnull)frame ofType:(WKMediaCaptureType)type handler:(void (^ _Nonnull)(WKPermissionDecision))handler SWIFT_AVAILABILITY(ios,introduced=15.0);
-@end
-
-typedef SWIFT_ENUM(NSInteger, KlarnaWebViewOpeningBehavior, open) {
-  KlarnaWebViewOpeningBehaviorDelegate = 0,
-  KlarnaWebViewOpeningBehaviorIgnore = 1,
-  KlarnaWebViewOpeningBehaviorNavigate = 2,
-  KlarnaWebViewOpeningBehaviorSystemBrowser = 3,
-  KlarnaWebViewOpeningBehaviorInternalBrowser = 4,
-};
 
 #endif
 #if __has_attribute(external_source_symbol)
@@ -1629,7 +1360,6 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 @import KlarnaCore;
 @import ObjectiveC;
 @import UIKit;
-@import WebKit;
 #endif
 
 #endif
@@ -1829,216 +1559,6 @@ SWIFT_CLASS("_TtC15KlarnaMobileSDK24KlarnaExpressButtonDebug")
 @interface KlarnaExpressButtonDebug : KlarnaExpressButton
 @end
 
-@protocol KlarnaWebView;
-SWIFT_PROTOCOL("_TtP15KlarnaMobileSDK29KlarnaFullscreenEventListener_")
-@protocol KlarnaFullscreenEventListener
-/// Event to notify the merchant app that the supplied web view will present full-screen content
-/// that it should be displayed in a full-screen format.
-/// \param webView Web view to be presented in fullscreen.
-///
-/// \param completionHandler A callback the merchant should call to let the Hybrid SDK know when any
-/// actions addressing this event are complete.
-///
-- (void)klarnaWillShowFullscreenInWebView:(id <KlarnaWebView> _Nonnull)webView completionHandler:(void (^ _Nonnull)(void))completionHandler;
-/// Event to notify the merchant app that full-screen content in the supplied web view is now
-/// being displayed.
-/// \param webView Web view that has presented full-screen content.
-///
-/// \param completionHandler A callback the merchant should call to let the Hybrid SDK know when any
-/// actions addressing this event are complete.
-///
-- (void)klarnaDidShowFullscreenInWebView:(id <KlarnaWebView> _Nonnull)webView completionHandler:(void (^ _Nonnull)(void))completionHandler;
-/// Event to notify the merchant’s app that the full-screen content in the following web view
-/// will be removed, and the “original” contents will be displayed.
-/// \param webView Web view to be restored to original presentation.
-///
-/// \param completionHandler A callback the merchant should call to let the Hybrid SDK know when any
-/// actions addressing this event are complete
-///
-- (void)klarnaWillHideFullscreenInWebView:(id <KlarnaWebView> _Nonnull)webView completionHandler:(void (^ _Nonnull)(void))completionHandler;
-/// Event to notify merchant that the full-screen content in the web view has been removed and
-/// it’s now displaying content in its orignal presentation.
-/// \param webView Web biew presenting content in original format.
-///
-/// \param completionHandler A callback the merchant should call to let the Hybrid SDK know when any
-/// actions addressing this event are complete
-///
-- (void)klarnaDidHideFullscreenInWebView:(id <KlarnaWebView> _Nonnull)webView completionHandler:(void (^ _Nonnull)(void))completionHandler;
-@end
-
-@class KlarnaError;
-/// An object that will be notified of events happening to the web views <code>KlarnaHybridSDK</code> instance
-/// is observing.
-/// If you’re performinga hybrid integration, you’ll need to implement an instance of this
-/// listener and initialize the <code>KlarnaHybridSDK</code> with it.
-/// warning:
-/// Make sure you listen to to <code>klarnaFailed(inWebView:withError:)</code> for potential
-/// fatal and non-fatal errors. If the error is not fatal, you can call the method again.
-SWIFT_PROTOCOL("_TtP15KlarnaMobileSDK25KlarnaHybridEventListener_") SWIFT_DEPRECATED_MSG("Use KlarnaEventHandler and KlarnaFullscreenEventListener instead.")
-@protocol KlarnaHybridEventListener <KlarnaFullscreenEventListener>
-/// Event to notify merchant that an error occured during Hybrid SDK’s usage.
-/// \param webView The web view the error occured in.
-///
-/// \param error Error details.
-///
-- (void)klarnaFailedInWebView:(id <KlarnaWebView> _Nonnull)webView withError:(KlarnaError * _Nonnull)error;
-@end
-
-/// Klarna’s approach to integrating products with a “hybrid” approach: One in which Klarna’s
-/// products are presented inside a merchant-owned web view.
-SWIFT_CLASS("_TtC15KlarnaMobileSDK15KlarnaHybridSDK")
-@interface KlarnaHybridSDK : NSObject
-- (nonnull instancetype)init SWIFT_UNAVAILABLE;
-+ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
-@end
-
-@class WKWebView;
-@class NSURLRequest;
-@class KlarnaEvent;
-@interface KlarnaHybridSDK (SWIFT_EXTENSION(KlarnaMobileSDK))
-/// Adds a web view that the SDK will keep track of until either the web view or the SDK is
-/// dereferenced.
-/// You may add multiple web views to the same instance.
-/// \param webView Web view that the SDK will keep track of (<code>WKWebView</code>).
-///
-- (void)addWebView:(WKWebView * _Nonnull)webView;
-/// Notify the SDK that a new page will load in the provided web view.
-/// Call should be perfomed in:
-/// <code>webView(_ webView: WKWebView, didStartProvisionalNavigation navigation: WKNavigation!)</code>.
-/// \param webView Web view that the SDK will check (<code>WKWebView</code>).
-///
-- (void)newPageLoadIn:(WKWebView * _Nonnull)webView;
-/// Notify the SDK that a new page will load in the provided web view.
-/// warning:
-/// Use <code>newPageLoad</code> from this same class instead.
-/// \param webView Web view that the SDK will check (<code>WKWebView</code>).
-///
-- (void)newPageWillLoadIn:(WKWebView * _Nonnull)webView SWIFT_DEPRECATED_MSG("Use the `newPageLoad` instead.");
-/// Verify with the SDK whether a request/navigation should be performed in the web view.
-/// Checking should be perfomed in:
-/// <code>webView(_: decidePolicyFor: decisionHandler:)</code> with the <code>navigationAction</code>’s <code>request</code> property.
-/// note:
-///
-/// If it is a page Klarna recognizes as one of its own (e.g. Klarna’s financing terms), the SDK
-/// will return <code>false</code>. You should then block this navigation.
-/// If it’s a page Klarna doesn’t recognize, it’ll fall back to returning <code>true</code>. Your app should
-/// determine whether it wants to load the URL through its own heuristics.
-/// \param request Request the web view will be performing.
-///
-///
-/// returns:
-/// Whether the SDK deems that this navigation should be blocked or not.
-- (BOOL)shouldFollowNavigationWithRequest:(NSURLRequest * _Nonnull)request SWIFT_WARN_UNUSED_RESULT;
-/// Retrieve the SDK’s Device ID for the app install.
-/// warning:
-/// This method is deprecated. Use the static method from <code>KlarnaMobileSDK</code> with the
-/// same name.
-///
-/// returns:
-/// a unique ID, persistent throughout the app’s installation.
-+ (NSString * _Nonnull)deviceIdentifier SWIFT_WARN_UNUSED_RESULT SWIFT_DEPRECATED_MSG("Do not use.");
-/// To be called when the application is re-opened from a third-party application while the SDK
-/// is running.
-/// warning:
-/// This method is deprecated. The SDK does not require it anymore.
-/// \param url URL that is passed in through deep link.
-///
-/// \param options Additional system-provided parameters (like source application bundle ID)
-///
-+ (void)handleDeeplinkWithUrl:(NSURL * _Nonnull)url options:(NSDictionary<UIApplicationOpenURLOptionsKey, id> * _Nonnull)options SWIFT_DEPRECATED_MSG("SDK does not need this to be called anymore. Will be removed in future releases.");
-/// Adds a callback that the SDK will call if Klarna needs to send arbitrary information that will be forward to the merchant.
-/// \param callback Closure to handle message events sent to merchants.
-///
-- (void)registerEventListenerWithCallback:(void (^ _Nonnull)(KlarnaEvent * _Nonnull))callback SWIFT_DEPRECATED_MSG("Replaced with implementing KlarnaEventHandler set as EventHandler.");
-@end
-
-@class KlarnaProductOptions;
-@protocol KlarnaEventListener;
-@interface KlarnaHybridSDK (SWIFT_EXTENSION(KlarnaMobileSDK))
-/// Arbitrary data as string that will be sent to Klarna components in handshake with the SDK.
-@property (nonatomic, copy) NSString * _Nullable klarnaInitData SWIFT_DEPRECATED_MSG("This has been replaced with KlarnaProductOptions to accommodate more options.");
-@property (nonatomic, readonly, strong) KlarnaProductOptions * _Nonnull productOptions;
-@property (nonatomic, strong) id <KlarnaFullscreenEventListener> _Nullable fullscreenEventListener;
-/// Initialize the Klarna Mobile SDK in hybrid mode.
-/// note:
-/// After initializing the SDK, you’ll need to add the web view that the SDK will track.
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
-///
-/// \param eventListener A listener that will receive events from the SDK.
-///
-/// \param resourceEndpoint Initialises the SDK with an alternative endpoint.
-///
-- (nonnull instancetype)initWithReturnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaHybridEventListener> _Nonnull)eventListener resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint SWIFT_DEPRECATED_MSG("Use the new initializer instead.");
-/// Initialize the Klarna Mobile SDK in hybrid mode.
-/// note:
-/// After initializing the SDK, you’ll need to add the web view that the SDK will track.
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
-///
-/// \param eventListener A listener that will receive events from the SDK.
-///
-- (nonnull instancetype)initWithReturnUrl:(NSURL * _Nonnull)returnUrl eventListener:(id <KlarnaHybridEventListener> _Nonnull)eventListener SWIFT_DEPRECATED_MSG("Use the new initializer instead.");
-/// Initialize the Klarna Mobile SDK in hybrid mode.
-/// note:
-/// After initializing the SDK, you’ll need to add the web view that the SDK will track.
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
-///
-/// \param klarnaEventListener A listener that will receive events from the SDK.
-///
-/// \param resourceEndpoint Initialises the SDK with an alternative endpoint.
-///
-- (nonnull instancetype)initWithReturnUrl:(NSURL * _Nonnull)returnUrl klarnaEventListener:(id <KlarnaEventListener> _Nonnull)klarnaEventListener resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint SWIFT_DEPRECATED_MSG("Use the new initializer instead.");
-/// Initialize the Klarna Mobile SDK in hybrid mode.
-/// note:
-/// After initializing the SDK, you’ll need to add the web view that the SDK will track.
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
-///
-/// \param klarnaEventListener A listener that will receive events from the SDK.
-///
-- (nonnull instancetype)initWithReturnUrl:(NSURL * _Nonnull)returnUrl klarnaEventListener:(id <KlarnaEventListener> _Nonnull)klarnaEventListener SWIFT_DEPRECATED_MSG("Use the new initializer instead.");
-/// Initialize the Klarna Mobile SDK in hybrid mode.
-/// note:
-/// After initializing the SDK, you’ll need to add the web view that the SDK will track.
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
-///
-/// \param klarnaEventHandler A listener that will receive events from the SDK.
-///
-/// \param resourceEndpoint Initialises the SDK with an alternative endpoint.
-///
-- (nonnull instancetype)initWithReturnUrl:(NSURL * _Nonnull)returnUrl klarnaEventHandler:(id <KlarnaEventHandler> _Nonnull)klarnaEventHandler resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint;
-/// Initialize the Klarna Mobile SDK in hybrid mode.
-/// note:
-/// After initializing the SDK, you’ll need to add the web view that the SDK will track.
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
-///
-/// \param klarnaEventHandler A listener that will receive events from the SDK.
-///
-/// \param environment Initialises the SDK with the specified Environment. For possible values check <code>KlarnaEnvironment</code>.
-///
-/// \param region Initialises the SDK with a specified Region. For possible values check <code>KlarnaRegion</code>.
-///
-/// \param resourceEndpoint Initialises the SDK with an alternative endpoint.
-///
-- (nonnull instancetype)initWithReturnUrl:(NSURL * _Nonnull)returnUrl klarnaEventHandler:(id <KlarnaEventHandler> _Nonnull)klarnaEventHandler environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint;
-@end
-
-@class KlarnaProductEvent;
-@interface KlarnaHybridSDK (SWIFT_EXTENSION(KlarnaMobileSDK)) <KlarnaMultiComponent>
-@property (nonatomic, strong) KlarnaRegion * _Nullable region;
-@property (nonatomic, strong) KlarnaEnvironment * _Nullable environment;
-@property (nonatomic, strong) KlarnaResourceEndpoint * _Nonnull resourceEndpoint;
-@property (nonatomic, copy) NSURL * _Nullable returnURL;
-@property (nonatomic) enum KlarnaTheme theme;
-@property (nonatomic, strong) id <KlarnaEventHandler> _Nullable eventHandler;
-@property (nonatomic) enum KlarnaLoggingLevel loggingLevel;
-@property (nonatomic, readonly, copy) NSSet<NSString *> * _Nonnull products;
-@property (nonatomic, copy) NSSet<NSString *> * _Nonnull enabledProducts;
-- (void)sendEvent:(KlarnaProductEvent * _Nonnull)event;
-@end
-
-SWIFT_CLASS("_TtC15KlarnaMobileSDK20KlarnaHybridSDKDebug")
-@interface KlarnaHybridSDKDebug : KlarnaHybridSDK
-@end
-
 /// On Site Messaging placement style configuration.
 SWIFT_CLASS("_TtC15KlarnaMobileSDK27KlarnaOSMStyleConfiguration")
 @interface KlarnaOSMStyleConfiguration : NSObject
@@ -2076,6 +1596,7 @@ SWIFT_CLASS("_TtC15KlarnaMobileSDK13KlarnaOSMView")
 
 @protocol KlarnaOSMViewEventListener;
 @class NSNumber;
+@class KlarnaError;
 @interface KlarnaOSMView (SWIFT_EXTENSION(KlarnaMobileSDK))
 /// Merchant’s Client ID (required)
 @property (nonatomic, copy) NSString * _Nullable clientId;
@@ -2315,7 +1836,9 @@ SWIFT_CLASS("_TtC15KlarnaMobileSDK18KlarnaSignInButton") SWIFT_AVAILABILITY(ios,
 ///
 /// \param resourceEndpoint Allows the SDK to make requests against an alternative cloud provider. Do not set unless absolutely necessary.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless <code>redirectUrl</code> is set, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When <code>redirectUrl</code> is set, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
@@ -2344,6 +1867,17 @@ SWIFT_AVAILABILITY(ios,introduced=13.0)
 @property (nonatomic, copy) NSString * _Nullable market;
 /// The language to be presented to the user.
 @property (nonatomic, copy) NSString * _Nullable locale;
+/// Optional URL that completes the sign-in: Klarna sends the user back to it with the sign-in result (the OAuth <code>redirect_uri</code>).
+/// Set it before the sign-in starts.
+/// When it is set, <code>returnURL</code> is only used by eID apps such as BankID to reopen your app, while the sign-in carries on.
+/// <code>returnURL</code> must then differ from this URL (use a different scheme if this URL is a custom scheme). Because it is opened
+/// by another app, <code>returnURL</code> reaches your app’s URL handler, not the SDK: treat it as a plain return to the app, without
+/// resetting its navigation. When it is not set, <code>returnURL</code> completes the sign-in.
+/// On iOS 17.4+ an <code>https</code> Universal Link on a domain declared in your app’s Associated Domains with the <code>webcredentials:</code>
+/// service is recommended. A custom URL scheme is supported, and is required below iOS 17.4, where an <code>https</code> URL cannot be
+/// matched. An invalid combination is reported as a fatal <code>KlarnaSignInErrorName.klarnaSignInInvalidAppReturnUrl</code> error and the
+/// sign-in does not start.
+@property (nonatomic, copy) NSURL * _Nullable redirectUrl;
 /// Creates a Klarna Sign-In Button Instance
 /// \param clientId This is the UUID you get when creating your Klarna OAuth 2.0 app.
 ///
@@ -2355,11 +1889,13 @@ SWIFT_AVAILABILITY(ios,introduced=13.0)
 ///
 /// \param presentationContext An interface the session uses to ask a delegate for a presentation context.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless <code>redirectUrl</code> is set, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When <code>redirectUrl</code> is set, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
-- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler;
+- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler SWIFT_DEPRECATED_MSG("Use the initializer that takes a redirectUrl, which is required.");
 /// Creates a Klarna Sign-In Button Instance
 /// \param clientId This is the UUID you get when creating your Klarna OAuth 2.0 app.
 ///
@@ -2375,11 +1911,13 @@ SWIFT_AVAILABILITY(ios,introduced=13.0)
 ///
 /// \param region Defines the regional endpoint requests are made to. For possible values check <code>KlarnaRegion</code>.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless <code>redirectUrl</code> is set, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When <code>redirectUrl</code> is set, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
-- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler;
+- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler SWIFT_DEPRECATED_MSG("Use the initializer that takes a redirectUrl, which is required.");
 /// Creates a Klarna Sign-In Button Instance
 /// \param clientId This is the UUID you get when creating your Klarna OAuth 2.0 app.
 ///
@@ -2397,11 +1935,45 @@ SWIFT_AVAILABILITY(ios,introduced=13.0)
 ///
 /// \param region Defines the regional endpoint requests are made to. For possible values check <code>KlarnaRegion</code>.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless <code>redirectUrl</code> is set, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When <code>redirectUrl</code> is set, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
-- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext theme:(enum KlarnaTheme)theme environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler;
+- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext theme:(enum KlarnaTheme)theme environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler SWIFT_DEPRECATED_MSG("Use the initializer that takes a redirectUrl, which is required.");
+/// Creates a Klarna Sign-In Button Instance that completes the sign-in on <code>redirectUrl</code>, and uses <code>returnUrl</code> only to bring
+/// the user back to your app (e.g. from an eID app such as BankID). The initializers without <code>redirectUrl</code> are deprecated in favour of this one.
+/// \param clientId This is the UUID you get when creating your Klarna OAuth 2.0 app.
+///
+/// \param scope Space-separated list of scopes you would like to request from the user.
+///
+/// \param market The market or the country where this integration is available.
+///
+/// \param locale The language to be presented to the user.
+///
+/// \param presentationContext An interface the session uses to ask a delegate for a presentation context.
+///
+/// \param theme Defines the theme (or style) of the sign-in components <em>Note: (not the button)</em> should use. For possible values check <code>KlarnaTheme</code>.
+///
+/// \param environment Specifies the environemnt the button should run in. For possible values check <code>KlarnaEnvironment</code>.
+///
+/// \param region Defines the regional endpoint requests are made to. For possible values check <code>KlarnaRegion</code>.
+///
+/// \param resourceEndpoint Allows the SDK to make requests against an alternative cloud provider. Do not set unless absolutely necessary.
+///
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. It must differ from <code>redirectUrl</code>.
+///
+/// \param redirectUrl The URL that completes the sign-in (the OAuth <code>redirect_uri</code>). See the <code>redirectUrl</code> property for the rules it follows.
+///
+/// \param eventHandler An object that will receive events from this KlarnaSignInButton instance.
+///
+/// \param loggingLevel Level at which the SDK will log events at.
+///
+/// \param tokenizationDelegate delegate to inform Merchant app to get the tokenizationId
+///
+- (nonnull instancetype)initWithClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nonnull)locale presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext theme:(enum KlarnaTheme)theme environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint returnUrl:(NSURL * _Nonnull)returnUrl redirectUrl:(NSURL * _Nonnull)redirectUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler loggingLevel:(enum KlarnaLoggingLevel)loggingLevel tokenizationDelegate:(id <KlarnaSignInTokenizationDelegate> _Nullable)tokenizationDelegate;
 @end
 
 SWIFT_AVAILABILITY(ios,introduced=13.0)
@@ -2437,14 +2009,48 @@ SWIFT_CLASS("_TtC15KlarnaMobileSDK15KlarnaSignInSDK") SWIFT_AVAILABILITY(ios,int
 ///
 /// \param resourceEndpoint Allows the SDK to make requests against an alternative cloud provider. Do not set unless absolutely necessary.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless you pass a <code>redirectUrl</code> to
+/// <code>signIn(clientId:scope:market:redirectUrl:locale:tokenizationId:presentationContext:)</code>, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When you do, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
 /// \param loggingLevel Level at which the SDK will log events at.
 ///
 - (nonnull instancetype)initWithTheme:(enum KlarnaTheme)theme environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region resourceEndpoint:(KlarnaResourceEndpoint * _Nonnull)resourceEndpoint returnUrl:(NSURL * _Nonnull)returnUrl eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler loggingLevel:(enum KlarnaLoggingLevel)loggingLevel OBJC_DESIGNATED_INITIALIZER;
-/// Sign in the user with the supplied parameters.
+/// Sign in the user with the supplied parameters, completing the sign-in on <code>redirectUrl</code>.
+/// <code>returnUrl</code> (given when creating the instance) is then only used to bring the user back to your app, e.g. from an eID app
+/// such as BankID, and must differ from <code>redirectUrl</code>.
+/// note:
+/// More information about presentation context:
+/// <ul>
+///   <li>
+///     <a href="https://developer.apple.com/documentation/authenticationservices/aswebauthenticationpresentationcontextproviding">Apple Documentation</a>
+///   </li>
+/// </ul>
+/// \param clientId This is the UUID you get when creating your Klarna OAuth 2.0 app.
+///
+/// \param scope Space-separated list of scopes you would like to request from the user.
+///
+/// \param market The market or the country where this integration is available.
+///
+/// \param redirectUrl The URL that completes the sign-in: Klarna sends the user back to it with the sign-in result (the OAuth
+/// <code>redirect_uri</code>). Because <code>returnUrl</code> is opened by another app, it reaches your app’s URL handler, not the SDK: treat it as
+/// a plain return to the app, without resetting its navigation. On iOS 17.4+ an <code>https</code> Universal Link on a domain declared
+/// in your app’s Associated Domains with the <code>webcredentials:</code> service is recommended. A custom URL scheme is supported,
+/// and is required below iOS 17.4, where an <code>https</code> URL cannot be matched. <code>returnUrl</code> must differ from it (use a different
+/// scheme if this URL is a custom scheme). An invalid combination is reported as a fatal
+/// <code>KlarnaSignInErrorName.klarnaSignInInvalidAppReturnUrl</code> error and the sign-in does not start.
+///
+/// \param locale The language to be presented to the user.
+///
+/// \param tokenizationId The id to enable Tokenization
+///
+/// \param presentationContext An interface the session uses to ask a delegate for a presentation context.
+///
+- (void)signInClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market redirectUrl:(NSURL * _Nonnull)redirectUrl locale:(NSString * _Nullable)locale tokenizationId:(NSString * _Nullable)tokenizationId presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext;
+/// Sign in the user with the supplied parameters. The sign-in completes on the <code>returnUrl</code> given when creating the instance.
 /// note:
 /// More information about presentation context:
 /// <ul>
@@ -2464,7 +2070,7 @@ SWIFT_CLASS("_TtC15KlarnaMobileSDK15KlarnaSignInSDK") SWIFT_AVAILABILITY(ios,int
 ///
 /// \param presentationContext An interface the session uses to ask a delegate for a presentation context.
 ///
-- (void)signInClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nullable)locale tokenizationId:(NSString * _Nullable)tokenizationId presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext;
+- (void)signInClientId:(NSString * _Nonnull)clientId scope:(NSString * _Nonnull)scope market:(NSString * _Nonnull)market locale:(NSString * _Nullable)locale tokenizationId:(NSString * _Nullable)tokenizationId presentationContext:(id <ASWebAuthenticationPresentationContextProviding> _Nonnull)presentationContext SWIFT_DEPRECATED_MSG("Use signIn(clientId:scope:market:redirectUrl:locale:tokenizationId:presentationContext:), which requires a redirectUrl.");
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
@@ -2472,7 +2078,10 @@ SWIFT_CLASS("_TtC15KlarnaMobileSDK15KlarnaSignInSDK") SWIFT_AVAILABILITY(ios,int
 SWIFT_AVAILABILITY(ios,introduced=13.0)
 @interface KlarnaSignInSDK (SWIFT_EXTENSION(KlarnaMobileSDK))
 /// Creates a KlarnaSignInSDK Instance
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless you pass a <code>redirectUrl</code> to
+/// <code>signIn(clientId:scope:market:redirectUrl:locale:tokenizationId:presentationContext:)</code>, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When you do, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
@@ -2482,7 +2091,10 @@ SWIFT_AVAILABILITY(ios,introduced=13.0)
 ///
 /// \param region Initialises the SDK with a specified Region. For possible values check <code>KlarnaRegion</code>.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless you pass a <code>redirectUrl</code> to
+/// <code>signIn(clientId:scope:market:redirectUrl:locale:tokenizationId:presentationContext:)</code>, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When you do, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
@@ -2494,7 +2106,10 @@ SWIFT_AVAILABILITY(ios,introduced=13.0)
 ///
 /// \param region Initialises the SDK with a specified Region. For possible values check <code>KlarnaRegion</code>.
 ///
-/// \param returnUrl Your app’s custom URL scheme, specified in your app’s <code>CFBundleURLSchemes</code> field in the Info.plist.
+/// \param returnUrl The URL that brings the user back to your app, e.g. a custom URL scheme specified in your app’s
+/// <code>CFBundleURLSchemes</code> field in the Info.plist. Unless you pass a <code>redirectUrl</code> to
+/// <code>signIn(clientId:scope:market:redirectUrl:locale:tokenizationId:presentationContext:)</code>, it also completes the sign-in
+/// (the OAuth <code>redirect_uri</code>). When you do, eID apps such as BankID use it to reopen your app instead.
 ///
 /// \param eventHandler An object that will receive events from this KlarnaSignInSDK instance.
 ///
@@ -2522,159 +2137,6 @@ SWIFT_PROTOCOL("_TtP15KlarnaMobileSDK32KlarnaSignInTokenizationDelegate_")
 @protocol KlarnaSignInTokenizationDelegate
 - (void)onTokenization:(id <KlarnaComponent> _Nonnull)klarnaComponent completionHandler:(void (^ _Nonnull)(NSString * _Nonnull))completionHandler;
 @end
-
-@protocol KlarnaStandaloneWebViewDelegate;
-SWIFT_CLASS("_TtC15KlarnaMobileSDK23KlarnaStandaloneWebView")
-@interface KlarnaStandaloneWebView : UIView
-@property (nonatomic, readonly) double estimatedProgress;
-@property (nonatomic, strong) id <KlarnaStandaloneWebViewDelegate> _Nullable delegate;
-/// Creates a <code>KlarnaStandaloneWebView</code>
-- (nonnull instancetype)initWithReturnURL:(NSURL * _Nonnull)returnURL OBJC_DESIGNATED_INITIALIZER;
-/// Creates a <code>KlarnaStandaloneWebView</code>
-- (nonnull instancetype)initWithReturnURL:(NSURL * _Nonnull)returnURL eventHandler:(id <KlarnaEventHandler> _Nonnull)eventHandler environment:(KlarnaEnvironment * _Nonnull)environment region:(KlarnaRegion * _Nonnull)region OBJC_DESIGNATED_INITIALIZER;
-- (nonnull instancetype)initWithFrame:(CGRect)frame SWIFT_UNAVAILABLE;
-- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
-- (void)observeValueForKeyPath:(NSString * _Nullable)keyPath ofObject:(id _Nullable)object change:(NSDictionary<NSKeyValueChangeKey, id> * _Nullable)change context:(void * _Nullable)context;
-@end
-
-@interface KlarnaStandaloneWebView (SWIFT_EXTENSION(KlarnaMobileSDK)) <KlarnaMultiComponent>
-@property (nonatomic, readonly, strong) KlarnaProductOptions * _Nonnull productOptions;
-@property (nonatomic, copy) NSSet<NSString *> * _Nonnull enabledProducts;
-- (void)sendEvent:(KlarnaProductEvent * _Nonnull)event;
-@end
-
-@interface KlarnaStandaloneWebView (SWIFT_EXTENSION(KlarnaMobileSDK)) <KlarnaStandaloneComponent>
-@property (nonatomic, strong) KlarnaRegion * _Nullable region;
-@property (nonatomic, strong) KlarnaEnvironment * _Nullable environment;
-@property (nonatomic, strong) KlarnaResourceEndpoint * _Nonnull resourceEndpoint;
-@property (nonatomic, copy) NSURL * _Nullable returnURL;
-@property (nonatomic) enum KlarnaTheme theme;
-@property (nonatomic, strong) id <KlarnaEventHandler> _Nullable eventHandler;
-@property (nonatomic) enum KlarnaLoggingLevel loggingLevel;
-@property (nonatomic, readonly, copy) NSSet<NSString *> * _Nonnull products;
-@property (nonatomic, readonly) CGFloat contentHeight;
-@property (nonatomic, strong) id <KlarnaSizingDelegate> _Nullable sizingDelegate;
-@property (nonatomic) BOOL isScrollEnabled;
-@property (nonatomic) UIEdgeInsets contentInset;
-@property (nonatomic, readonly) CGPoint contentOffset;
-@property (nonatomic) enum UIScrollViewContentInsetAdjustmentBehavior contentInsetAdjustmentBehavior SWIFT_AVAILABILITY(ios,introduced=11.0);
-@property (nonatomic) enum UIScrollViewKeyboardDismissMode keyboardDismissMode;
-@property (nonatomic, strong) UIScrollView * _Nullable parentScrollView;
-@property (nonatomic) BOOL adjustsParentScrollViewInsets;
-@end
-
-@class WKNavigation;
-@class WKFrameInfo;
-@class WKUserScript;
-@protocol WKScriptMessageHandler;
-@class WKContentWorld;
-@protocol WKScriptMessageHandlerWithReply;
-@interface KlarnaStandaloneWebView (SWIFT_EXTENSION(KlarnaMobileSDK))
-- (WKNavigation * _Nullable)loadURLRequest:(NSURLRequest * _Nonnull)request;
-- (WKNavigation * _Nullable)loadURL:(NSURL * _Nonnull)url;
-- (WKNavigation * _Nullable)loadFileURL:(NSURL * _Nonnull)url allowingReadAccessTo:(NSURL * _Nonnull)readAccessUrl;
-- (WKNavigation * _Nullable)loadHTML:(NSString * _Nonnull)htmlString withBaseURL:(NSURL * _Nullable)baseUrl;
-- (WKNavigation * _Nullable)reload;
-- (WKNavigation * _Nullable)reloadFromOrigin;
-- (void)stopLoading;
-- (WKNavigation * _Nullable)goBack;
-- (WKNavigation * _Nullable)goForward;
-@property (nonatomic, readonly, copy) NSURL * _Nullable url;
-@property (nonatomic, readonly, copy) NSString * _Nullable title;
-@property (nonatomic, readonly) BOOL isLoading;
-@property (nonatomic, readonly) BOOL canGoForward;
-@property (nonatomic, readonly) BOOL canGoBack;
-@property (nonatomic, readonly) CGSize contentSize;
-@property (nonatomic) BOOL isInspectable;
-@property (nonatomic, strong) UIColor * _Nonnull underPageBackgroundColor SWIFT_AVAILABILITY(ios,introduced=15.0);
-@property (nonatomic) BOOL allowsBackForwardAnimationGestures;
-@property (nonatomic) BOOL allowsLinkPreview;
-@property (nonatomic, strong) UIColor * _Nullable backgroundColor;
-@property (nonatomic, getter=isOpaque) BOOL opaque;
-- (void)evaluateJavaScript:(NSString * _Nonnull)javaScript frame:(WKFrameInfo * _Nullable)frame completion:(void (^ _Nullable)(id _Nullable, NSError * _Nullable))completion;
-- (void)addUserScript:(WKUserScript * _Nonnull)script;
-- (void)removeAllUserScripts;
-@property (nonatomic, readonly, copy) NSArray<WKUserScript *> * _Nonnull userScripts;
-- (void)addScriptMessageHandler:(id <WKScriptMessageHandler> _Nonnull)scriptMessageHandler named:(NSString * _Nonnull)name to:(WKContentWorld * _Nonnull)contentWorld SWIFT_AVAILABILITY(ios,introduced=14.0);
-- (void)addScriptMessageHandler:(id <WKScriptMessageHandler> _Nonnull)scriptMessageHandler named:(NSString * _Nonnull)name;
-- (void)addScriptMessageHandlerWithReply:(id <WKScriptMessageHandlerWithReply> _Nonnull)scriptMessageHandlerWithReply named:(NSString * _Nonnull)name to:(WKContentWorld * _Nonnull)contentWorld SWIFT_AVAILABILITY(ios,introduced=14.0);
-- (void)removeScriptMessageHandlerWithNamed:(NSString * _Nonnull)name from:(WKContentWorld * _Nonnull)contentWorld SWIFT_AVAILABILITY(ios,introduced=14.0);
-- (void)removeScriptMessageHandlerWithNamed:(NSString * _Nonnull)name;
-- (void)removeAllScriptMessageHandlersFrom:(WKContentWorld * _Nonnull)contentWorld SWIFT_AVAILABILITY(ios,introduced=14.0);
-- (void)removeAllScriptMessageHandlers;
-@property (nonatomic, readonly, copy) NSArray<id <WKScriptMessageHandler>> * _Nonnull scriptMessageHandlers;
-@property (nonatomic, readonly, copy) NSArray<id <WKScriptMessageHandlerWithReply>> * _Nonnull scriptMessageHandlersWithReply;
-@property (nonatomic) BOOL cachingEnabled;
-- (void)clearCache;
-- (void)clearCookies;
-@end
-
-@class WKNavigationResponse;
-@class WKNavigationAction;
-@class WKWebViewConfiguration;
-@class WKWindowFeatures;
-@class WKSecurityOrigin;
-/// This is the single delegate that you can implement to observe events in the web view.
-/// It’s a combination of <code>WKNavigationDelegate</code> and <code>WKUIDelegate</code>. Its functions behave the
-/// same way as the originals, but we cut down on what we expose to only the most important and make
-/// naming a bit more consistent.
-SWIFT_PROTOCOL("_TtP15KlarnaMobileSDK31KlarnaStandaloneWebViewDelegate_")
-@protocol KlarnaStandaloneWebViewDelegate <NSObject>
-@optional
-/// Asks the delegate for permission to navigate to new content after the response is known.
-/// Use this to allow or deny a request <em>after</em> the web view receives the response to the original
-/// URL request. The <code>navigationResponse</code> contains the details of the response, including the
-/// type of data it contains.
-/// warning:
-/// If this function is implemented, the handler needs to be called, even if only with <code>handler(.allow)</code>.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView decidePolicyFor:(WKNavigationResponse * _Nonnull)navigationResponse handler:(SWIFT_NOESCAPE void (^ _Nonnull)(WKNavigationResponsePolicy))handler;
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView decidePolicyFor:(WKNavigationAction * _Nonnull)navigationAction decisionHandler:(void (^ _Nonnull)(WKNavigationActionPolicy))decisionHandler;
-/// Invoked when a main frame navigation starts.
-/// The web view calls this method after it receives provisional approval to process a navigation
-/// request, but before it receives a response to that request.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView didStartProvisionalNavigation:(WKNavigation * _Nonnull)navigation;
-/// Invoked when a server redirect is received for the main frame.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView didReceiveRedirectForProvisionalNavigation:(WKNavigation * _Nonnull)navigation;
-/// Invoked when content starts arriving for the main frame.
-/// After the delegate’s <code>klarnaStandaloneWebView(_:decidePolicyFor...</code> method
-/// approves the response, the web view begins processing it. The web view calls this method
-/// immediately before it starts to update the main frame.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView didCommit:(WKNavigation * _Nonnull)navigation;
-/// Invoked when a main frame navigation completes.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView didFinish:(WKNavigation * _Nonnull)navigation;
-/// Invoked when an error occurs while starting to load data for the main frame.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView didFailProvisionalNavigation:(WKNavigation * _Nonnull)navigation withError:(NSError * _Nonnull)error;
-/// Invoked when an error occurs during a committed main frame navigation.
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView didFail:(WKNavigation * _Nonnull)navigation withError:(NSError * _Nonnull)error;
-/// Will be called when a navigation requesting a new tab or window occurs in the web view.
-/// You can either:
-/// <ul>
-///   <li>
-///     Return a new <code>WKWebView</code>, in which case content will be loaded there (for example if you have an internal browser with a WKWebView that you can use).
-///   </li>
-///   <li>
-///     Return <code>nil</code> and open the URL in <code>navigationAction.request</code> in the system browser - however session data might be lost.
-///   </li>
-///   <li>
-///     Return <code>nil</code> and the navigation will simply be blocked.
-///   </li>
-/// </ul>
-- (WKWebView * _Nullable)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView createWebViewWith:(WKWebViewConfiguration * _Nonnull)configuration forNavigation:(WKNavigationAction * _Nonnull)navigationAction withFeatures:(WKWindowFeatures * _Nonnull)windowFeatures SWIFT_WARN_UNUSED_RESULT;
-/// Determines whether a web resource, which the security origin object describes, can access the
-/// device’s microphone audio and camera video.
-/// warning:
-/// Default behavior if this function is not implemented is to call the handler with
-/// <code>.prompt</code> (i.e., to prompt the user).
-- (void)klarnaStandaloneWebView:(KlarnaStandaloneWebView * _Nonnull)webView requestMediaCapturePermissionFor:(WKSecurityOrigin * _Nonnull)origin initiatedByFrame:(WKFrameInfo * _Nonnull)frame ofType:(WKMediaCaptureType)type handler:(void (^ _Nonnull)(WKPermissionDecision))handler SWIFT_AVAILABILITY(ios,introduced=15.0);
-@end
-
-typedef SWIFT_ENUM(NSInteger, KlarnaWebViewOpeningBehavior, open) {
-  KlarnaWebViewOpeningBehaviorDelegate = 0,
-  KlarnaWebViewOpeningBehaviorIgnore = 1,
-  KlarnaWebViewOpeningBehaviorNavigate = 2,
-  KlarnaWebViewOpeningBehaviorSystemBrowser = 3,
-  KlarnaWebViewOpeningBehaviorInternalBrowser = 4,
-};
 
 #endif
 #if __has_attribute(external_source_symbol)

@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Kc7+wELBJxNO9akjL8+SR6B+/Xk=
+		j2qCIEif1WdfebTnyGGdb7avZaM=
 		</data>
 		<key>Modules/KlarnaNetworkPayment.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		PsjBCP4CNIgWZftyyEsthVpvmiY=
+		MgS2QySqx6dXh9jZiytPx3TrL14=
 		</data>
 		<key>Modules/KlarnaNetworkPayment.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/KlarnaNetworkPayment.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		bSVvKuY4TppWg+ztVKMzQqc9aEs=
+		7pLWJobZlUG8j0QSJeZoz3asRrM=
 		</data>
 		<key>Modules/KlarnaNetworkPayment.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		PsjBCP4CNIgWZftyyEsthVpvmiY=
+		MgS2QySqx6dXh9jZiytPx3TrL14=
 		</data>
 		<key>Modules/KlarnaNetworkPayment.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,11 +54,15 @@
 		</data>
 		<key>Modules/KlarnaNetworkPayment.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		q4dAbILx+mEa3rFwbipMe/Yw1hw=
+		vCGAttByEm2x5RhoXjCdEHm5L6I=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
 		WoCmOILwIOlcvMoFmOJD2GcQE9E=
+		</data>
+		<key>PrivacyInfo.xcprivacy</key>
+		<data>
+		2bSePD9Zg5tnQ2wdOJfCLfIssVE=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -81,7 +85,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YLnxAxbIIz3Q2jyE1PI+Rd/XEZYVOg54A0vQG+4o3hg=
+			Jpo7zZK5tVcbJoKjVKKpfwpSpxuQJY5SF/3xYTgVht0=
 			</data>
 		</dict>
 		<key>Modules/KlarnaNetworkPayment.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -109,14 +113,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wCJ898u4lg2etfiFzZ4kH7Dkgf+iLj7rQinx65miSYE=
+			vNE5dUNturGzqOJM08rTXjZioHagLfKtesWcdqhHnsc=
 			</data>
 		</dict>
 		<key>Modules/KlarnaNetworkPayment.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YLnxAxbIIz3Q2jyE1PI+Rd/XEZYVOg54A0vQG+4o3hg=
+			Jpo7zZK5tVcbJoKjVKKpfwpSpxuQJY5SF/3xYTgVht0=
 			</data>
 		</dict>
 		<key>Modules/KlarnaNetworkPayment.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -144,7 +148,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3zhZcVoXH6JfmxKeoi2Kp2lSwl3d6Lr2GJv/uX8YOfw=
+			1KU/OjdGb8GlLZHniFN4P47u5Y8ZNdAfAIEzLAFBgmY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -152,6 +156,13 @@
 			<key>hash2</key>
 			<data>
 			Rp197XRGxJvNM08qMczeU+AOCQ1JaPA56SN5SKQtTao=
+			</data>
+		</dict>
+		<key>PrivacyInfo.xcprivacy</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			i9jLiNpIipFm0xJuhZ6YfAZKqpnlqAOb4zRmUxJfXKI=
 			</data>
 		</dict>
 	</dict>

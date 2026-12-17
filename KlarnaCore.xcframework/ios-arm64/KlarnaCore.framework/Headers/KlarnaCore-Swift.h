@@ -434,34 +434,6 @@ SWIFT_PROTOCOL("_TtP10KlarnaCore15KlarnaComponent_")
 @property (nonatomic, readonly, copy) NSSet<NSString *> * _Nonnull products;
 @end
 
-/// This is an event that describes something that occurred internally within the SDK, which can be used
-/// to debug espcially complex problems.
-SWIFT_CLASS("_TtC10KlarnaCore16KlarnaDebugEvent")
-@interface KlarnaDebugEvent : NSObject
-@property (nonatomic, readonly, copy) NSString * _Nonnull debugDescription;
-- (nonnull instancetype)init SWIFT_UNAVAILABLE;
-+ (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
-@end
-
-/// Implement this interface to receive information about events internal to the SDK.
-/// This is not necessary in most cases. We might ask you to implement this and log the events somewhere
-/// if we identify an otherwise undebuggable problem in the SDK.
-/// warning:
-/// This method is called <em>a lot</em>. This means that you should <em>absolutely never</em> log events
-/// sent through this to the network. It’ll burn through your users’ data.
-SWIFT_PROTOCOL("_TtP10KlarnaCore24KlarnaDebugEventDelegate_")
-@protocol KlarnaDebugEventDelegate
-/// A given Klarna component has relayed an event to your delegate.
-- (void)klarnaComponent:(id <KlarnaComponent> _Nonnull)klarnaComponent relayedEvent:(KlarnaDebugEvent * _Nonnull)event;
-@end
-
-/// Type of debug event that is being logged.
-typedef SWIFT_ENUM(NSInteger, KlarnaDebugEventType, open) {
-  KlarnaDebugEventTypeLog = 0,
-  KlarnaDebugEventTypeNetwork = 1,
-  KlarnaDebugEventTypeMessage = 2,
-};
-
 /// Configures the “mode” that the SDK should run in.
 /// The environment determines the endpoints the SDK makes requests to, how it behaves (e.g., what kinds
 /// of validation are perfomed) as well as customizing other aspects of how it runs.
@@ -689,7 +661,8 @@ SWIFT_CLASS("_TtC10KlarnaCore18KlarnaProductEvent")
 @property (nonatomic, readonly, copy) NSString * _Nullable sessionId;
 /// Initializer available only for objc
 - (nullable instancetype)initWithAction:(NSString * _Nonnull)action products:(NSSet<NSString *> * _Nonnull)products params:(NSDictionary<NSString *, id <NSCoding>> * _Nonnull)params OBJC_DESIGNATED_INITIALIZER;
-/// Function available only for objc
+/// Returns the event parameters as an untyped dictionary with nested JSON objects and arrays
+/// unwrapped to <code>[String: Any]</code> and <code>[Any]</code>.
 - (NSDictionary<NSString *, id> * _Nullable)getParams SWIFT_WARN_UNUSED_RESULT;
 @property (nonatomic, readonly, copy) NSString * _Nonnull debugDescription;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;

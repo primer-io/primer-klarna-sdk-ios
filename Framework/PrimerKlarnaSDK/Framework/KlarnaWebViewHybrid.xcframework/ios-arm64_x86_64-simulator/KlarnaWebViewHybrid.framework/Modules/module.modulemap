@@ -1,0 +1,4 @@
+framework module KlarnaWebViewHybrid {
+  header "KlarnaWebViewHybrid-Swift.h"
+  requires objc
+}

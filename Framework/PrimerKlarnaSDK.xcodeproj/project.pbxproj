@@ -24,6 +24,8 @@
 		BA5276D72E83E7B800DE603B /* KlarnaNetworkMessaging.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = BA5276D22E83E7B800DE603B /* KlarnaNetworkMessaging.xcframework */; };
 		BA5276D82E83E7B800DE603B /* KlarnaNetworkPayment.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = BA5276D32E83E7B800DE603B /* KlarnaNetworkPayment.xcframework */; };
 		BA5276D92E83E7B800DE603B /* KlarnaPayments.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = BA5276D42E83E7B800DE603B /* KlarnaPayments.xcframework */; };
+		C1A2190A2F10000000DE603B /* KlarnaWebViewHybrid.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1A2190B2F10000000DE603B /* KlarnaWebViewHybrid.xcframework */; };
+		C1A2190C2F10000000DE603B /* KlarnaWebViewStandalone.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = C1A2190D2F10000000DE603B /* KlarnaWebViewStandalone.xcframework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -68,6 +70,8 @@
 		BA5276D22E83E7B800DE603B /* KlarnaNetworkMessaging.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = KlarnaNetworkMessaging.xcframework; sourceTree = "<group>"; };
 		BA5276D32E83E7B800DE603B /* KlarnaNetworkPayment.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = KlarnaNetworkPayment.xcframework; sourceTree = "<group>"; };
 		BA5276D42E83E7B800DE603B /* KlarnaPayments.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = KlarnaPayments.xcframework; sourceTree = "<group>"; };
+		C1A2190B2F10000000DE603B /* KlarnaWebViewHybrid.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = KlarnaWebViewHybrid.xcframework; sourceTree = "<group>"; };
+		C1A2190D2F10000000DE603B /* KlarnaWebViewStandalone.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = KlarnaWebViewStandalone.xcframework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -83,6 +87,8 @@
 				BA5276D72E83E7B800DE603B /* KlarnaNetworkMessaging.xcframework in Frameworks */,
 				BA5276D82E83E7B800DE603B /* KlarnaNetworkPayment.xcframework in Frameworks */,
 				BA5276D92E83E7B800DE603B /* KlarnaPayments.xcframework in Frameworks */,
+				C1A2190A2F10000000DE603B /* KlarnaWebViewHybrid.xcframework in Frameworks */,
+				C1A2190C2F10000000DE603B /* KlarnaWebViewStandalone.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -205,6 +211,8 @@
 				BA5276D22E83E7B800DE603B /* KlarnaNetworkMessaging.xcframework */,
 				BA5276D32E83E7B800DE603B /* KlarnaNetworkPayment.xcframework */,
 				BA5276D42E83E7B800DE603B /* KlarnaPayments.xcframework */,
+				C1A2190B2F10000000DE603B /* KlarnaWebViewHybrid.xcframework */,
+				C1A2190D2F10000000DE603B /* KlarnaWebViewStandalone.xcframework */,
 			);
 			path = Framework;
 			sourceTree = "<group>";

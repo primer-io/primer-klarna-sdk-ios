@@ -423,6 +423,44 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkMessaging",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkMessaging",
+        "declAttributes": [
+          "SPIAccessControl",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkMessaging"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkMessaging",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -626,7 +664,8 @@
             "declAttributes": [
               "Lazy",
               "SetterAccess",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "accessors": [
               {
@@ -656,7 +695,8 @@
         "mangledName": "$s22KlarnaNetworkMessaging0aC0C",
         "moduleName": "KlarnaNetworkMessaging",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "RawDocComment"
         ],
         "hasMissingDesignatedInitializers": true,
         "conformances": [
@@ -673,6 +713,266 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "KlarnaMessagingBadgeAlignment",
+        "printedName": "KlarnaMessagingBadgeAlignment",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "leading",
+            "printedName": "leading",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment.Type) -> KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaMessagingBadgeAlignment",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                    "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaMessagingBadgeAlignment",
+                        "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                        "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO7leadingyA2CmF",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14BadgeAlignmentO7leadingyA2CmF",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "trailing",
+            "printedName": "trailing",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment.Type) -> KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaMessagingBadgeAlignment",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                    "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaMessagingBadgeAlignment",
+                        "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                        "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO8trailingyA2CmF",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14BadgeAlignmentO8trailingyA2CmF",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "leadingOfText",
+            "printedName": "leadingOfText",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment.Type) -> KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaMessagingBadgeAlignment",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                    "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaMessagingBadgeAlignment",
+                        "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                        "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO13leadingOfTextyA2CmF",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14BadgeAlignmentO13leadingOfTextyA2CmF",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaMessagingBadgeAlignment",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                    "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO8rawValueACSgSS_tcfc",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14BadgeAlignmentO8rawValueACSgSS_tcfc",
+            "moduleName": "KlarnaNetworkMessaging",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO8rawValueSSvp",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14BadgeAlignmentO8rawValueSSvp",
+            "moduleName": "KlarnaNetworkMessaging",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO8rawValueSSvg",
+                "mangledName": "$s22KlarnaNetworkMessaging0aC14BadgeAlignmentO8rawValueSSvg",
+                "moduleName": "KlarnaNetworkMessaging",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO",
+        "mangledName": "$s22KlarnaNetworkMessaging0aC14BadgeAlignmentO",
+        "moduleName": "KlarnaNetworkMessaging",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
           }
         ]
       },
@@ -699,12 +999,12 @@
               {
                 "kind": "TypeFunc",
                 "name": "Function",
-                "printedName": "(KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration.Type) -> (Swift.Int, Swift.String, KlarnaCore.KlarnaTheme?) -> KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration",
+                "printedName": "(KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration.Type) -> (Swift.Int, Swift.String, KlarnaCore.KlarnaTheme?, KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle?) -> KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration",
                 "children": [
                   {
                     "kind": "TypeFunc",
                     "name": "Function",
-                    "printedName": "(Swift.Int, Swift.String, KlarnaCore.KlarnaTheme?) -> KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration",
+                    "printedName": "(Swift.Int, Swift.String, KlarnaCore.KlarnaTheme?, KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle?) -> KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration",
                     "children": [
                       {
                         "kind": "TypeNominal",
@@ -715,7 +1015,7 @@
                       {
                         "kind": "TypeNominal",
                         "name": "Tuple",
-                        "printedName": "(amount: Swift.Int, currency: Swift.String, theme: KlarnaCore.KlarnaTheme?)",
+                        "printedName": "(amount: Swift.Int, currency: Swift.String, theme: KlarnaCore.KlarnaTheme?, style: KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle?)",
                         "children": [
                           {
                             "kind": "TypeNominal",
@@ -742,6 +1042,20 @@
                               }
                             ],
                             "usr": "s:Sq"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Optional",
+                            "printedName": "KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle?",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "KlarnaMessagingPlacementStyle",
+                                "printedName": "KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle",
+                                "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV"
+                              }
+                            ],
+                            "usr": "s:Sq"
                           }
                         ]
                       }
@@ -764,9 +1078,12 @@
               }
             ],
             "declKind": "EnumElement",
-            "usr": "s:22KlarnaNetworkMessaging0aC22PlacementConfigurationO23creditPromotionAutoSizeyACSi_SS0A4Core0A5ThemeOSgtcACmF",
-            "mangledName": "$s22KlarnaNetworkMessaging0aC22PlacementConfigurationO23creditPromotionAutoSizeyACSi_SS0A4Core0A5ThemeOSgtcACmF",
-            "moduleName": "KlarnaNetworkMessaging"
+            "usr": "s:22KlarnaNetworkMessaging0aC22PlacementConfigurationO23creditPromotionAutoSizeyACSi_SS0A4Core0A5ThemeOSgAA0acD5StyleVSgtcACmF",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC22PlacementConfigurationO23creditPromotionAutoSizeyACSi_SS0A4Core0A5ThemeOSgAA0acD5StyleVSgtcACmF",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -776,12 +1093,12 @@
               {
                 "kind": "TypeFunc",
                 "name": "Function",
-                "printedName": "(KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration.Type) -> (Swift.Int, Swift.String, KlarnaCore.KlarnaTheme?) -> KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration",
+                "printedName": "(KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration.Type) -> (Swift.Int, Swift.String, KlarnaCore.KlarnaTheme?, KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle?) -> KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration",
                 "children": [
                   {
                     "kind": "TypeFunc",
                     "name": "Function",
-                    "printedName": "(Swift.Int, Swift.String, KlarnaCore.KlarnaTheme?) -> KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration",
+                    "printedName": "(Swift.Int, Swift.String, KlarnaCore.KlarnaTheme?, KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle?) -> KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration",
                     "children": [
                       {
                         "kind": "TypeNominal",
@@ -792,7 +1109,7 @@
                       {
                         "kind": "TypeNominal",
                         "name": "Tuple",
-                        "printedName": "(amount: Swift.Int, currency: Swift.String, theme: KlarnaCore.KlarnaTheme?)",
+                        "printedName": "(amount: Swift.Int, currency: Swift.String, theme: KlarnaCore.KlarnaTheme?, style: KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle?)",
                         "children": [
                           {
                             "kind": "TypeNominal",
@@ -819,6 +1136,20 @@
                               }
                             ],
                             "usr": "s:Sq"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Optional",
+                            "printedName": "KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle?",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "KlarnaMessagingPlacementStyle",
+                                "printedName": "KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle",
+                                "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV"
+                              }
+                            ],
+                            "usr": "s:Sq"
                           }
                         ]
                       }
@@ -841,9 +1172,12 @@
               }
             ],
             "declKind": "EnumElement",
-            "usr": "s:22KlarnaNetworkMessaging0aC22PlacementConfigurationO20creditPromotionBadgeyACSi_SS0A4Core0A5ThemeOSgtcACmF",
-            "mangledName": "$s22KlarnaNetworkMessaging0aC22PlacementConfigurationO20creditPromotionBadgeyACSi_SS0A4Core0A5ThemeOSgtcACmF",
-            "moduleName": "KlarnaNetworkMessaging"
+            "usr": "s:22KlarnaNetworkMessaging0aC22PlacementConfigurationO20creditPromotionBadgeyACSi_SS0A4Core0A5ThemeOSgAA0acD5StyleVSgtcACmF",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC22PlacementConfigurationO20creditPromotionBadgeyACSi_SS0A4Core0A5ThemeOSgAA0acD5StyleVSgtcACmF",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "RawDocComment"
+            ]
           },
           {
             "kind": "Var",
@@ -947,7 +1281,485 @@
         "mangledName": "$s22KlarnaNetworkMessaging0aC22PlacementConfigurationO",
         "moduleName": "KlarnaNetworkMessaging",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkMessaging",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "KlarnaMessagingPlacementStyle",
+        "printedName": "KlarnaMessagingPlacementStyle",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "textAlignment",
+            "printedName": "textAlignment",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaMessagingTextAlignment",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                    "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV13textAlignmentAA0ac4TextG0OSgvp",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV13textAlignmentAA0ac4TextG0OSgvp",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaMessagingTextAlignment",
+                        "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                        "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV13textAlignmentAA0ac4TextG0OSgvg",
+                "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV13textAlignmentAA0ac4TextG0OSgvg",
+                "moduleName": "KlarnaNetworkMessaging",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "badgeAlignment",
+            "printedName": "badgeAlignment",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaMessagingBadgeAlignment",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                    "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV14badgeAlignmentAA0ac5BadgeG0OSgvp",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV14badgeAlignmentAA0ac5BadgeG0OSgvp",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaMessagingBadgeAlignment",
+                        "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                        "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV14badgeAlignmentAA0ac5BadgeG0OSgvg",
+                "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV14badgeAlignmentAA0ac5BadgeG0OSgvg",
+                "moduleName": "KlarnaNetworkMessaging",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "font",
+            "printedName": "font",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIFont?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIFont",
+                    "printedName": "UIKit.UIFont",
+                    "usr": "c:objc(cs)UIFont"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV4fontSo6UIFontCSgvp",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV4fontSo6UIFontCSgvp",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIFont?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIFont",
+                        "printedName": "UIKit.UIFont",
+                        "usr": "c:objc(cs)UIFont"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV4fontSo6UIFontCSgvg",
+                "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV4fontSo6UIFontCSgvg",
+                "moduleName": "KlarnaNetworkMessaging",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "textColor",
+            "printedName": "textColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV9textColorSo7UIColorCSgvp",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV9textColorSo7UIColorCSgvp",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIColor?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIColor",
+                        "printedName": "UIKit.UIColor",
+                        "usr": "c:objc(cs)UIColor"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV9textColorSo7UIColorCSgvg",
+                "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV9textColorSo7UIColorCSgvg",
+                "moduleName": "KlarnaNetworkMessaging",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(textAlignment:badgeAlignment:font:textColor:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaMessagingPlacementStyle",
+                "printedName": "KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle",
+                "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaMessagingTextAlignment",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                    "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaMessagingBadgeAlignment",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment",
+                    "usr": "s:22KlarnaNetworkMessaging0aC14BadgeAlignmentO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIFont?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIFont",
+                    "printedName": "UIKit.UIFont",
+                    "usr": "c:objc(cs)UIFont"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV13textAlignment05badgeG04font0F5ColorAcA0ac4TextG0OSg_AA0ac5BadgeG0OSgSo6UIFontCSgSo7UIColorCSgtcfc",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV13textAlignment05badgeG04font0F5ColorAcA0ac4TextG0OSg_AA0ac5BadgeG0OSgSo6UIFontCSgSo7UIColorCSgtcfc",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV9hashValueSivp",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV9hashValueSivp",
+            "moduleName": "KlarnaNetworkMessaging",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV9hashValueSivg",
+                "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV9hashValueSivg",
+                "moduleName": "KlarnaNetworkMessaging",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV4hash4intoys6HasherVz_tF",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV4hash4intoys6HasherVz_tF",
+            "moduleName": "KlarnaNetworkMessaging",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaMessagingPlacementStyle",
+                "printedName": "KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle",
+                "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "KlarnaMessagingPlacementStyle",
+                "printedName": "KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle",
+                "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV2eeoiySbAC_ACtFZ",
+            "moduleName": "KlarnaNetworkMessaging",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:22KlarnaNetworkMessaging0aC14PlacementStyleV",
+        "mangledName": "$s22KlarnaNetworkMessaging0aC14PlacementStyleV",
+        "moduleName": "KlarnaNetworkMessaging",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
         ],
         "conformances": [
           {
@@ -1069,6 +1881,39 @@
             "declKind": "Func",
             "usr": "s:22KlarnaNetworkMessaging0aC13PlacementViewC6update13configurationyAA0acD13ConfigurationO_tF",
             "mangledName": "$s22KlarnaNetworkMessaging0aC13PlacementViewC6update13configurationyAA0acD13ConfigurationO_tF",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "SPIAccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "KLARNA"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "prepareForSizing",
+            "printedName": "prepareForSizing(width:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:22KlarnaNetworkMessaging0aC13PlacementViewC16prepareForSizing5widthy14CoreFoundation7CGFloatV_tF",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC13PlacementViewC16prepareForSizing5widthy12CoreGraphics7CGFloatV_tF",
             "moduleName": "KlarnaNetworkMessaging",
             "declAttributes": [
               "Preconcurrency",
@@ -1456,6 +2301,266 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "KlarnaMessagingTextAlignment",
+        "printedName": "KlarnaMessagingTextAlignment",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "leading",
+            "printedName": "leading",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(KlarnaNetworkMessaging.KlarnaMessagingTextAlignment.Type) -> KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaMessagingTextAlignment",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                    "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaMessagingTextAlignment",
+                        "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                        "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO7leadingyA2CmF",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC13TextAlignmentO7leadingyA2CmF",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "center",
+            "printedName": "center",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(KlarnaNetworkMessaging.KlarnaMessagingTextAlignment.Type) -> KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaMessagingTextAlignment",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                    "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaMessagingTextAlignment",
+                        "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                        "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO6centeryA2CmF",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC13TextAlignmentO6centeryA2CmF",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "trailing",
+            "printedName": "trailing",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(KlarnaNetworkMessaging.KlarnaMessagingTextAlignment.Type) -> KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaMessagingTextAlignment",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                    "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "KlarnaMessagingTextAlignment",
+                        "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                        "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO8trailingyA2CmF",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC13TextAlignmentO8trailingyA2CmF",
+            "moduleName": "KlarnaNetworkMessaging",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "KlarnaMessagingTextAlignment",
+                    "printedName": "KlarnaNetworkMessaging.KlarnaMessagingTextAlignment",
+                    "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO8rawValueACSgSS_tcfc",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC13TextAlignmentO8rawValueACSgSS_tcfc",
+            "moduleName": "KlarnaNetworkMessaging",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO8rawValueSSvp",
+            "mangledName": "$s22KlarnaNetworkMessaging0aC13TextAlignmentO8rawValueSSvp",
+            "moduleName": "KlarnaNetworkMessaging",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO8rawValueSSvg",
+                "mangledName": "$s22KlarnaNetworkMessaging0aC13TextAlignmentO8rawValueSSvg",
+                "moduleName": "KlarnaNetworkMessaging",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:22KlarnaNetworkMessaging0aC13TextAlignmentO",
+        "mangledName": "$s22KlarnaNetworkMessaging0aC13TextAlignmentO",
+        "moduleName": "KlarnaNetworkMessaging",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "KlarnaMessagingPrequalificationData",
         "printedName": "KlarnaMessagingPrequalificationData",
         "children": [
@@ -1578,7 +2683,8 @@
             "mangledName": "$s22KlarnaNetworkMessaging0aC20PrequalificationDataV6amount8currencyACs5Int64V_SStcfc",
             "moduleName": "KlarnaNetworkMessaging",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
           }
@@ -1771,7 +2877,8 @@
             "mangledName": "$s17KlarnaNetworkCore0A0C0aB9MessagingE9messagingAD0aD0Cvp",
             "moduleName": "KlarnaNetworkMessaging",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "isFromExtension": true,
             "accessors": [
@@ -2224,6 +3331,13 @@
       "value": "\"KLARNA_BADGE\""
     },
     {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Internal\/MessagingPlacementResolvedStyle.swift",
+      "kind": "IntegerLiteral",
+      "offset": 351,
+      "length": 2,
+      "value": "14"
+    },
+    {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Internal\/MessagingServiceAPI\/MessagingClientServiceImpl.swift",
       "kind": "StringLiteral",
       "offset": 268,
@@ -2351,73 +3465,87 @@
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1281,
+      "kind": "Array",
+      "offset": 1817,
       "length": 2,
-      "value": "15"
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1346,
-      "length": 5,
-      "value": "false"
+      "value": "[]"
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1645,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1709,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1982,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 2018,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 2472,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 2539,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2645,
+      "offset": 2264,
       "length": 2,
       "value": "72"
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2713,
+      "offset": 2276,
       "length": 2,
       "value": "30"
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2340,
+      "length": 7,
+      "value": "100000"
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2661,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2726,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3025,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3089,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3362,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3398,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3852,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkMessaging\/Sources\/Public\/KlarnaMessagingPlacementView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3919,
+      "length": 5,
+      "value": "false"
     }
   ]
 }

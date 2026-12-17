@@ -3451,6 +3451,46 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaCoreWebView",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaCoreWebView",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaCoreWebView",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaCoreWebView",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
         "kind": "TypeDecl",
         "name": "HandshakeControllerFactory",
         "printedName": "HandshakeControllerFactory",
@@ -9058,46 +9098,6 @@
       },
       {
         "kind": "Import",
-        "name": "KlarnaCore",
-        "printedName": "KlarnaCore",
-        "declKind": "Import",
-        "moduleName": "KlarnaCoreWebView",
-        "declAttributes": [
-          "SPIAccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "KlarnaCoreWebView",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "KlarnaCore",
-        "printedName": "KlarnaCore",
-        "declKind": "Import",
-        "moduleName": "KlarnaCoreWebView",
-        "declAttributes": [
-          "SPIAccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "KlarnaCoreWebView",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
         "name": "WebKit",
         "printedName": "WebKit",
         "declKind": "Import",
@@ -10020,30 +10020,6 @@
             "moduleName": "KlarnaCoreWebView",
             "declAttributes": [
               "AccessControl"
-            ],
-            "spi_group_names": [
-              "KLARNA"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "setKlarnaAppAvailability",
-            "printedName": "setKlarnaAppAvailability()",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:17KlarnaCoreWebView0cD7ManagerC03setA15AppAvailabilityyyF",
-            "mangledName": "$s17KlarnaCoreWebView0cD7ManagerC03setA15AppAvailabilityyyF",
-            "moduleName": "KlarnaCoreWebView",
-            "declAttributes": [
-              "AccessControl",
-              "RawDocComment"
             ],
             "spi_group_names": [
               "KLARNA"
@@ -10995,6 +10971,16 @@
         "moduleName": "KlarnaCoreWebView",
         "declAttributes": [
           "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaCoreWebView",
+        "declAttributes": [
+          "SPIAccessControl"
         ]
       },
       {
@@ -12578,7 +12564,8 @@
             "declAttributes": [
               "Preconcurrency",
               "Custom",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "spi_group_names": [
               "KLARNA"
@@ -13354,6 +13341,41 @@
           },
           {
             "kind": "Function",
+            "name": "webViewWebContentProcessDidTerminate",
+            "printedName": "webViewWebContentProcessDidTerminate(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@KlarnaCoreWebView@objc(cs)InternalWebView(im)webViewWebContentProcessDidTerminate:",
+            "mangledName": "$s17KlarnaCoreWebView08InternalcD0C03webdC26ContentProcessDidTerminateyySo05WKWebD0CF",
+            "moduleName": "KlarnaCoreWebView",
+            "objc_name": "webViewWebContentProcessDidTerminate:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "spi_group_names": [
+              "KLARNA"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "webView",
             "printedName": "webView(_:createWebViewWith:for:windowFeatures:)",
             "children": [
@@ -13952,6 +13974,39 @@
             "declKind": "Func",
             "usr": "s:17KlarnaCoreWebView08InternalcD8DelegateP08internalcD0_9didFinishyAA0ecD0C_So12WKNavigationCtF",
             "mangledName": "$s17KlarnaCoreWebView08InternalcD8DelegateP08internalcD0_9didFinishyAA0ecD0C_So12WKNavigationCtF",
+            "moduleName": "KlarnaCoreWebView",
+            "genericSig": "<τ_0_0 where τ_0_0 : KlarnaCoreWebView.InternalWebViewDelegate>",
+            "sugared_genericSig": "<Self where Self : KlarnaCoreWebView.InternalWebViewDelegate>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "KLARNA"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "internalWebViewWebContentProcessDidTerminate",
+            "printedName": "internalWebViewWebContentProcessDidTerminate(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "InternalWebView",
+                "printedName": "KlarnaCoreWebView.InternalWebView",
+                "usr": "c:@M@KlarnaCoreWebView@objc(cs)InternalWebView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17KlarnaCoreWebView08InternalcD8DelegateP08internalcdC26ContentProcessDidTerminateyyAA0ecD0CF",
+            "mangledName": "$s17KlarnaCoreWebView08InternalcD8DelegateP08internalcdC26ContentProcessDidTerminateyyAA0ecD0CF",
             "moduleName": "KlarnaCoreWebView",
             "genericSig": "<τ_0_0 where τ_0_0 : KlarnaCoreWebView.InternalWebViewDelegate>",
             "sugared_genericSig": "<Self where Self : KlarnaCoreWebView.InternalWebViewDelegate>",
@@ -14619,6 +14674,35 @@
             "declAttributes": [
               "RawDocComment"
             ],
+            "isFromExtension": true,
+            "spi_group_names": [
+              "KLARNA"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "internalWebViewWebContentProcessDidTerminate",
+            "printedName": "internalWebViewWebContentProcessDidTerminate(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "InternalWebView",
+                "printedName": "KlarnaCoreWebView.InternalWebView",
+                "usr": "c:@M@KlarnaCoreWebView@objc(cs)InternalWebView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:17KlarnaCoreWebView08InternalcD8DelegatePAAE08internalcdC26ContentProcessDidTerminateyyAA0ecD0CF",
+            "mangledName": "$s17KlarnaCoreWebView08InternalcD8DelegatePAAE08internalcdC26ContentProcessDidTerminateyyAA0ecD0CF",
+            "moduleName": "KlarnaCoreWebView",
+            "genericSig": "<τ_0_0 where τ_0_0 : KlarnaCoreWebView.InternalWebViewDelegate>",
+            "sugared_genericSig": "<Self where Self : KlarnaCoreWebView.InternalWebViewDelegate>",
             "isFromExtension": true,
             "spi_group_names": [
               "KLARNA"
@@ -17388,26 +17472,6 @@
         "moduleName": "KlarnaCoreWebView",
         "declAttributes": [
           "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "KlarnaCoreWebView",
-        "declAttributes": [
-          "RawDocComment"
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "KlarnaCore",
-        "printedName": "KlarnaCore",
-        "declKind": "Import",
-        "moduleName": "KlarnaCoreWebView",
-        "declAttributes": [
-          "SPIAccessControl"
         ]
       },
       {
@@ -24699,21 +24763,28 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/ExternalApp\/Action\/ExternalAppActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 770,
+      "offset": 781,
+      "length": 20,
+      "value": "\"universalLinksOnly\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/ExternalApp\/Action\/ExternalAppActionMessenger.swift",
+      "kind": "StringLiteral",
+      "offset": 827,
       "length": 9,
       "value": "\"success\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/ExternalApp\/Action\/ExternalAppActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 807,
+      "offset": 864,
       "length": 11,
       "value": "\"available\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/ExternalApp\/Action\/ExternalAppActionMessenger.swift",
       "kind": "StringLiteral",
-      "offset": 844,
+      "offset": 901,
       "length": 9,
       "value": "\"message\""
     },
@@ -24762,16 +24833,58 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/Handshake\/Analytics\/HandshakeEvents.swift",
       "kind": "StringLiteral",
-      "offset": 275,
-      "length": 16,
-      "value": "\"deviceDataSent\""
+      "offset": 270,
+      "length": 11,
+      "value": "\"handshake\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/Handshake\/Analytics\/HandshakeEvents.swift",
       "kind": "StringLiteral",
-      "offset": 359,
+      "offset": 348,
       "length": 23,
       "value": "\"klarnaAppDataRejected\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/Handshake\/Analytics\/HandshakePayload.swift",
+      "kind": "StringLiteral",
+      "offset": 287,
+      "length": 11,
+      "value": "\"handshake\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/Handshake\/HandshakeController.swift",
+      "kind": "StringLiteral",
+      "offset": 273,
+      "length": 10,
+      "value": "\"features\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/Handshake\/HandshakeController.swift",
+      "kind": "StringLiteral",
+      "offset": 316,
+      "length": 16,
+      "value": "\"productOptions\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/Handshake\/HandshakeController.swift",
+      "kind": "StringLiteral",
+      "offset": 368,
+      "length": 19,
+      "value": "\"merchantReturnURL\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/Handshake\/HandshakeController.swift",
+      "kind": "StringLiteral",
+      "offset": 411,
+      "length": 7,
+      "value": "\"theme\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/Handshake\/HandshakeController.swift",
+      "kind": "StringLiteral",
+      "offset": 469,
+      "length": 34,
+      "value": "\"authenticationBrowserRedirectUri\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/InternalBrowser\/Action\/InternalBrowserActionHandler.swift",
@@ -24912,6 +25025,13 @@
       "offset": 1217,
       "length": 10,
       "value": "\"merchant\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/MerchantEvent\/MerchantEventController.swift",
+      "kind": "StringLiteral",
+      "offset": 7265,
+      "length": 6,
+      "value": "\"body\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Core\/Feature\/MovingFullscreen\/Action\/MovingFullscreenActionMessenger.swift",
@@ -25243,13 +25363,6 @@
       "value": "\"applicationBackgrounded\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Analytics\/Event Names\/BlacklistedURLEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 332,
-      "length": 16,
-      "value": "\"blackListedURL\""
-    },
-    {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Analytics\/Event Names\/ComponentStatusEventName.swift",
       "kind": "StringLiteral",
       "offset": 229,
@@ -25320,20 +25433,6 @@
       "value": "\"messageQueueForwardedWebViewMessage\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Analytics\/Event Names\/ScriptEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 281,
-      "length": 24,
-      "value": "\"fetchInitScriptSuccess\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Analytics\/Event Names\/ScriptEventName.swift",
-      "kind": "StringLiteral",
-      "offset": 383,
-      "length": 33,
-      "value": "\"fetchMessageBridgeScriptSuccess\""
-    },
-    {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Analytics\/Event Names\/UnsecureURLEventName.swift",
       "kind": "StringLiteral",
       "offset": 297,
@@ -25371,42 +25470,49 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Analytics\/Event Names\/WebViewEventName.swift",
       "kind": "StringLiteral",
-      "offset": 361,
+      "offset": 362,
+      "length": 27,
+      "value": "\"addingAlreadyAddedWebView\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Analytics\/Event Names\/WebViewEventName.swift",
+      "kind": "StringLiteral",
+      "offset": 460,
       "length": 26,
       "value": "\"newPageWillLoadInWebView\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Analytics\/Event Names\/WebViewEventName.swift",
       "kind": "StringLiteral",
-      "offset": 457,
+      "offset": 556,
       "length": 25,
       "value": "\"newPageWillLoadRejected\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Analytics\/Event Names\/WebViewEventName.swift",
       "kind": "StringLiteral",
-      "offset": 547,
+      "offset": 646,
       "length": 20,
       "value": "\"loadURLIntoWebView\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Analytics\/Event Names\/WebViewEventName.swift",
       "kind": "StringLiteral",
-      "offset": 647,
+      "offset": 746,
       "length": 35,
       "value": "\"loadURLIntoInternalBrowserWebView\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Analytics\/Event Names\/WebViewEventName.swift",
       "kind": "StringLiteral",
-      "offset": 748,
+      "offset": 847,
       "length": 21,
       "value": "\"loadHTMLIntoWebView\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Analytics\/Event Names\/WebViewEventName.swift",
       "kind": "StringLiteral",
-      "offset": 841,
+      "offset": 940,
       "length": 27,
       "value": "\"commitNavigationInWebView\""
     },
@@ -25567,7 +25673,7 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Common\/WebViewManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 2004,
+      "offset": 1833,
       "length": 5,
       "value": "false"
     },
@@ -25595,7 +25701,7 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Extensions\/UIViewController+Extensions.swift",
       "kind": "FloatLiteral",
-      "offset": 957,
+      "offset": 988,
       "length": 3,
       "value": "2.0"
     },
@@ -25630,21 +25736,21 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Internal Web View\/InternalWebView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1242,
+      "offset": 1289,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Internal Web View\/InternalWebView.swift",
       "kind": "StringLiteral",
-      "offset": 1277,
+      "offset": 1324,
       "length": 13,
       "value": "\"contentSize\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Internal Web View\/InternalWebView.swift",
       "kind": "BooleanLiteral",
-      "offset": 4125,
+      "offset": 4172,
       "length": 5,
       "value": "false"
     },
@@ -25691,13 +25797,6 @@
       "value": "\"separate_fullscreen\""
     },
     {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Internal Web View\/Web View Options\/BlacklistedPayload.swift",
-      "kind": "StringLiteral",
-      "offset": 337,
-      "length": 13,
-      "value": "\"blacklisted\""
-    },
-    {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Message Handling\/MessageQueue.swift",
       "kind": "BooleanLiteral",
       "offset": 684,
@@ -25707,7 +25806,7 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/Message Handling\/MessageQueueController.swift",
       "kind": "BooleanLiteral",
-      "offset": 9380,
+      "offset": 9113,
       "length": 5,
       "value": "false"
     },
@@ -25773,6 +25872,13 @@
       "offset": 407,
       "length": 19,
       "value": "\"secure-mobile-sdk\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/NativeHandling\/NativeFunctions\/Controllers\/HandshakeFeaturesController.swift",
+      "kind": "StringLiteral",
+      "offset": 468,
+      "length": 35,
+      "value": "\"external-app-universal-links-only\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaCoreWebView\/Sources\/Internal\/Shared\/WebViewHandling\/WebViewBridgeMessage\/WebViewBridgeMessageAction.swift",

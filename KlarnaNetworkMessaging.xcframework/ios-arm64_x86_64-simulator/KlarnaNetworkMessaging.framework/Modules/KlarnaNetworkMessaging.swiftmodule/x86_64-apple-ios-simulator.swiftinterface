@@ -21,10 +21,36 @@ extension KlarnaNetworkCore.Klarna {
     get
   }
 }
+public enum KlarnaMessagingBadgeAlignment : Swift.String {
+  case leading
+  case trailing
+  case leadingOfText
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
 public enum KlarnaMessagingPlacementConfiguration : Swift.Hashable {
-  case creditPromotionAutoSize(amount: Swift.Int, currency: Swift.String, theme: KlarnaCore.KlarnaTheme?)
-  case creditPromotionBadge(amount: Swift.Int, currency: Swift.String, theme: KlarnaCore.KlarnaTheme?)
+  case creditPromotionAutoSize(amount: Swift.Int, currency: Swift.String, theme: KlarnaCore.KlarnaTheme?, style: KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle? = nil)
+  case creditPromotionBadge(amount: Swift.Int, currency: Swift.String, theme: KlarnaCore.KlarnaTheme?, style: KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle? = nil)
   public static func == (a: KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration, b: KlarnaNetworkMessaging.KlarnaMessagingPlacementConfiguration) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public struct KlarnaMessagingPlacementStyle : Swift.Hashable {
+  public let textAlignment: KlarnaNetworkMessaging.KlarnaMessagingTextAlignment?
+  public let badgeAlignment: KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment?
+  public let font: UIKit.UIFont?
+  public let textColor: UIKit.UIColor?
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init(textAlignment: KlarnaNetworkMessaging.KlarnaMessagingTextAlignment? = nil, badgeAlignment: KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment? = nil, font: UIKit.UIFont? = nil, textColor: UIKit.UIColor? = nil)
+  #endif
+  public static func == (a: KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle, b: KlarnaNetworkMessaging.KlarnaMessagingPlacementStyle) -> Swift.Bool
   public func hash(into hasher: inout Swift.Hasher)
   public var hashValue: Swift.Int {
     get
@@ -46,6 +72,18 @@ public enum KlarnaMessagingPlacementConfiguration : Swift.Hashable {
   @objc deinit
 }
 public typealias KlarnaMessagingPrequalificationCallback = (KlarnaNetworkCore.KlarnaResult<KlarnaNetworkMessaging.KlarnaMessagingPrequalificationResult>) -> Swift.Void
+public enum KlarnaMessagingTextAlignment : Swift.String {
+  case leading
+  case center
+  case trailing
+  #if compiler(>=5.3) && $NonescapableTypes
+  public init?(rawValue: Swift.String)
+  #endif
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
 public struct KlarnaMessagingPrequalificationData {
   public let amount: Swift.Int64
   public let currency: Swift.String
@@ -55,3 +93,9 @@ public enum KlarnaMessagingPrequalificationResult {
   case approved(expiresAt: Foundation.Date)
   case aborted
 }
+extension KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment : Swift.Equatable {}
+extension KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment : Swift.Hashable {}
+extension KlarnaNetworkMessaging.KlarnaMessagingBadgeAlignment : Swift.RawRepresentable {}
+extension KlarnaNetworkMessaging.KlarnaMessagingTextAlignment : Swift.Equatable {}
+extension KlarnaNetworkMessaging.KlarnaMessagingTextAlignment : Swift.Hashable {}
+extension KlarnaNetworkMessaging.KlarnaMessagingTextAlignment : Swift.RawRepresentable {}

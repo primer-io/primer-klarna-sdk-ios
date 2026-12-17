@@ -26,6 +26,16 @@
       },
       {
         "kind": "Import",
+        "name": "KlarnaNetworkCore",
+        "printedName": "KlarnaNetworkCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkIdentity",
+        "declAttributes": [
+          "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -42,6 +52,27 @@
         "moduleName": "KlarnaNetworkIdentity",
         "declAttributes": [
           "SPIAccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkIdentity",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "KlarnaCore",
+        "printedName": "KlarnaCore",
+        "declKind": "Import",
+        "moduleName": "KlarnaNetworkIdentity",
+        "declAttributes": [
+          "SPIAccessControl",
+          "RawDocComment"
         ]
       },
       {
@@ -641,44 +672,65 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/Analytics\/KlarnaIdentityEventLogger.swift",
       "kind": "StringLiteral",
-      "offset": 265,
+      "offset": 308,
+      "length": 33,
+      "value": "\"identitySignInAlreadyInProgress\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/Analytics\/KlarnaIdentityEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 431,
+      "length": 40,
+      "value": "\"identitySignInRedirectUrlNotConfigured\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/Analytics\/KlarnaIdentityEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 548,
+      "length": 35,
+      "value": "\"identitySignInInvalidAppReturnUrl\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/Analytics\/KlarnaIdentityEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 677,
+      "length": 43,
+      "value": "\"identitySignInAppReturnUrlFallbackSkipped\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/Analytics\/KlarnaIdentityEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 784,
+      "length": 23,
+      "value": "\"identitySignInStarted\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/Analytics\/KlarnaIdentityEventLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 873,
       "length": 25,
-      "value": "\"signInAlreadyInProgress\""
+      "value": "\"identitySignInSucceeded\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/Analytics\/KlarnaIdentityEventLogger.swift",
       "kind": "StringLiteral",
-      "offset": 377,
-      "length": 32,
-      "value": "\"signInRedirectUrlNotConfigured\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/Analytics\/KlarnaIdentityEventLogger.swift",
-      "kind": "StringLiteral",
-      "offset": 470,
-      "length": 15,
-      "value": "\"signInStarted\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/Analytics\/KlarnaIdentityEventLogger.swift",
-      "kind": "StringLiteral",
-      "offset": 547,
-      "length": 17,
-      "value": "\"signInSucceeded\""
-    },
-    {
-      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/Analytics\/KlarnaIdentityEventLogger.swift",
-      "kind": "StringLiteral",
-      "offset": 623,
-      "length": 14,
-      "value": "\"signInFailed\""
+      "offset": 961,
+      "length": 22,
+      "value": "\"identitySignInFailed\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/Analytics\/Payload\/IdentitySignInDataPayload.swift",
       "kind": "StringLiteral",
-      "offset": 271,
+      "offset": 357,
       "length": 16,
       "value": "\"identitySignIn\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/Controller\/IdentityControllerImpl.swift",
+      "kind": "StringLiteral",
+      "offset": 16025,
+      "length": 27,
+      "value": "\"Sign-in operation failed.\""
     },
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Internal\/IdentityConstants.swift",
@@ -746,7 +798,14 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Public\/Models\/KlarnaIdentityErrorName.swift",
       "kind": "StringLiteral",
-      "offset": 366,
+      "offset": 362,
+      "length": 32,
+      "value": "\"SIGN_IN_INVALID_APP_RETURN_URL\""
+    },
+    {
+      "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkIdentity\/Sources\/Public\/Models\/KlarnaIdentityErrorName.swift",
+      "kind": "StringLiteral",
+      "offset": 436,
       "length": 29,
       "value": "\"SIGN_IN_ALREADY_IN_PROGRESS\""
     }

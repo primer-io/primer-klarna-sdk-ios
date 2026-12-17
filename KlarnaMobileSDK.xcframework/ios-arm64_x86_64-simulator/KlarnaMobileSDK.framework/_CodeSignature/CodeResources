@@ -10,15 +10,15 @@
 		</data>
 		<key>Headers/KlarnaMobileSDK-Swift.h</key>
 		<data>
-		U/NC5OJHbQOP9oHDthh6L+3Bmmo=
+		3w4uZmWSwy33LqN880C4BLauMrg=
 		</data>
 		<key>Headers/KlarnaMobileSDK.h</key>
 		<data>
-		ioqUo6If6dWyFGlzyGzgr56vRKI=
+		ofuVLWyM9ei8V5OC2h/CSiXG4+Q=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		1EYze5/7C/eJOtnMKo7vDvRWlec=
+		ldplUNjJKJ0XCwpfBV0K9iLjpaE=
 		</data>
 		<key>KlarnaHeadline-Bold.ttf</key>
 		<data>
@@ -30,43 +30,43 @@
 		</data>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		1OeRcid5ASFu3x5vPu0R+W1bMGc=
+		rLzUq6OIYPcS5CzOtGW005mSCN0=
 		</data>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		XNH+ZMXQZ7eLQqGPCwOcjvcu9/Y=
+		GZhiDJuS6Wgsyc2bdFJCSgVJY5A=
 		</data>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ernMdSo89/syDOvu1wnr9B68b9o=
+		ixT7J2R1BL4mXCvqs6+EYaQbWfI=
 		</data>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		PITYAnj6hIkskSZVDHGhKC4yPM4=
+		KSRLFY3umOIn+213a4bVy8Gs7qU=
 		</data>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		MMHR73Dr9NG4S2PXWMLH76e/hto=
+		qgNIBnjSbOTj1VTU458moUgP1v0=
 		</data>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		1OeRcid5ASFu3x5vPu0R+W1bMGc=
+		rLzUq6OIYPcS5CzOtGW005mSCN0=
 		</data>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		o9E0n+/0BAKBFvpsisjOvRWh8s0=
+		ME8mQhFd2M2N7rqcdwXCebsKJRs=
 		</data>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		xkJvtgzqliF1NfDqisQDPbUJG74=
+		AUuDSIWUgO98TtHgfTzIgIH/HOI=
 		</data>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		P/zwr55FcFDflsOttaCEABxTS7U=
+		tr8oAtTKf+Y57leIc/omiLk5Bmo=
 		</data>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		MRsPAurEQoHJo4eLCbnxleH2XhY=
+		jB4IzxfywWg48o7c7MtuS/5eriE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -75,10 +75,6 @@
 		<key>PostPurchaseWrapper.html</key>
 		<data>
 		7fGRnuOfbugNxQRMWNx+gnMef1s=
-		</data>
-		<key>PrivacyInfo.xcprivacy</key>
-		<data>
-		xLb+nhUjMVs4T0Wy2MdRegJZ7VU=
 		</data>
 		<key>PrivateHeaders/KlarnaMobileSDKPostfix.h</key>
 		<data>
@@ -102,22 +98,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			U/NC5OJHbQOP9oHDthh6L+3Bmmo=
+			3w4uZmWSwy33LqN880C4BLauMrg=
 			</data>
 			<key>hash2</key>
 			<data>
-			sqpj7BlVadGtXaXvU90bIF9OeMIbeY8ltSWbHeZkfjo=
+			8sOaCbEZqHuhVE4ZhT9Uw8tMiZwgXFC5T7SYwCjBmvU=
 			</data>
 		</dict>
 		<key>Headers/KlarnaMobileSDK.h</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			ioqUo6If6dWyFGlzyGzgr56vRKI=
+			ofuVLWyM9ei8V5OC2h/CSiXG4+Q=
 			</data>
 			<key>hash2</key>
 			<data>
-			cSP8xV1c23s6LnjQKZI5ERRvKHe6phOF/0mmFQ5aNjc=
+			MiPp4z+GOT8JAZibWtArgIn17IEMMiLdLbTwDBlQ+Ek=
 			</data>
 		</dict>
 		<key>KlarnaHeadline-Bold.ttf</key>
@@ -146,110 +142,110 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			1OeRcid5ASFu3x5vPu0R+W1bMGc=
+			rLzUq6OIYPcS5CzOtGW005mSCN0=
 			</data>
 			<key>hash2</key>
 			<data>
-			yVkk40EKgKLfYpm9Zws8eTmpTNs7n0XINhjInTlPVSY=
+			BXC1XqPHKkQ3a8ilDNJmDDrRfJmfTuxbp7p+NUxN3j0=
 			</data>
 		</dict>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			XNH+ZMXQZ7eLQqGPCwOcjvcu9/Y=
+			GZhiDJuS6Wgsyc2bdFJCSgVJY5A=
 			</data>
 			<key>hash2</key>
 			<data>
-			1Vk7XVJ6Ia30noRqqWCYbXIQJE7zbqnbDRV0k7B3vQg=
+			YvArfkx24mtJDzs226lPEub6imVMEnp2jv9fex9jVMw=
 			</data>
 		</dict>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			ernMdSo89/syDOvu1wnr9B68b9o=
+			ixT7J2R1BL4mXCvqs6+EYaQbWfI=
 			</data>
 			<key>hash2</key>
 			<data>
-			kbv4MpYFs9KZgpMXZvlfXKTuovPd1iFPhoo+NBbmXLo=
+			+F7NXmhDElZK4Zx2wQygp07n/i/lBQogUDMqdXr7jX4=
 			</data>
 		</dict>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			PITYAnj6hIkskSZVDHGhKC4yPM4=
+			KSRLFY3umOIn+213a4bVy8Gs7qU=
 			</data>
 			<key>hash2</key>
 			<data>
-			/DCWbOb7aml/7a1Yc415IftKoabM4tvH4AMNydcaDc0=
+			sy1W1SK69iLsV60+CcTF138efjqqRqHBFcC12jDvG+w=
 			</data>
 		</dict>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			MMHR73Dr9NG4S2PXWMLH76e/hto=
+			qgNIBnjSbOTj1VTU458moUgP1v0=
 			</data>
 			<key>hash2</key>
 			<data>
-			EOOLwgzF3uNcSPdpXNkZV4QuQ0uPu4ZYmIjY7yZHswY=
+			w0T5aE0Oc/kYk4ENQ/G4a/uK2IOzyF/crbwp3XDy0Sc=
 			</data>
 		</dict>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			1OeRcid5ASFu3x5vPu0R+W1bMGc=
+			rLzUq6OIYPcS5CzOtGW005mSCN0=
 			</data>
 			<key>hash2</key>
 			<data>
-			yVkk40EKgKLfYpm9Zws8eTmpTNs7n0XINhjInTlPVSY=
+			BXC1XqPHKkQ3a8ilDNJmDDrRfJmfTuxbp7p+NUxN3j0=
 			</data>
 		</dict>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			o9E0n+/0BAKBFvpsisjOvRWh8s0=
+			ME8mQhFd2M2N7rqcdwXCebsKJRs=
 			</data>
 			<key>hash2</key>
 			<data>
-			xKO8ilV95X9kIurdHMQz34sYIP+6pl5fTgsfWOe8wnM=
+			JeIPHqr/htnBN3y0gclucv+3cQL4T5URpa2NUrnFlPc=
 			</data>
 		</dict>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			xkJvtgzqliF1NfDqisQDPbUJG74=
+			AUuDSIWUgO98TtHgfTzIgIH/HOI=
 			</data>
 			<key>hash2</key>
 			<data>
-			NpzKLCZSDRXfI0WaUtpIFYhEZ87poHiN0ZE0bVY03jc=
+			P0vU3UOg7nXcgG2wQog3K6wdlqZ47789rTfe16utro8=
 			</data>
 		</dict>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			P/zwr55FcFDflsOttaCEABxTS7U=
+			tr8oAtTKf+Y57leIc/omiLk5Bmo=
 			</data>
 			<key>hash2</key>
 			<data>
-			UOO7rOoWeMJM5imlKYhd9QSY6tnKPEfvsXlxApHBFSM=
+			3yWCSwB6ihZCS3IFRhs4Q3EHyotDppSQzz+p1EZ0VYM=
 			</data>
 		</dict>
 		<key>Modules/KlarnaMobileSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			MRsPAurEQoHJo4eLCbnxleH2XhY=
+			jB4IzxfywWg48o7c7MtuS/5eriE=
 			</data>
 			<key>hash2</key>
 			<data>
-			Pj/iM9cQfCVVjDIKya+jh256Yjhmv/9SA0zTeWKQEvU=
+			iF5UreS6zKVnYTsvcr7OMvPTR9g0TXn/7UL1f6VP89Y=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -272,17 +268,6 @@
 			<key>hash2</key>
 			<data>
 			y+e64q1TxoAnVtjeIzIyJ68SzdLrEo3V57nPkb2M7Rs=
-			</data>
-		</dict>
-		<key>PrivacyInfo.xcprivacy</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			xLb+nhUjMVs4T0Wy2MdRegJZ7VU=
-			</data>
-			<key>hash2</key>
-			<data>
-			cR4HufEywVHFFESbUcXR6Xgfe39IPW4sjQYtWEFmE/o=
 			</data>
 		</dict>
 		<key>PrivateHeaders/KlarnaMobileSDKPostfix.h</key>

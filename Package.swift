@@ -17,7 +17,9 @@ let package = Package(
                 "KlarnaNetworkIdentityFramework",
                 "KlarnaNetworkMessagingFramework",
                 "KlarnaNetworkPaymentFramework",
-                "KlarnaPaymentsFramework"
+                "KlarnaPaymentsFramework",
+                "KlarnaWebViewHybridFramework",
+                "KlarnaWebViewStandaloneFramework"
             ]
         )
     ],
@@ -57,6 +59,14 @@ let package = Package(
         .binaryTarget(
             name: "KlarnaPaymentsFramework",
             path: "./KlarnaPayments.xcframework"
+        ),
+        .binaryTarget(
+            name: "KlarnaWebViewHybridFramework",
+            path: "./KlarnaWebViewHybrid.xcframework"
+        ),
+        .binaryTarget(
+            name: "KlarnaWebViewStandaloneFramework",
+            path: "./KlarnaWebViewStandalone.xcframework"
         )
     ]
 )

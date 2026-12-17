@@ -17734,7 +17734,7 @@
     {
       "filePath": "\/Users\/ec2-user\/workspace\/klarna-mobile-sdk\/klarna-mobile-sdk_sdk-ios\/KlarnaNetworkPayment\/Sources\/Internal\/Repository\/PaymentRequestRepositoryImpl.swift",
       "kind": "StringLiteral",
-      "offset": 438,
+      "offset": 392,
       "length": 12,
       "value": "\"MOBILE_SDK\""
     },

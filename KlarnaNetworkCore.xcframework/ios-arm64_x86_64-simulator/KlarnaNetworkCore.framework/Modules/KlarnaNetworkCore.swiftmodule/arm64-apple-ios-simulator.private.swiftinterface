@@ -17,16 +17,6 @@ import _SwiftConcurrencyShims
     @_spi(KLARNA) get
   }
 }
-@_spi(KLARNA) public struct ApiResponsePayload : KlarnaCore.AnalyticsPayload {
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public init(code: Swift.String?, correlationId: Swift.String?)
-  #endif
-  @_spi(KLARNA) public let identifier: Swift.String
-  @_spi(KLARNA) public func payload() -> [Swift.String : Swift.String]
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public static func create(networkResponse: KlarnaCore.NetworkResponse?) -> KlarnaNetworkCore.ApiResponsePayload
-  #endif
-}
 @_spi(KLARNA) public protocol AssociatedInstanceManager {
   @_spi(KLARNA) func putInstance<T>(name: Swift.String, instance: T) where T : AnyObject
   #if compiler(>=5.3) && $NonescapableTypes
@@ -124,11 +114,6 @@ import _SwiftConcurrencyShims
   #endif
   @_spi(KLARNA) public func fetchPrequalificationResult(completion: @escaping KlarnaNetworkCore.KlarnaPrequalResultCallback)
   @_spi(KLARNA) @objc deinit
-}
-@_spi(KLARNA) extension KlarnaNetworkCore.KlarnaSessionManagerImpl : KlarnaCore.HeaderInterceptorDelegate {
-  #if compiler(>=5.3) && $NonescapableTypes
-  @_spi(KLARNA) public func headerValue(for headerKey: Swift.String) -> Swift.String?
-  #endif
 }
 public struct KlarnaAddress : Swift.Sendable, Swift.Equatable {
   public let city: Swift.String?

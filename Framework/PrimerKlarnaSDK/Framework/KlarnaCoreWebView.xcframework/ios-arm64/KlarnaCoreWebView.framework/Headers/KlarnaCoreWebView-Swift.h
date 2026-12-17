@@ -373,6 +373,7 @@ SWIFT_CLASS("_TtC17KlarnaCoreWebView15InternalWebView")
 - (void)webView:(WKWebView * _Nonnull)webView didFinishNavigation:(WKNavigation * _Null_unspecified)navigation;
 - (void)webView:(WKWebView * _Nonnull)webView didFailNavigation:(WKNavigation * _Null_unspecified)navigation withError:(NSError * _Nonnull)error;
 - (void)webView:(WKWebView * _Nonnull)webView didFailProvisionalNavigation:(WKNavigation * _Null_unspecified)navigation withError:(NSError * _Nonnull)error;
+- (void)webViewWebContentProcessDidTerminate:(WKWebView * _Nonnull)webView;
 @end
 
 #endif

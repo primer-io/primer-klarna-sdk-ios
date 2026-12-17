@@ -61,7 +61,9 @@ extension Swift.String {
   public static let klarnaSignInUserTappedButton: Swift.String
   public static let klarnaSignInAuth: Swift.String
   public static let klarnaSignInUserCancelled: Swift.String
+  @available(*, deprecated, message: "No longer delivered. Use `merchantEvent`.")
   public static let klarnaMerchantEvent: Swift.String
+  public static let merchantEvent: Swift.String
 }
 public typealias KlarnaEventParamKey = Swift.String
 extension Swift.String {
@@ -76,9 +78,6 @@ extension Swift.String {
 @objc public protocol KlarnaEventListener {
   @objc func klarnaComponent(_ view: any KlarnaCore.KlarnaComponent, didReceiveEvent event: Swift.String, params: [Swift.String : Any])
   @objc func klarnaComponent(_ view: any KlarnaCore.KlarnaComponent, didReceiveError error: KlarnaCore.KlarnaMobileSDKError)
-}
-@objc public protocol KlarnaDebugEventDelegate {
-  @objc func klarnaComponent(_ klarnaComponent: any KlarnaCore.KlarnaComponent, relayedEvent event: KlarnaCore.KlarnaDebugEvent)
 }
 @objc public protocol KlarnaEventHandler {
   @objc func klarnaComponent(_ klarnaComponent: any KlarnaCore.KlarnaComponent, dispatchedEvent event: KlarnaCore.KlarnaProductEvent)
@@ -154,30 +153,6 @@ public typealias KlarnaMobileSDKError = KlarnaCore.KlarnaError
   public var rawValue: Swift.Int {
     get
   }
-}
-@objc public enum KlarnaDebugEventType : Swift.Int {
-  case log = 0
-  case network = 1
-  case message = 2
-  public var stringValue: Swift.String {
-    get
-  }
-  #if compiler(>=5.3) && $NonescapableTypes
-  public init?(rawValue: Swift.Int)
-  #endif
-  public typealias RawValue = Swift.Int
-  public var rawValue: Swift.Int {
-    get
-  }
-}
-@objc public class KlarnaDebugEvent : ObjectiveC.NSObject {
-  final public let type: KlarnaCore.KlarnaDebugEventType
-  final public let title: Swift.String
-  final public let content: Swift.String
-  @objc override dynamic public var debugDescription: Swift.String {
-    @objc get
-  }
-  @objc deinit
 }
 @objc public class KlarnaEnvironment : ObjectiveC.NSObject, Swift.RawRepresentable {
   public var rawValue: Swift.Int
@@ -293,7 +268,6 @@ extension Swift.Set where Element == Swift.String {
   @objc public init?(action: KlarnaCore.KlarnaEventName, products: KlarnaCore.KlarnaProducts, params: [KlarnaCore.KlarnaEventParamKey : any Foundation.NSCoding] = [:])
   #endif
   #if compiler(>=5.3) && $NonescapableTypes
-  @available(swift, obsoleted: 1.0)
   @objc public func getParams() -> [KlarnaCore.KlarnaEventParamKey : Any]?
   #endif
   @objc override dynamic public var debugDescription: Swift.String {
@@ -506,9 +480,6 @@ extension KlarnaCore.KlarnaButtonStyle : Swift.RawRepresentable {}
 extension KlarnaCore.KlarnaButtonTheme : Swift.Equatable {}
 extension KlarnaCore.KlarnaButtonTheme : Swift.Hashable {}
 extension KlarnaCore.KlarnaButtonTheme : Swift.RawRepresentable {}
-extension KlarnaCore.KlarnaDebugEventType : Swift.Equatable {}
-extension KlarnaCore.KlarnaDebugEventType : Swift.Hashable {}
-extension KlarnaCore.KlarnaDebugEventType : Swift.RawRepresentable {}
 extension KlarnaCore.KlarnaLoggingLevel : Swift.Equatable {}
 extension KlarnaCore.KlarnaLoggingLevel : Swift.Hashable {}
 extension KlarnaCore.KlarnaLoggingLevel : Swift.RawRepresentable {}

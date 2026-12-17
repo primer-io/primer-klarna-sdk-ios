@@ -1,16 +1,16 @@
 {
     "meta": {
-        "version": "v2.9.4-cccc035aa61",
-        "updated": "2026-08-26T14:47:27.839Z",
+        "version": "v2.10.3-07d99be7ab6",
+        "updated": "2026-11-20T15:27:14.022Z",
         "schema": "v2"
     },
     "config": {
         "sdkVersions": {
             "android": {
-                "versionName": "2.13.2"
+                "versionName": "2.16.1"
             },
             "ios": {
-                "versionName": "2.13.2"
+                "versionName": "2.17.0"
             }
         },
         "assets": [
@@ -142,7 +142,7 @@
                         "endpoint": {
                             "scheme": "https",
                             "host": "js.klarna.com",
-                            "path": "/express-button/c2a1bfb/fullscreen.html"
+                            "path": "/express-button/3e003c4/fullscreen.html"
                         }
                     },
                     {
@@ -161,7 +161,7 @@
                         "endpoint": {
                             "scheme": "https",
                             "host": "js.playground.klarna.com",
-                            "path": "/express-button/c2a1bfb/fullscreen.html"
+                            "path": "/express-button/3e003c4/fullscreen.html"
                         }
                     },
                     {
@@ -180,7 +180,7 @@
                         "endpoint": {
                             "scheme": "https",
                             "host": "s3.int.klarna.net",
-                            "path": "/instant-shopping/express-button/b6a36ed/fullscreen.html"
+                            "path": "/instant-shopping/express-button/v1/fullscreen.html"
                         }
                     }
                 ]
@@ -1081,6 +1081,9 @@
                     "^https://eu\\.playground\\.klarnaevt\\.com([/?#].*)?$",
                     "^https://frontend-event-router-eu\\.staging\\.c2c\\.klarna\\.net([/?#].*)?$",
                     "^https://eu\\.klarnaevt\\.com([/?#].*)?$",
+                    "^https://evt-na\\.playground\\.klarnaservices\\.com([/?#].*)?$",
+                    "^https://evt-na\\.klarnaservices\\.com([/?#].*)?$",
+                    "^https://evt-eu\\.klarnaservices\\.com([/?#].*)?$",
                     "^https://js\\.playground\\.klarna\\.com([/?#].*)?$",
                     "^https://s3\\.int\\.klarna\\.net([/?#].*)?$",
                     "^https://x\\.nonprod\\.us1\\.js\\.klarna\\.net([/?#].*)?$",
@@ -1439,6 +1442,46 @@
                 },
                 "override": {
                     "authenticationBrowserDisabled": true
+                }
+            },
+            {
+                "condition": {
+                    "app": [
+                        {
+                            "packageName": "com.nike.omega",
+                            "os": "android"
+                        },
+                        {
+                            "packageName": "fr.vinted",
+                            "os": "android"
+                        }
+                    ],
+                    "sdk": [
+                        {
+                            "os": "android",
+                            "version": {
+                                "lte": "2.14.1"
+                            }
+                        }
+                    ]
+                },
+                "override": {
+                    "authenticationBrowserDisabled": true
+                }
+            },
+            {
+                "condition": {
+                    "os": [
+                        {
+                            "name": "ios"
+                        },
+                        {
+                            "name": "android"
+                        }
+                    ]
+                },
+                "override": {
+                    "directFrameMessagingDisabled": true
                 }
             }
         ],

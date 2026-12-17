@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/PrimerKlarnaSDK-Swift.h</key>
 		<data>
-		UJW0Kuap4v7EwKpDoKUilaxYP9c=
+		o16CmZMbSMNIfjz689wCG8IvHdI=
 		</data>
 		<key>Headers/PrimerKlarnaSDK.h</key>
 		<data>
@@ -14,51 +14,51 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		2MTkmWlg75zqsYHAXsQC6bP8g18=
+		8cJY7v0NhWbIBtIGG9q4WXRI5is=
 		</data>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		0BPaWfJLK/JuUHatH9M24lTq+No=
+		sMYsUgurEAZ1FOdkNtWfjIjqTFs=
 		</data>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		yHBPrASdTXZcEmgmeQp77iYo+hI=
+		LpFlwvJyuLAQGf/krsn8hCCXbP0=
 		</data>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		kc7mCgVFa87KQCyIUtk3ytwJFiE=
+		CgEKAay8LFV8tC2jSNBg30Q2uqk=
 		</data>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		yHBPrASdTXZcEmgmeQp77iYo+hI=
+		LpFlwvJyuLAQGf/krsn8hCCXbP0=
 		</data>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		rOOgE3h3GOvVFsNk6hGy+rpC4gg=
+		4EnRaCuOiN7GA6P7hN3tfaUHMN8=
 		</data>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		0BPaWfJLK/JuUHatH9M24lTq+No=
+		sMYsUgurEAZ1FOdkNtWfjIjqTFs=
 		</data>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		KqzsP2vkw80bh0p94NBeddnT4RQ=
+		y7vlEQP+UiHdjWD0tiqXdKVjAiM=
 		</data>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		Si9+Ag88Xkls+uwRGKhjPqWhXq8=
+		Vyp48nyNJ1NvZpa2Y8pdUQ6JCPc=
 		</data>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		KqzsP2vkw80bh0p94NBeddnT4RQ=
+		y7vlEQP+UiHdjWD0tiqXdKVjAiM=
 		</data>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		yAU6j7bJx1korfp5s5LEmrJ3hq4=
+		YEHoAOMsTQqwbWL4+p6hDuMd0NE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		liRA15c1/tJV+qmfZpmmEta/Cp8=
+		8RjZ6q27qEena5cmK2kwraRbKC8=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -67,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0AcIG3wzx6vp0yABVwJZ7Q/n1v8vqgrP/L3X3f1OKRU=
+			hOTtRZ8nEUprXHPFOXxQmambCKz3VZWAbbKG+1t4Bl8=
 			</data>
 		</dict>
 		<key>Headers/PrimerKlarnaSDK.h</key>
@@ -81,77 +81,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qqzgaWI7wgy1/Ig282YMUp+F+cmpLxoFFGMKtCHkWwc=
+			7f1lXUkjiDkKgPD5qyU3fmiMVJgHykeESBBhyk+jX/s=
 			</data>
 		</dict>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9kuUXz5+zHVUAmYUCcwAGvpf4lx0buyzFq+SPKQLcqU=
+			F122gIHSg+0vRN7CIZ/uvBm3d92vMDTu+vVLJfGMmPc=
 			</data>
 		</dict>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BbGbj5aRwxZNtBc+OVxmvyUDunrmfmLZhlaKOAyuILI=
+			jtNfrCREvBVfrUgAM2G38IV83bxXQgqxLbri2nMzkP0=
 			</data>
 		</dict>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9kuUXz5+zHVUAmYUCcwAGvpf4lx0buyzFq+SPKQLcqU=
+			F122gIHSg+0vRN7CIZ/uvBm3d92vMDTu+vVLJfGMmPc=
 			</data>
 		</dict>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/3btSSXqxsjKu1VRnTdmoWAxxNvY6OLjwa43nIpjDUA=
+			eZj/jtE7z2BxjGporF6KoBcSAg4R/w90PNF2gSWWS3c=
 			</data>
 		</dict>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qqzgaWI7wgy1/Ig282YMUp+F+cmpLxoFFGMKtCHkWwc=
+			7f1lXUkjiDkKgPD5qyU3fmiMVJgHykeESBBhyk+jX/s=
 			</data>
 		</dict>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ATk7irg6Ii4swJ72ev8lIMGZ1Uuf8eet15LCUxliAoQ=
+			zFjaQp3UPADrWudDfTFRepiOVihSp7oB+SNRoJ899KI=
 			</data>
 		</dict>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Cp/nVPmBM64ZQt81Bpcp46WKMz/mQ97i3d/q1ij/zBE=
+			EmaAePGSDHsJyjd9aEJecP1yQ8Y+zJkYoaKY/yqSa24=
 			</data>
 		</dict>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ATk7irg6Ii4swJ72ev8lIMGZ1Uuf8eet15LCUxliAoQ=
+			zFjaQp3UPADrWudDfTFRepiOVihSp7oB+SNRoJ899KI=
 			</data>
 		</dict>
 		<key>Modules/PrimerKlarnaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			tZBQCWzr386jnY8zqvZPExLAT7TAf+rXDGMagsILnnQ=
+			LVIwPGZunPvM4Cvkj02NvDnW1OGOIgMbNMxCHnCDLRQ=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VDZYH7HE+RvYwuKHvfXJA/+UsXUfHyM1x2V+kCX6lK0=
+			gp5IBAXoeoxfLDCNNv0qOUePnWmK254UJ+5EKIBZw3o=
 			</data>
 		</dict>
 	</dict>
